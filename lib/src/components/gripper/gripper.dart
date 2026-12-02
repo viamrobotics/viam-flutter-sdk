@@ -1,8 +1,11 @@
-import '../../gen/common/v1/common.pb.dart';
+import '../../gen/common/v1/common.pb.dart' hide GetPropertiesRequest, GetPropertiesResponse;
 import '../../gen/component/gripper/v1/gripper.pb.dart';
 import '../../resource/base.dart';
 import '../../robot/client.dart';
 import '../../utils.dart';
+
+/// {@category Viam SDK}
+typedef GripperProperties = GetPropertiesResponse;
 
 /// {@category Viam SDK}
 /// HoldingStatus represents whether the gripper is currently holding onto
@@ -63,6 +66,34 @@ abstract class Gripper extends Resource {
 
   /// Whether the [Gripper] is currently holding onto an object.
   Future<HoldingStatus> isHoldingSomething({Map<String, dynamic>? extra});
+
+  /// Set the [Gripper] to a specific percentage open, between 0 (fully closed) and 1 (fully open).
+  ///
+  /// ```
+  /// await myGripper.setPercentOpen(0.5);
+  /// ```
+  ///
+  /// For more information, see [Gripper component](https://docs.viam.com/reference/apis/components/gripper/#setpercentopen).
+  Future<void> setPercentOpen(double percentOpen, {Map<String, dynamic>? extra});
+
+  /// Get how open the [Gripper] currently is, between 0 (fully closed) and 1 (fully open).
+  ///
+  /// ```
+  /// var percentOpen = await myGripper.percentOpen();
+  /// ```
+  ///
+  /// For more information, see [Gripper component](https://docs.viam.com/reference/apis/components/gripper/#getpercentopen).
+  Future<double> percentOpen({Map<String, dynamic>? extra});
+
+  /// Get the [GripperProperties] of this [Gripper], such as whether [setPercentOpen] is supported.
+  ///
+  /// ```
+  /// var properties = await myGripper.properties();
+  /// bool percentOpenSupported = properties.percentOpenSupported;
+  /// ```
+  ///
+  /// For more information, see [Gripper component](https://docs.viam.com/reference/apis/components/gripper/#getproperties).
+  Future<GripperProperties> properties({Map<String, dynamic>? extra});
 
   /// Get the current position of the [Gripper] as a list of joint values.
   Future<List<double>> getCurrentInputs({Map<String, dynamic>? extra});
