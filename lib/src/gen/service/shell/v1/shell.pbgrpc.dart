@@ -16,24 +16,24 @@ import 'package:grpc/service_api.dart' as $grpc;
 import 'package:protobuf/protobuf.dart' as $pb;
 
 import '../../../common/v1/common.pb.dart' as $9;
-import 'shell.pb.dart' as $42;
+import 'shell.pb.dart' as $43;
 
 export 'shell.pb.dart';
 
 @$pb.GrpcServiceName('viam.service.shell.v1.ShellService')
 class ShellServiceClient extends $grpc.Client {
-  static final _$shell = $grpc.ClientMethod<$42.ShellRequest, $42.ShellResponse>(
+  static final _$shell = $grpc.ClientMethod<$43.ShellRequest, $43.ShellResponse>(
       '/viam.service.shell.v1.ShellService/Shell',
-      ($42.ShellRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $42.ShellResponse.fromBuffer(value));
-  static final _$copyFilesToMachine = $grpc.ClientMethod<$42.CopyFilesToMachineRequest, $42.CopyFilesToMachineResponse>(
+      ($43.ShellRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $43.ShellResponse.fromBuffer(value));
+  static final _$copyFilesToMachine = $grpc.ClientMethod<$43.CopyFilesToMachineRequest, $43.CopyFilesToMachineResponse>(
       '/viam.service.shell.v1.ShellService/CopyFilesToMachine',
-      ($42.CopyFilesToMachineRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $42.CopyFilesToMachineResponse.fromBuffer(value));
-  static final _$copyFilesFromMachine = $grpc.ClientMethod<$42.CopyFilesFromMachineRequest, $42.CopyFilesFromMachineResponse>(
+      ($43.CopyFilesToMachineRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $43.CopyFilesToMachineResponse.fromBuffer(value));
+  static final _$copyFilesFromMachine = $grpc.ClientMethod<$43.CopyFilesFromMachineRequest, $43.CopyFilesFromMachineResponse>(
       '/viam.service.shell.v1.ShellService/CopyFilesFromMachine',
-      ($42.CopyFilesFromMachineRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $42.CopyFilesFromMachineResponse.fromBuffer(value));
+      ($43.CopyFilesFromMachineRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $43.CopyFilesFromMachineResponse.fromBuffer(value));
   static final _$doCommand = $grpc.ClientMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
       '/viam.service.shell.v1.ShellService/DoCommand',
       ($9.DoCommandRequest value) => value.writeToBuffer(),
@@ -49,15 +49,15 @@ class ShellServiceClient extends $grpc.Client {
       : super(channel, options: options,
         interceptors: interceptors);
 
-  $grpc.ResponseStream<$42.ShellResponse> shell($async.Stream<$42.ShellRequest> request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseStream<$43.ShellResponse> shell($async.Stream<$43.ShellRequest> request, {$grpc.CallOptions? options}) {
     return $createStreamingCall(_$shell, request, options: options);
   }
 
-  $grpc.ResponseStream<$42.CopyFilesToMachineResponse> copyFilesToMachine($async.Stream<$42.CopyFilesToMachineRequest> request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseStream<$43.CopyFilesToMachineResponse> copyFilesToMachine($async.Stream<$43.CopyFilesToMachineRequest> request, {$grpc.CallOptions? options}) {
     return $createStreamingCall(_$copyFilesToMachine, request, options: options);
   }
 
-  $grpc.ResponseStream<$42.CopyFilesFromMachineResponse> copyFilesFromMachine($async.Stream<$42.CopyFilesFromMachineRequest> request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseStream<$43.CopyFilesFromMachineResponse> copyFilesFromMachine($async.Stream<$43.CopyFilesFromMachineRequest> request, {$grpc.CallOptions? options}) {
     return $createStreamingCall(_$copyFilesFromMachine, request, options: options);
   }
 
@@ -75,27 +75,27 @@ abstract class ShellServiceBase extends $grpc.Service {
   $core.String get $name => 'viam.service.shell.v1.ShellService';
 
   ShellServiceBase() {
-    $addMethod($grpc.ServiceMethod<$42.ShellRequest, $42.ShellResponse>(
+    $addMethod($grpc.ServiceMethod<$43.ShellRequest, $43.ShellResponse>(
         'Shell',
         shell,
         true,
         true,
-        ($core.List<$core.int> value) => $42.ShellRequest.fromBuffer(value),
-        ($42.ShellResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$42.CopyFilesToMachineRequest, $42.CopyFilesToMachineResponse>(
+        ($core.List<$core.int> value) => $43.ShellRequest.fromBuffer(value),
+        ($43.ShellResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$43.CopyFilesToMachineRequest, $43.CopyFilesToMachineResponse>(
         'CopyFilesToMachine',
         copyFilesToMachine,
         true,
         true,
-        ($core.List<$core.int> value) => $42.CopyFilesToMachineRequest.fromBuffer(value),
-        ($42.CopyFilesToMachineResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$42.CopyFilesFromMachineRequest, $42.CopyFilesFromMachineResponse>(
+        ($core.List<$core.int> value) => $43.CopyFilesToMachineRequest.fromBuffer(value),
+        ($43.CopyFilesToMachineResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$43.CopyFilesFromMachineRequest, $43.CopyFilesFromMachineResponse>(
         'CopyFilesFromMachine',
         copyFilesFromMachine,
         true,
         true,
-        ($core.List<$core.int> value) => $42.CopyFilesFromMachineRequest.fromBuffer(value),
-        ($42.CopyFilesFromMachineResponse value) => value.writeToBuffer()));
+        ($core.List<$core.int> value) => $43.CopyFilesFromMachineRequest.fromBuffer(value),
+        ($43.CopyFilesFromMachineResponse value) => value.writeToBuffer()));
     $addMethod($grpc.ServiceMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
         'DoCommand',
         doCommand_Pre,
@@ -120,9 +120,9 @@ abstract class ShellServiceBase extends $grpc.Service {
     return getStatus(call, await request);
   }
 
-  $async.Stream<$42.ShellResponse> shell($grpc.ServiceCall call, $async.Stream<$42.ShellRequest> request);
-  $async.Stream<$42.CopyFilesToMachineResponse> copyFilesToMachine($grpc.ServiceCall call, $async.Stream<$42.CopyFilesToMachineRequest> request);
-  $async.Stream<$42.CopyFilesFromMachineResponse> copyFilesFromMachine($grpc.ServiceCall call, $async.Stream<$42.CopyFilesFromMachineRequest> request);
+  $async.Stream<$43.ShellResponse> shell($grpc.ServiceCall call, $async.Stream<$43.ShellRequest> request);
+  $async.Stream<$43.CopyFilesToMachineResponse> copyFilesToMachine($grpc.ServiceCall call, $async.Stream<$43.CopyFilesToMachineRequest> request);
+  $async.Stream<$43.CopyFilesFromMachineResponse> copyFilesFromMachine($grpc.ServiceCall call, $async.Stream<$43.CopyFilesFromMachineRequest> request);
   $async.Future<$9.DoCommandResponse> doCommand($grpc.ServiceCall call, $9.DoCommandRequest request);
   $async.Future<$9.GetStatusResponse> getStatus($grpc.ServiceCall call, $9.GetStatusRequest request);
 }

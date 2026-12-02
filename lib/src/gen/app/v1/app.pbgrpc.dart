@@ -16,6 +16,7 @@ import 'package:grpc/service_api.dart' as $grpc;
 import 'package:protobuf/protobuf.dart' as $pb;
 
 import 'app.pb.dart' as $12;
+import 'assistant.pb.dart' as $13;
 
 export 'app.pb.dart';
 
@@ -517,6 +518,34 @@ class AppServiceClient extends $grpc.Client {
       '/viam.app.v1.AppService/DeleteFirebaseConfig',
       ($12.DeleteFirebaseConfigRequest value) => value.writeToBuffer(),
       ($core.List<$core.int> value) => $12.DeleteFirebaseConfigResponse.fromBuffer(value));
+  static final _$streamAssistantTurn = $grpc.ClientMethod<$13.StreamAssistantTurnRequest, $13.StreamAssistantTurnResponse>(
+      '/viam.app.v1.AppService/StreamAssistantTurn',
+      ($13.StreamAssistantTurnRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $13.StreamAssistantTurnResponse.fromBuffer(value));
+  static final _$stopAssistantTurn = $grpc.ClientMethod<$13.StopAssistantTurnRequest, $13.StopAssistantTurnResponse>(
+      '/viam.app.v1.AppService/StopAssistantTurn',
+      ($13.StopAssistantTurnRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $13.StopAssistantTurnResponse.fromBuffer(value));
+  static final _$listAssistantConversations = $grpc.ClientMethod<$13.ListAssistantConversationsRequest, $13.ListAssistantConversationsResponse>(
+      '/viam.app.v1.AppService/ListAssistantConversations',
+      ($13.ListAssistantConversationsRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $13.ListAssistantConversationsResponse.fromBuffer(value));
+  static final _$getAssistantConversation = $grpc.ClientMethod<$13.GetAssistantConversationRequest, $13.GetAssistantConversationResponse>(
+      '/viam.app.v1.AppService/GetAssistantConversation',
+      ($13.GetAssistantConversationRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $13.GetAssistantConversationResponse.fromBuffer(value));
+  static final _$listAssistantModels = $grpc.ClientMethod<$13.ListAssistantModelsRequest, $13.ListAssistantModelsResponse>(
+      '/viam.app.v1.AppService/ListAssistantModels',
+      ($13.ListAssistantModelsRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $13.ListAssistantModelsResponse.fromBuffer(value));
+  static final _$submitAssistantFeedback = $grpc.ClientMethod<$13.SubmitAssistantFeedbackRequest, $13.SubmitAssistantFeedbackResponse>(
+      '/viam.app.v1.AppService/SubmitAssistantFeedback',
+      ($13.SubmitAssistantFeedbackRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $13.SubmitAssistantFeedbackResponse.fromBuffer(value));
+  static final _$getAssistantUsage = $grpc.ClientMethod<$13.GetAssistantUsageRequest, $13.GetAssistantUsageResponse>(
+      '/viam.app.v1.AppService/GetAssistantUsage',
+      ($13.GetAssistantUsageRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $13.GetAssistantUsageResponse.fromBuffer(value));
 
   AppServiceClient($grpc.ClientChannel channel,
       {$grpc.CallOptions? options,
@@ -1018,6 +1047,34 @@ class AppServiceClient extends $grpc.Client {
 
   $grpc.ResponseFuture<$12.DeleteFirebaseConfigResponse> deleteFirebaseConfig($12.DeleteFirebaseConfigRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$deleteFirebaseConfig, request, options: options);
+  }
+
+  $grpc.ResponseStream<$13.StreamAssistantTurnResponse> streamAssistantTurn($13.StreamAssistantTurnRequest request, {$grpc.CallOptions? options}) {
+    return $createStreamingCall(_$streamAssistantTurn, $async.Stream.fromIterable([request]), options: options);
+  }
+
+  $grpc.ResponseFuture<$13.StopAssistantTurnResponse> stopAssistantTurn($13.StopAssistantTurnRequest request, {$grpc.CallOptions? options}) {
+    return $createUnaryCall(_$stopAssistantTurn, request, options: options);
+  }
+
+  $grpc.ResponseFuture<$13.ListAssistantConversationsResponse> listAssistantConversations($13.ListAssistantConversationsRequest request, {$grpc.CallOptions? options}) {
+    return $createUnaryCall(_$listAssistantConversations, request, options: options);
+  }
+
+  $grpc.ResponseFuture<$13.GetAssistantConversationResponse> getAssistantConversation($13.GetAssistantConversationRequest request, {$grpc.CallOptions? options}) {
+    return $createUnaryCall(_$getAssistantConversation, request, options: options);
+  }
+
+  $grpc.ResponseFuture<$13.ListAssistantModelsResponse> listAssistantModels($13.ListAssistantModelsRequest request, {$grpc.CallOptions? options}) {
+    return $createUnaryCall(_$listAssistantModels, request, options: options);
+  }
+
+  $grpc.ResponseFuture<$13.SubmitAssistantFeedbackResponse> submitAssistantFeedback($13.SubmitAssistantFeedbackRequest request, {$grpc.CallOptions? options}) {
+    return $createUnaryCall(_$submitAssistantFeedback, request, options: options);
+  }
+
+  $grpc.ResponseFuture<$13.GetAssistantUsageResponse> getAssistantUsage($13.GetAssistantUsageRequest request, {$grpc.CallOptions? options}) {
+    return $createUnaryCall(_$getAssistantUsage, request, options: options);
   }
 }
 
@@ -1894,6 +1951,55 @@ abstract class AppServiceBase extends $grpc.Service {
         false,
         ($core.List<$core.int> value) => $12.DeleteFirebaseConfigRequest.fromBuffer(value),
         ($12.DeleteFirebaseConfigResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$13.StreamAssistantTurnRequest, $13.StreamAssistantTurnResponse>(
+        'StreamAssistantTurn',
+        streamAssistantTurn_Pre,
+        false,
+        true,
+        ($core.List<$core.int> value) => $13.StreamAssistantTurnRequest.fromBuffer(value),
+        ($13.StreamAssistantTurnResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$13.StopAssistantTurnRequest, $13.StopAssistantTurnResponse>(
+        'StopAssistantTurn',
+        stopAssistantTurn_Pre,
+        false,
+        false,
+        ($core.List<$core.int> value) => $13.StopAssistantTurnRequest.fromBuffer(value),
+        ($13.StopAssistantTurnResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$13.ListAssistantConversationsRequest, $13.ListAssistantConversationsResponse>(
+        'ListAssistantConversations',
+        listAssistantConversations_Pre,
+        false,
+        false,
+        ($core.List<$core.int> value) => $13.ListAssistantConversationsRequest.fromBuffer(value),
+        ($13.ListAssistantConversationsResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$13.GetAssistantConversationRequest, $13.GetAssistantConversationResponse>(
+        'GetAssistantConversation',
+        getAssistantConversation_Pre,
+        false,
+        false,
+        ($core.List<$core.int> value) => $13.GetAssistantConversationRequest.fromBuffer(value),
+        ($13.GetAssistantConversationResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$13.ListAssistantModelsRequest, $13.ListAssistantModelsResponse>(
+        'ListAssistantModels',
+        listAssistantModels_Pre,
+        false,
+        false,
+        ($core.List<$core.int> value) => $13.ListAssistantModelsRequest.fromBuffer(value),
+        ($13.ListAssistantModelsResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$13.SubmitAssistantFeedbackRequest, $13.SubmitAssistantFeedbackResponse>(
+        'SubmitAssistantFeedback',
+        submitAssistantFeedback_Pre,
+        false,
+        false,
+        ($core.List<$core.int> value) => $13.SubmitAssistantFeedbackRequest.fromBuffer(value),
+        ($13.SubmitAssistantFeedbackResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$13.GetAssistantUsageRequest, $13.GetAssistantUsageResponse>(
+        'GetAssistantUsage',
+        getAssistantUsage_Pre,
+        false,
+        false,
+        ($core.List<$core.int> value) => $13.GetAssistantUsageRequest.fromBuffer(value),
+        ($13.GetAssistantUsageResponse value) => value.writeToBuffer()));
   }
 
   $async.Future<$12.GetUserIDByEmailResponse> getUserIDByEmail_Pre($grpc.ServiceCall call, $async.Future<$12.GetUserIDByEmailRequest> request) async {
@@ -2388,6 +2494,34 @@ abstract class AppServiceBase extends $grpc.Service {
     return deleteFirebaseConfig(call, await request);
   }
 
+  $async.Stream<$13.StreamAssistantTurnResponse> streamAssistantTurn_Pre($grpc.ServiceCall call, $async.Future<$13.StreamAssistantTurnRequest> request) async* {
+    yield* streamAssistantTurn(call, await request);
+  }
+
+  $async.Future<$13.StopAssistantTurnResponse> stopAssistantTurn_Pre($grpc.ServiceCall call, $async.Future<$13.StopAssistantTurnRequest> request) async {
+    return stopAssistantTurn(call, await request);
+  }
+
+  $async.Future<$13.ListAssistantConversationsResponse> listAssistantConversations_Pre($grpc.ServiceCall call, $async.Future<$13.ListAssistantConversationsRequest> request) async {
+    return listAssistantConversations(call, await request);
+  }
+
+  $async.Future<$13.GetAssistantConversationResponse> getAssistantConversation_Pre($grpc.ServiceCall call, $async.Future<$13.GetAssistantConversationRequest> request) async {
+    return getAssistantConversation(call, await request);
+  }
+
+  $async.Future<$13.ListAssistantModelsResponse> listAssistantModels_Pre($grpc.ServiceCall call, $async.Future<$13.ListAssistantModelsRequest> request) async {
+    return listAssistantModels(call, await request);
+  }
+
+  $async.Future<$13.SubmitAssistantFeedbackResponse> submitAssistantFeedback_Pre($grpc.ServiceCall call, $async.Future<$13.SubmitAssistantFeedbackRequest> request) async {
+    return submitAssistantFeedback(call, await request);
+  }
+
+  $async.Future<$13.GetAssistantUsageResponse> getAssistantUsage_Pre($grpc.ServiceCall call, $async.Future<$13.GetAssistantUsageRequest> request) async {
+    return getAssistantUsage(call, await request);
+  }
+
   $async.Future<$12.GetUserIDByEmailResponse> getUserIDByEmail($grpc.ServiceCall call, $12.GetUserIDByEmailRequest request);
   $async.Future<$12.CreateOrganizationResponse> createOrganization($grpc.ServiceCall call, $12.CreateOrganizationRequest request);
   $async.Future<$12.ListOrganizationsResponse> listOrganizations($grpc.ServiceCall call, $12.ListOrganizationsRequest request);
@@ -2512,4 +2646,11 @@ abstract class AppServiceBase extends $grpc.Service {
   $async.Future<$12.SetFirebaseConfigResponse> setFirebaseConfig($grpc.ServiceCall call, $12.SetFirebaseConfigRequest request);
   $async.Future<$12.GetFirebaseConfigResponse> getFirebaseConfig($grpc.ServiceCall call, $12.GetFirebaseConfigRequest request);
   $async.Future<$12.DeleteFirebaseConfigResponse> deleteFirebaseConfig($grpc.ServiceCall call, $12.DeleteFirebaseConfigRequest request);
+  $async.Stream<$13.StreamAssistantTurnResponse> streamAssistantTurn($grpc.ServiceCall call, $13.StreamAssistantTurnRequest request);
+  $async.Future<$13.StopAssistantTurnResponse> stopAssistantTurn($grpc.ServiceCall call, $13.StopAssistantTurnRequest request);
+  $async.Future<$13.ListAssistantConversationsResponse> listAssistantConversations($grpc.ServiceCall call, $13.ListAssistantConversationsRequest request);
+  $async.Future<$13.GetAssistantConversationResponse> getAssistantConversation($grpc.ServiceCall call, $13.GetAssistantConversationRequest request);
+  $async.Future<$13.ListAssistantModelsResponse> listAssistantModels($grpc.ServiceCall call, $13.ListAssistantModelsRequest request);
+  $async.Future<$13.SubmitAssistantFeedbackResponse> submitAssistantFeedback($grpc.ServiceCall call, $13.SubmitAssistantFeedbackRequest request);
+  $async.Future<$13.GetAssistantUsageResponse> getAssistantUsage($grpc.ServiceCall call, $13.GetAssistantUsageRequest request);
 }

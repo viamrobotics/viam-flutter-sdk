@@ -13,8 +13,8 @@ import 'dart:core' as $core;
 
 import 'package:protobuf/protobuf.dart' as $pb;
 
-import '../../google/protobuf/struct.pb.dart' as $49;
-import '../../google/protobuf/timestamp.pb.dart' as $50;
+import '../../google/protobuf/struct.pb.dart' as $50;
+import '../../google/protobuf/timestamp.pb.dart' as $51;
 import 'common.pbenum.dart';
 
 export 'common.pbenum.dart';
@@ -765,6 +765,73 @@ class Capsule extends $pb.GeneratedMessage {
   void clearLengthMm() => clearField(2);
 }
 
+/// Cylinder is a solid right circular cylinder, flat end caps included, whose axis is the local Z
+/// axis of the geometry's center pose.
+class Cylinder extends $pb.GeneratedMessage {
+  factory Cylinder({
+    $core.double? radiusMm,
+    $core.double? lengthMm,
+  }) {
+    final $result = create();
+    if (radiusMm != null) {
+      $result.radiusMm = radiusMm;
+    }
+    if (lengthMm != null) {
+      $result.lengthMm = lengthMm;
+    }
+    return $result;
+  }
+  Cylinder._() : super();
+  factory Cylinder.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
+  factory Cylinder.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'Cylinder', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
+    ..a<$core.double>(1, _omitFieldNames ? '' : 'radiusMm', $pb.PbFieldType.OD)
+    ..a<$core.double>(2, _omitFieldNames ? '' : 'lengthMm', $pb.PbFieldType.OD)
+    ..hasRequiredFields = false
+  ;
+
+  @$core.Deprecated(
+  'Using this can add significant overhead to your binary. '
+  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
+  'Will be removed in next major version')
+  Cylinder clone() => Cylinder()..mergeFromMessage(this);
+  @$core.Deprecated(
+  'Using this can add significant overhead to your binary. '
+  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
+  'Will be removed in next major version')
+  Cylinder copyWith(void Function(Cylinder) updates) => super.copyWith((message) => updates(message as Cylinder)) as Cylinder;
+
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  static Cylinder create() => Cylinder._();
+  Cylinder createEmptyInstance() => create();
+  static $pb.PbList<Cylinder> createRepeated() => $pb.PbList<Cylinder>();
+  @$core.pragma('dart2js:noInline')
+  static Cylinder getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Cylinder>(create);
+  static Cylinder? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.double get radiusMm => $_getN(0);
+  @$pb.TagNumber(1)
+  set radiusMm($core.double v) { $_setDouble(0, v); }
+  @$pb.TagNumber(1)
+  $core.bool hasRadiusMm() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearRadiusMm() => clearField(1);
+
+  /// Full end-to-end length along the cylinder's axis.
+  @$pb.TagNumber(2)
+  $core.double get lengthMm => $_getN(1);
+  @$pb.TagNumber(2)
+  set lengthMm($core.double v) { $_setDouble(1, v); }
+  @$pb.TagNumber(2)
+  $core.bool hasLengthMm() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearLengthMm() => clearField(2);
+}
+
 /// RectangularPrism contains a Vector3 field corresponding to the X, Y, Z dimensions of the prism in mms
 /// These dimensions are with respect to the referenceframe in which the RectangularPrism is defined
 class RectangularPrism extends $pb.GeneratedMessage {
@@ -956,6 +1023,7 @@ enum Geometry_GeometryType {
   capsule, 
   mesh, 
   pointcloud, 
+  cylinder, 
   notSet
 }
 
@@ -969,6 +1037,7 @@ class Geometry extends $pb.GeneratedMessage {
     Capsule? capsule,
     Mesh? mesh,
     PointCloud? pointcloud,
+    Cylinder? cylinder,
   }) {
     final $result = create();
     if (center != null) {
@@ -992,6 +1061,9 @@ class Geometry extends $pb.GeneratedMessage {
     if (pointcloud != null) {
       $result.pointcloud = pointcloud;
     }
+    if (cylinder != null) {
+      $result.cylinder = cylinder;
+    }
     return $result;
   }
   Geometry._() : super();
@@ -1004,10 +1076,11 @@ class Geometry extends $pb.GeneratedMessage {
     5 : Geometry_GeometryType.capsule,
     6 : Geometry_GeometryType.mesh,
     7 : Geometry_GeometryType.pointcloud,
+    8 : Geometry_GeometryType.cylinder,
     0 : Geometry_GeometryType.notSet
   };
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'Geometry', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
-    ..oo(0, [2, 3, 5, 6, 7])
+    ..oo(0, [2, 3, 5, 6, 7, 8])
     ..aOM<Pose>(1, _omitFieldNames ? '' : 'center', subBuilder: Pose.create)
     ..aOM<Sphere>(2, _omitFieldNames ? '' : 'sphere', subBuilder: Sphere.create)
     ..aOM<RectangularPrism>(3, _omitFieldNames ? '' : 'box', subBuilder: RectangularPrism.create)
@@ -1015,6 +1088,7 @@ class Geometry extends $pb.GeneratedMessage {
     ..aOM<Capsule>(5, _omitFieldNames ? '' : 'capsule', subBuilder: Capsule.create)
     ..aOM<Mesh>(6, _omitFieldNames ? '' : 'mesh', subBuilder: Mesh.create)
     ..aOM<PointCloud>(7, _omitFieldNames ? '' : 'pointcloud', subBuilder: PointCloud.create)
+    ..aOM<Cylinder>(8, _omitFieldNames ? '' : 'cylinder', subBuilder: Cylinder.create)
     ..hasRequiredFields = false
   ;
 
@@ -1118,6 +1192,17 @@ class Geometry extends $pb.GeneratedMessage {
   void clearPointcloud() => clearField(7);
   @$pb.TagNumber(7)
   PointCloud ensurePointcloud() => $_ensure(6);
+
+  @$pb.TagNumber(8)
+  Cylinder get cylinder => $_getN(7);
+  @$pb.TagNumber(8)
+  set cylinder(Cylinder v) { setField(8, v); }
+  @$pb.TagNumber(8)
+  $core.bool hasCylinder() => $_has(7);
+  @$pb.TagNumber(8)
+  void clearCylinder() => clearField(8);
+  @$pb.TagNumber(8)
+  Cylinder ensureCylinder() => $_ensure(7);
 }
 
 /// GeometriesinFrame contains the dimensions of a given geometry, pose of its center point, and the reference frame by which it was
@@ -1524,7 +1609,7 @@ class Transform extends $pb.GeneratedMessage {
     PoseInFrame? poseInObserverFrame,
     Geometry? physicalObject,
     $core.List<$core.int>? uuid,
-    $49.Struct? metadata,
+    $50.Struct? metadata,
   }) {
     final $result = create();
     if (referenceFrame != null) {
@@ -1553,7 +1638,7 @@ class Transform extends $pb.GeneratedMessage {
     ..aOM<PoseInFrame>(2, _omitFieldNames ? '' : 'poseInObserverFrame', subBuilder: PoseInFrame.create)
     ..aOM<Geometry>(3, _omitFieldNames ? '' : 'physicalObject', subBuilder: Geometry.create)
     ..a<$core.List<$core.int>>(4, _omitFieldNames ? '' : 'uuid', $pb.PbFieldType.OY)
-    ..aOM<$49.Struct>(5, _omitFieldNames ? '' : 'metadata', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(5, _omitFieldNames ? '' : 'metadata', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1623,15 +1708,15 @@ class Transform extends $pb.GeneratedMessage {
 
   /// Can hold information like color, opacity, points colors, collision_allowed, etc...
   @$pb.TagNumber(5)
-  $49.Struct get metadata => $_getN(4);
+  $50.Struct get metadata => $_getN(4);
   @$pb.TagNumber(5)
-  set metadata($49.Struct v) { setField(5, v); }
+  set metadata($50.Struct v) { setField(5, v); }
   @$pb.TagNumber(5)
   $core.bool hasMetadata() => $_has(4);
   @$pb.TagNumber(5)
   void clearMetadata() => clearField(5);
   @$pb.TagNumber(5)
-  $49.Struct ensureMetadata() => $_ensure(4);
+  $50.Struct ensureMetadata() => $_ensure(4);
 }
 
 /// WorldState contains information about the physical environment around a given robot. All of the fields within this message are optional,
@@ -1745,7 +1830,7 @@ class ActuatorStatus extends $pb.GeneratedMessage {
 
 class ResponseMetadata extends $pb.GeneratedMessage {
   factory ResponseMetadata({
-    $50.Timestamp? capturedAt,
+    $51.Timestamp? capturedAt,
   }) {
     final $result = create();
     if (capturedAt != null) {
@@ -1758,7 +1843,7 @@ class ResponseMetadata extends $pb.GeneratedMessage {
   factory ResponseMetadata.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ResponseMetadata', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
-    ..aOM<$50.Timestamp>(1, _omitFieldNames ? '' : 'capturedAt', subBuilder: $50.Timestamp.create)
+    ..aOM<$51.Timestamp>(1, _omitFieldNames ? '' : 'capturedAt', subBuilder: $51.Timestamp.create)
     ..hasRequiredFields = false
   ;
 
@@ -1788,22 +1873,22 @@ class ResponseMetadata extends $pb.GeneratedMessage {
   /// Note: If correlating between other resources, be sure that the means
   /// of measuring the capture are similar enough such that comparison can be made between them.
   @$pb.TagNumber(1)
-  $50.Timestamp get capturedAt => $_getN(0);
+  $51.Timestamp get capturedAt => $_getN(0);
   @$pb.TagNumber(1)
-  set capturedAt($50.Timestamp v) { setField(1, v); }
+  set capturedAt($51.Timestamp v) { setField(1, v); }
   @$pb.TagNumber(1)
   $core.bool hasCapturedAt() => $_has(0);
   @$pb.TagNumber(1)
   void clearCapturedAt() => clearField(1);
   @$pb.TagNumber(1)
-  $50.Timestamp ensureCapturedAt() => $_ensure(0);
+  $51.Timestamp ensureCapturedAt() => $_ensure(0);
 }
 
 /// DoCommandRequest represents a generic DoCommand input
 class DoCommandRequest extends $pb.GeneratedMessage {
   factory DoCommandRequest({
     $core.String? name,
-    $49.Struct? command,
+    $50.Struct? command,
   }) {
     final $result = create();
     if (name != null) {
@@ -1820,7 +1905,7 @@ class DoCommandRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'DoCommandRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$49.Struct>(2, _omitFieldNames ? '' : 'command', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(2, _omitFieldNames ? '' : 'command', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1855,21 +1940,21 @@ class DoCommandRequest extends $pb.GeneratedMessage {
   void clearName() => clearField(1);
 
   @$pb.TagNumber(2)
-  $49.Struct get command => $_getN(1);
+  $50.Struct get command => $_getN(1);
   @$pb.TagNumber(2)
-  set command($49.Struct v) { setField(2, v); }
+  set command($50.Struct v) { setField(2, v); }
   @$pb.TagNumber(2)
   $core.bool hasCommand() => $_has(1);
   @$pb.TagNumber(2)
   void clearCommand() => clearField(2);
   @$pb.TagNumber(2)
-  $49.Struct ensureCommand() => $_ensure(1);
+  $50.Struct ensureCommand() => $_ensure(1);
 }
 
 /// DoCommandResponse represents a generic DoCommand output
 class DoCommandResponse extends $pb.GeneratedMessage {
   factory DoCommandResponse({
-    $49.Struct? result,
+    $50.Struct? result,
   }) {
     final $result = create();
     if (result != null) {
@@ -1882,7 +1967,7 @@ class DoCommandResponse extends $pb.GeneratedMessage {
   factory DoCommandResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'DoCommandResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
-    ..aOM<$49.Struct>(1, _omitFieldNames ? '' : 'result', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(1, _omitFieldNames ? '' : 'result', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1908,15 +1993,15 @@ class DoCommandResponse extends $pb.GeneratedMessage {
   static DoCommandResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
-  $49.Struct get result => $_getN(0);
+  $50.Struct get result => $_getN(0);
   @$pb.TagNumber(1)
-  set result($49.Struct v) { setField(1, v); }
+  set result($50.Struct v) { setField(1, v); }
   @$pb.TagNumber(1)
   $core.bool hasResult() => $_has(0);
   @$pb.TagNumber(1)
   void clearResult() => clearField(1);
   @$pb.TagNumber(1)
-  $49.Struct ensureResult() => $_ensure(0);
+  $50.Struct ensureResult() => $_ensure(0);
 }
 
 /// GetStatusRequest represents a generic GetStatus input
@@ -1973,7 +2058,7 @@ class GetStatusRequest extends $pb.GeneratedMessage {
 /// GetStatusResponse represents a generic GetStatus output
 class GetStatusResponse extends $pb.GeneratedMessage {
   factory GetStatusResponse({
-    $49.Struct? result,
+    $50.Struct? result,
   }) {
     final $result = create();
     if (result != null) {
@@ -1986,7 +2071,7 @@ class GetStatusResponse extends $pb.GeneratedMessage {
   factory GetStatusResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetStatusResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
-    ..aOM<$49.Struct>(1, _omitFieldNames ? '' : 'result', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(1, _omitFieldNames ? '' : 'result', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -2012,15 +2097,15 @@ class GetStatusResponse extends $pb.GeneratedMessage {
   static GetStatusResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
-  $49.Struct get result => $_getN(0);
+  $50.Struct get result => $_getN(0);
   @$pb.TagNumber(1)
-  set result($49.Struct v) { setField(1, v); }
+  set result($50.Struct v) { setField(1, v); }
   @$pb.TagNumber(1)
   $core.bool hasResult() => $_has(0);
   @$pb.TagNumber(1)
   void clearResult() => clearField(1);
   @$pb.TagNumber(1)
-  $49.Struct ensureResult() => $_ensure(0);
+  $50.Struct ensureResult() => $_ensure(0);
 }
 
 class GetKinematicsRequest extends $pb.GeneratedMessage {
@@ -2028,7 +2113,7 @@ class GetKinematicsRequest extends $pb.GeneratedMessage {
     $core.String? name,
     $core.bool? includeCollisionMeshes,
     $core.bool? includeVisualMeshes,
-    $49.Struct? extra,
+    $50.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -2053,7 +2138,7 @@ class GetKinematicsRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOB(2, _omitFieldNames ? '' : 'includeCollisionMeshes')
     ..aOB(3, _omitFieldNames ? '' : 'includeVisualMeshes')
-    ..aOM<$49.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -2110,15 +2195,15 @@ class GetKinematicsRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $49.Struct get extra => $_getN(3);
+  $50.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($49.Struct v) { setField(99, v); }
+  set extra($50.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $49.Struct ensureExtra() => $_ensure(3);
+  $50.Struct ensureExtra() => $_ensure(3);
 }
 
 class GetKinematicsResponse extends $pb.GeneratedMessage {
@@ -3211,7 +3296,7 @@ class KinematicProperties extends $pb.GeneratedMessage {
 class GetGeometriesRequest extends $pb.GeneratedMessage {
   factory GetGeometriesRequest({
     $core.String? name,
-    $49.Struct? extra,
+    $50.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -3228,7 +3313,7 @@ class GetGeometriesRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetGeometriesRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$49.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3265,15 +3350,15 @@ class GetGeometriesRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $49.Struct get extra => $_getN(1);
+  $50.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($49.Struct v) { setField(99, v); }
+  set extra($50.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $49.Struct ensureExtra() => $_ensure(1);
+  $50.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetGeometriesResponse extends $pb.GeneratedMessage {
@@ -3324,7 +3409,7 @@ class GetGeometriesResponse extends $pb.GeneratedMessage {
 class Get3DModelsRequest extends $pb.GeneratedMessage {
   factory Get3DModelsRequest({
     $core.String? name,
-    $49.Struct? extra,
+    $50.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -3341,7 +3426,7 @@ class Get3DModelsRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'Get3DModelsRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$49.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3378,15 +3463,15 @@ class Get3DModelsRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $49.Struct get extra => $_getN(1);
+  $50.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($49.Struct v) { setField(99, v); }
+  set extra($50.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $49.Struct ensureExtra() => $_ensure(1);
+  $50.Struct ensureExtra() => $_ensure(1);
 }
 
 class Get3DModelsResponse extends $pb.GeneratedMessage {
@@ -3490,7 +3575,7 @@ class GetWorldPoseResponse extends $pb.GeneratedMessage {
 class GetReadingsRequest extends $pb.GeneratedMessage {
   factory GetReadingsRequest({
     $core.String? name,
-    $49.Struct? extra,
+    $50.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -3507,7 +3592,7 @@ class GetReadingsRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetReadingsRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$49.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3544,20 +3629,20 @@ class GetReadingsRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $49.Struct get extra => $_getN(1);
+  $50.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($49.Struct v) { setField(99, v); }
+  set extra($50.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $49.Struct ensureExtra() => $_ensure(1);
+  $50.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetReadingsResponse extends $pb.GeneratedMessage {
   factory GetReadingsResponse({
-    $core.Map<$core.String, $49.Value>? readings,
+    $core.Map<$core.String, $50.Value>? readings,
   }) {
     final $result = create();
     if (readings != null) {
@@ -3570,7 +3655,7 @@ class GetReadingsResponse extends $pb.GeneratedMessage {
   factory GetReadingsResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetReadingsResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
-    ..m<$core.String, $49.Value>(1, _omitFieldNames ? '' : 'readings', entryClassName: 'GetReadingsResponse.ReadingsEntry', keyFieldType: $pb.PbFieldType.OS, valueFieldType: $pb.PbFieldType.OM, valueCreator: $49.Value.create, valueDefaultOrMaker: $49.Value.getDefault, packageName: const $pb.PackageName('viam.common.v1'))
+    ..m<$core.String, $50.Value>(1, _omitFieldNames ? '' : 'readings', entryClassName: 'GetReadingsResponse.ReadingsEntry', keyFieldType: $pb.PbFieldType.OS, valueFieldType: $pb.PbFieldType.OM, valueCreator: $50.Value.create, valueDefaultOrMaker: $50.Value.getDefault, packageName: const $pb.PackageName('viam.common.v1'))
     ..hasRequiredFields = false
   ;
 
@@ -3596,19 +3681,19 @@ class GetReadingsResponse extends $pb.GeneratedMessage {
   static GetReadingsResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
-  $core.Map<$core.String, $49.Value> get readings => $_getMap(0);
+  $core.Map<$core.String, $50.Value> get readings => $_getMap(0);
 }
 
 class LogEntry extends $pb.GeneratedMessage {
   factory LogEntry({
     $core.String? host,
     $core.String? level,
-    $50.Timestamp? time,
+    $51.Timestamp? time,
     $core.String? loggerName,
     $core.String? message,
-    $49.Struct? caller,
+    $50.Struct? caller,
     $core.String? stack,
-    $core.Iterable<$49.Struct>? fields,
+    $core.Iterable<$50.Struct>? fields,
   }) {
     final $result = create();
     if (host != null) {
@@ -3644,12 +3729,12 @@ class LogEntry extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'LogEntry', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'host')
     ..aOS(2, _omitFieldNames ? '' : 'level')
-    ..aOM<$50.Timestamp>(3, _omitFieldNames ? '' : 'time', subBuilder: $50.Timestamp.create)
+    ..aOM<$51.Timestamp>(3, _omitFieldNames ? '' : 'time', subBuilder: $51.Timestamp.create)
     ..aOS(4, _omitFieldNames ? '' : 'loggerName')
     ..aOS(5, _omitFieldNames ? '' : 'message')
-    ..aOM<$49.Struct>(6, _omitFieldNames ? '' : 'caller', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(6, _omitFieldNames ? '' : 'caller', subBuilder: $50.Struct.create)
     ..aOS(7, _omitFieldNames ? '' : 'stack')
-    ..pc<$49.Struct>(8, _omitFieldNames ? '' : 'fields', $pb.PbFieldType.PM, subBuilder: $49.Struct.create)
+    ..pc<$50.Struct>(8, _omitFieldNames ? '' : 'fields', $pb.PbFieldType.PM, subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3693,15 +3778,15 @@ class LogEntry extends $pb.GeneratedMessage {
   void clearLevel() => clearField(2);
 
   @$pb.TagNumber(3)
-  $50.Timestamp get time => $_getN(2);
+  $51.Timestamp get time => $_getN(2);
   @$pb.TagNumber(3)
-  set time($50.Timestamp v) { setField(3, v); }
+  set time($51.Timestamp v) { setField(3, v); }
   @$pb.TagNumber(3)
   $core.bool hasTime() => $_has(2);
   @$pb.TagNumber(3)
   void clearTime() => clearField(3);
   @$pb.TagNumber(3)
-  $50.Timestamp ensureTime() => $_ensure(2);
+  $51.Timestamp ensureTime() => $_ensure(2);
 
   @$pb.TagNumber(4)
   $core.String get loggerName => $_getSZ(3);
@@ -3722,15 +3807,15 @@ class LogEntry extends $pb.GeneratedMessage {
   void clearMessage() => clearField(5);
 
   @$pb.TagNumber(6)
-  $49.Struct get caller => $_getN(5);
+  $50.Struct get caller => $_getN(5);
   @$pb.TagNumber(6)
-  set caller($49.Struct v) { setField(6, v); }
+  set caller($50.Struct v) { setField(6, v); }
   @$pb.TagNumber(6)
   $core.bool hasCaller() => $_has(5);
   @$pb.TagNumber(6)
   void clearCaller() => clearField(6);
   @$pb.TagNumber(6)
-  $49.Struct ensureCaller() => $_ensure(5);
+  $50.Struct ensureCaller() => $_ensure(5);
 
   @$pb.TagNumber(7)
   $core.String get stack => $_getSZ(6);
@@ -3742,7 +3827,7 @@ class LogEntry extends $pb.GeneratedMessage {
   void clearStack() => clearField(7);
 
   @$pb.TagNumber(8)
-  $core.List<$49.Struct> get fields => $_getList(7);
+  $core.List<$50.Struct> get fields => $_getList(7);
 }
 
 /// Information about an audio stream or device.
@@ -3831,7 +3916,7 @@ class AudioInfo extends $pb.GeneratedMessage {
 class GetPropertiesRequest extends $pb.GeneratedMessage {
   factory GetPropertiesRequest({
     $core.String? name,
-    $49.Struct? extra,
+    $50.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -3848,7 +3933,7 @@ class GetPropertiesRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetPropertiesRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.common.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$49.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3883,15 +3968,15 @@ class GetPropertiesRequest extends $pb.GeneratedMessage {
   void clearName() => clearField(1);
 
   @$pb.TagNumber(99)
-  $49.Struct get extra => $_getN(1);
+  $50.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($49.Struct v) { setField(99, v); }
+  set extra($50.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $49.Struct ensureExtra() => $_ensure(1);
+  $50.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetPropertiesResponse extends $pb.GeneratedMessage {
