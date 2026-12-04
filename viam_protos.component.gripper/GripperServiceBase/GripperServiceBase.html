@@ -63,55 +63,76 @@
 <section class="summary source-code" id="source">
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">GripperServiceBase() {
-  $addMethod($grpc.ServiceMethod&lt;$25.OpenRequest, $25.OpenResponse&gt;(
+  $addMethod($grpc.ServiceMethod&lt;$27.OpenRequest, $27.OpenResponse&gt;(
       &#39;Open&#39;,
       open_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $25.OpenRequest.fromBuffer(value),
-      ($25.OpenResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$25.GrabRequest, $25.GrabResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $27.OpenRequest.fromBuffer(value),
+      ($27.OpenResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$27.GrabRequest, $27.GrabResponse&gt;(
       &#39;Grab&#39;,
       grab_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $25.GrabRequest.fromBuffer(value),
-      ($25.GrabResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$25.StopRequest, $25.StopResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $27.GrabRequest.fromBuffer(value),
+      ($27.GrabResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$27.StopRequest, $27.StopResponse&gt;(
       &#39;Stop&#39;,
       stop_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $25.StopRequest.fromBuffer(value),
-      ($25.StopResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$25.IsMovingRequest, $25.IsMovingResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $27.StopRequest.fromBuffer(value),
+      ($27.StopResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$27.IsMovingRequest, $27.IsMovingResponse&gt;(
       &#39;IsMoving&#39;,
       isMoving_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $25.IsMovingRequest.fromBuffer(value),
-      ($25.IsMovingResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$25.IsHoldingSomethingRequest, $25.IsHoldingSomethingResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $27.IsMovingRequest.fromBuffer(value),
+      ($27.IsMovingResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$27.IsHoldingSomethingRequest, $27.IsHoldingSomethingResponse&gt;(
       &#39;IsHoldingSomething&#39;,
       isHoldingSomething_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $25.IsHoldingSomethingRequest.fromBuffer(value),
-      ($25.IsHoldingSomethingResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$25.GetCurrentInputsRequest, $25.GetCurrentInputsResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $27.IsHoldingSomethingRequest.fromBuffer(value),
+      ($27.IsHoldingSomethingResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$27.GetCurrentInputsRequest, $27.GetCurrentInputsResponse&gt;(
       &#39;GetCurrentInputs&#39;,
       getCurrentInputs_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $25.GetCurrentInputsRequest.fromBuffer(value),
-      ($25.GetCurrentInputsResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$25.GoToInputsRequest, $25.GoToInputsResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $27.GetCurrentInputsRequest.fromBuffer(value),
+      ($27.GetCurrentInputsResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$27.GoToInputsRequest, $27.GoToInputsResponse&gt;(
       &#39;GoToInputs&#39;,
       goToInputs_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $25.GoToInputsRequest.fromBuffer(value),
-      ($25.GoToInputsResponse value) =&gt; value.writeToBuffer()));
+      ($core.List&lt;$core.int&gt; value) =&gt; $27.GoToInputsRequest.fromBuffer(value),
+      ($27.GoToInputsResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$27.SetPercentOpenRequest, $27.SetPercentOpenResponse&gt;(
+      &#39;SetPercentOpen&#39;,
+      setPercentOpen_Pre,
+      false,
+      false,
+      ($core.List&lt;$core.int&gt; value) =&gt; $27.SetPercentOpenRequest.fromBuffer(value),
+      ($27.SetPercentOpenResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$27.GetPercentOpenRequest, $27.GetPercentOpenResponse&gt;(
+      &#39;GetPercentOpen&#39;,
+      getPercentOpen_Pre,
+      false,
+      false,
+      ($core.List&lt;$core.int&gt; value) =&gt; $27.GetPercentOpenRequest.fromBuffer(value),
+      ($27.GetPercentOpenResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$27.GetPropertiesRequest, $27.GetPropertiesResponse&gt;(
+      &#39;GetProperties&#39;,
+      getProperties_Pre,
+      false,
+      false,
+      ($core.List&lt;$core.int&gt; value) =&gt; $27.GetPropertiesRequest.fromBuffer(value),
+      ($27.GetPropertiesResponse value) =&gt; value.writeToBuffer()));
   $addMethod($grpc.ServiceMethod&lt;$9.DoCommandRequest, $9.DoCommandResponse&gt;(
       &#39;DoCommand&#39;,
       doCommand_Pre,

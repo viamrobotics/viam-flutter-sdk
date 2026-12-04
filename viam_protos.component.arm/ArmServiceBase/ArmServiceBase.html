@@ -63,62 +63,62 @@
 <section class="summary source-code" id="source">
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">ArmServiceBase() {
-  $addMethod($grpc.ServiceMethod&lt;$16.GetEndPositionRequest, $16.GetEndPositionResponse&gt;(
+  $addMethod($grpc.ServiceMethod&lt;$18.GetEndPositionRequest, $18.GetEndPositionResponse&gt;(
       &#39;GetEndPosition&#39;,
       getEndPosition_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $16.GetEndPositionRequest.fromBuffer(value),
-      ($16.GetEndPositionResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$16.MoveToPositionRequest, $16.MoveToPositionResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $18.GetEndPositionRequest.fromBuffer(value),
+      ($18.GetEndPositionResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$18.MoveToPositionRequest, $18.MoveToPositionResponse&gt;(
       &#39;MoveToPosition&#39;,
       moveToPosition_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $16.MoveToPositionRequest.fromBuffer(value),
-      ($16.MoveToPositionResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$16.GetJointPositionsRequest, $16.GetJointPositionsResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $18.MoveToPositionRequest.fromBuffer(value),
+      ($18.MoveToPositionResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$18.GetJointPositionsRequest, $18.GetJointPositionsResponse&gt;(
       &#39;GetJointPositions&#39;,
       getJointPositions_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $16.GetJointPositionsRequest.fromBuffer(value),
-      ($16.GetJointPositionsResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$16.MoveToJointPositionsRequest, $16.MoveToJointPositionsResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $18.GetJointPositionsRequest.fromBuffer(value),
+      ($18.GetJointPositionsResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$18.MoveToJointPositionsRequest, $18.MoveToJointPositionsResponse&gt;(
       &#39;MoveToJointPositions&#39;,
       moveToJointPositions_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $16.MoveToJointPositionsRequest.fromBuffer(value),
-      ($16.MoveToJointPositionsResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$16.MoveThroughJointPositionsRequest, $16.MoveThroughJointPositionsResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $18.MoveToJointPositionsRequest.fromBuffer(value),
+      ($18.MoveToJointPositionsResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$18.MoveThroughJointPositionsRequest, $18.MoveThroughJointPositionsResponse&gt;(
       &#39;MoveThroughJointPositions&#39;,
       moveThroughJointPositions_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $16.MoveThroughJointPositionsRequest.fromBuffer(value),
-      ($16.MoveThroughJointPositionsResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$16.MoveThroughJointPositionsStreamedRequest, $16.MoveThroughJointPositionsStreamedResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $18.MoveThroughJointPositionsRequest.fromBuffer(value),
+      ($18.MoveThroughJointPositionsResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$18.MoveThroughJointPositionsStreamedRequest, $18.MoveThroughJointPositionsStreamedResponse&gt;(
       &#39;MoveThroughJointPositionsStreamed&#39;,
       moveThroughJointPositionsStreamed,
       true,
       true,
-      ($core.List&lt;$core.int&gt; value) =&gt; $16.MoveThroughJointPositionsStreamedRequest.fromBuffer(value),
-      ($16.MoveThroughJointPositionsStreamedResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$16.StopRequest, $16.StopResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $18.MoveThroughJointPositionsStreamedRequest.fromBuffer(value),
+      ($18.MoveThroughJointPositionsStreamedResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$18.StopRequest, $18.StopResponse&gt;(
       &#39;Stop&#39;,
       stop_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $16.StopRequest.fromBuffer(value),
-      ($16.StopResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$16.IsMovingRequest, $16.IsMovingResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $18.StopRequest.fromBuffer(value),
+      ($18.StopResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$18.IsMovingRequest, $18.IsMovingResponse&gt;(
       &#39;IsMoving&#39;,
       isMoving_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $16.IsMovingRequest.fromBuffer(value),
-      ($16.IsMovingResponse value) =&gt; value.writeToBuffer()));
+      ($core.List&lt;$core.int&gt; value) =&gt; $18.IsMovingRequest.fromBuffer(value),
+      ($18.IsMovingResponse value) =&gt; value.writeToBuffer()));
   $addMethod($grpc.ServiceMethod&lt;$9.DoCommandRequest, $9.DoCommandResponse&gt;(
       &#39;DoCommand&#39;,
       doCommand_Pre,
@@ -154,27 +154,27 @@
       false,
       ($core.List&lt;$core.int&gt; value) =&gt; $9.Get3DModelsRequest.fromBuffer(value),
       ($9.Get3DModelsResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$16.SetManualModeRequest, $16.SetManualModeResponse&gt;(
+  $addMethod($grpc.ServiceMethod&lt;$18.SetManualModeRequest, $18.SetManualModeResponse&gt;(
       &#39;SetManualMode&#39;,
       setManualMode_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $16.SetManualModeRequest.fromBuffer(value),
-      ($16.SetManualModeResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$16.GetManualModeRequest, $16.GetManualModeResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $18.SetManualModeRequest.fromBuffer(value),
+      ($18.SetManualModeResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$18.GetManualModeRequest, $18.GetManualModeResponse&gt;(
       &#39;GetManualMode&#39;,
       getManualMode_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $16.GetManualModeRequest.fromBuffer(value),
-      ($16.GetManualModeResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$16.GetPropertiesRequest, $16.GetPropertiesResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $18.GetManualModeRequest.fromBuffer(value),
+      ($18.GetManualModeResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$18.GetPropertiesRequest, $18.GetPropertiesResponse&gt;(
       &#39;GetProperties&#39;,
       getProperties_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $16.GetPropertiesRequest.fromBuffer(value),
-      ($16.GetPropertiesResponse value) =&gt; value.writeToBuffer()));
+      ($core.List&lt;$core.int&gt; value) =&gt; $18.GetPropertiesRequest.fromBuffer(value),
+      ($18.GetPropertiesResponse value) =&gt; value.writeToBuffer()));
 }</code></pre>
 </section>
 

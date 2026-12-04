@@ -71,6 +71,7 @@
   <p>Get the <a href="../../viam_sdk/PowerSensorProperties.html">PowerSensorProperties</a> of this <a href="../../viam_sdk/PowerSensor-class.html">PowerSensor</a>, such as whether <a href="../../viam_sdk/PowerSensorClient/batteryPercent.html">batteryPercent</a> is supported.</p>
 <pre class="language-dart"><code>var properties = await myPowerSensor.properties();
 bool batterySupported = properties.isBatteryPercentSupported;
+bool chargingSupported = properties.isChargingSupported;
 </code></pre>
 <p>For more information, see <a href="https://docs.viam.com/reference/apis/components/power-sensor/#getproperties">Power Sensor component</a>.</p>
 </section>

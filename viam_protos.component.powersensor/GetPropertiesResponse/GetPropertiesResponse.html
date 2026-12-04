@@ -55,6 +55,7 @@
     <section class="multi-line-signature">
       
       <span class="name ">GetPropertiesResponse</span>(<wbr>{<ol class="parameter-list"> <li><span class="parameter" id="param-isBatteryPercentSupported"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/bool-class.html">bool</a>?</span> <span class="parameter-name">isBatteryPercentSupported</span>, </span></li>
+<li><span class="parameter" id="param-isChargingSupported"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/bool-class.html">bool</a>?</span> <span class="parameter-name">isChargingSupported</span>, </span></li>
 </ol>})
     </section>
     
@@ -65,10 +66,14 @@
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">factory GetPropertiesResponse({
   $core.bool? isBatteryPercentSupported,
+  $core.bool? isChargingSupported,
 }) {
   final $result = create();
   if (isBatteryPercentSupported != null) {
     $result.isBatteryPercentSupported = isBatteryPercentSupported;
+  }
+  if (isChargingSupported != null) {
+    $result.isChargingSupported = isChargingSupported;
   }
   return $result;
 }</code></pre>

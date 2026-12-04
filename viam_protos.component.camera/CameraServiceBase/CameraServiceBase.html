@@ -63,27 +63,27 @@
 <section class="summary source-code" id="source">
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">CameraServiceBase() {
-  $addMethod($grpc.ServiceMethod&lt;$22.GetImagesRequest, $22.GetImagesResponse&gt;(
+  $addMethod($grpc.ServiceMethod&lt;$24.GetImagesRequest, $24.GetImagesResponse&gt;(
       &#39;GetImages&#39;,
       getImages_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $22.GetImagesRequest.fromBuffer(value),
-      ($22.GetImagesResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$22.GetPointCloudRequest, $22.GetPointCloudResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $24.GetImagesRequest.fromBuffer(value),
+      ($24.GetImagesResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$24.GetPointCloudRequest, $24.GetPointCloudResponse&gt;(
       &#39;GetPointCloud&#39;,
       getPointCloud_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $22.GetPointCloudRequest.fromBuffer(value),
-      ($22.GetPointCloudResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$22.GetPropertiesRequest, $22.GetPropertiesResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $24.GetPointCloudRequest.fromBuffer(value),
+      ($24.GetPointCloudResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$24.GetPropertiesRequest, $24.GetPropertiesResponse&gt;(
       &#39;GetProperties&#39;,
       getProperties_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $22.GetPropertiesRequest.fromBuffer(value),
-      ($22.GetPropertiesResponse value) =&gt; value.writeToBuffer()));
+      ($core.List&lt;$core.int&gt; value) =&gt; $24.GetPropertiesRequest.fromBuffer(value),
+      ($24.GetPropertiesResponse value) =&gt; value.writeToBuffer()));
   $addMethod($grpc.ServiceMethod&lt;$9.DoCommandRequest, $9.DoCommandResponse&gt;(
       &#39;DoCommand&#39;,
       doCommand_Pre,

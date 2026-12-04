@@ -61,6 +61,7 @@
 <li><span class="parameter" id="param-capsule"><span class="type-annotation"><a href="../../viam_protos.common.common/Capsule-class.html">Capsule</a>?</span> <span class="parameter-name">capsule</span>, </span></li>
 <li><span class="parameter" id="param-mesh"><span class="type-annotation"><a href="../../viam_protos.common.common/Mesh-class.html">Mesh</a>?</span> <span class="parameter-name">mesh</span>, </span></li>
 <li><span class="parameter" id="param-pointcloud"><span class="type-annotation"><a href="../../viam_protos.common.common/PointCloud-class.html">PointCloud</a>?</span> <span class="parameter-name">pointcloud</span>, </span></li>
+<li><span class="parameter" id="param-cylinder"><span class="type-annotation"><a href="../../viam_protos.common.common/Cylinder-class.html">Cylinder</a>?</span> <span class="parameter-name">cylinder</span>, </span></li>
 </ol>})
     </section>
     
@@ -77,6 +78,7 @@
   Capsule? capsule,
   Mesh? mesh,
   PointCloud? pointcloud,
+  Cylinder? cylinder,
 }) {
   final $result = create();
   if (center != null) {
@@ -99,6 +101,9 @@
   }
   if (pointcloud != null) {
     $result.pointcloud = pointcloud;
+  }
+  if (cylinder != null) {
+    $result.cylinder = cylinder;
   }
   return $result;
 }</code></pre>
