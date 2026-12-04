@@ -4,6 +4,7 @@ import 'package:fixnum/fixnum.dart';
 
 import '../../protos/app/packages.dart';
 import '../gen/app/v1/app.pbgrpc.dart';
+import '../gen/app/v1/assistant.pb.dart';
 import '../gen/common/v1/common.pb.dart';
 import '../gen/google/protobuf/timestamp.pb.dart';
 import '../utils.dart';
@@ -1010,5 +1011,96 @@ class AppClient {
     final request = GetDevicePushTokensRequest()..appId = appId;
     final GetDevicePushTokensResponse response = await _client.getDevicePushTokens(request);
     return response.deviceTokens;
+  }
+
+  /// Start or continue a turn of a conversation with the Viam assistant, streaming back the assistant's response.
+  ///
+  /// Pass an existing [conversationId] to continue a conversation, or omit it to start a new one.
+  ///
+  /// For more information, see [Fleet Management API](https://docs.viam.com/reference/apis/fleet/).
+  Stream<StreamAssistantTurnResponse> streamAssistantTurn({
+    String? conversationId,
+    AssistantConversationContext? context,
+    String? userMessage,
+    AssistantClientToolResult? clientToolResult,
+    String? model,
+    Iterable<AssistantClientToolDefinition>? clientTools,
+    String? clientInstructions,
+  }) {
+    final request = StreamAssistantTurnRequest(
+      conversationId: conversationId,
+      context: context,
+      userMessage: userMessage,
+      clientToolResult: clientToolResult,
+      model: model,
+      clientTools: clientTools,
+      clientInstructions: clientInstructions,
+    );
+    final response = _client.streamAssistantTurn(request);
+    final stream = response.map((event) => event);
+    return stream.asBroadcastStream(onCancel: (_) => response.cancel());
+  }
+
+  /// Stop an in-progress turn of a conversation with the Viam assistant.
+  ///
+  /// For more information, see [Fleet Management API](https://docs.viam.com/reference/apis/fleet/).
+  Future<void> stopAssistantTurn(String conversationId) async {
+    final request = StopAssistantTurnRequest()..conversationId = conversationId;
+    await _client.stopAssistantTurn(request);
+  }
+
+  /// List the Viam assistant conversations for an organization.
+  ///
+  /// For more information, see [Fleet Management API](https://docs.viam.com/reference/apis/fleet/).
+  Future<ListAssistantConversationsResponse> listAssistantConversations(
+    String organizationId, {
+    int? pageSize,
+    String? pageToken,
+    String? robotId,
+    String? fragmentId,
+    String? inlineModuleId,
+  }) async {
+    final request = ListAssistantConversationsRequest(
+      organizationId: organizationId,
+      pageSize: pageSize,
+      pageToken: pageToken,
+      robotId: robotId,
+      fragmentId: fragmentId,
+      inlineModuleId: inlineModuleId,
+    );
+    return await _client.listAssistantConversations(request);
+  }
+
+  /// Get the transcript and metadata for a Viam assistant conversation.
+  ///
+  /// For more information, see [Fleet Management API](https://docs.viam.com/reference/apis/fleet/).
+  Future<GetAssistantConversationResponse> getAssistantConversation(String conversationId) async {
+    final request = GetAssistantConversationRequest()..conversationId = conversationId;
+    return await _client.getAssistantConversation(request);
+  }
+
+  /// List the models available to the Viam assistant for an organization.
+  ///
+  /// For more information, see [Fleet Management API](https://docs.viam.com/reference/apis/fleet/).
+  Future<ListAssistantModelsResponse> listAssistantModels(String organizationId) async {
+    final request = ListAssistantModelsRequest()..organizationId = organizationId;
+    return await _client.listAssistantModels(request);
+  }
+
+  /// Submit feedback on a Viam assistant conversation.
+  ///
+  /// For more information, see [Fleet Management API](https://docs.viam.com/reference/apis/fleet/).
+  Future<void> submitAssistantFeedback(String conversationId, AssistantFeedbackGrade grade, {String? comment}) async {
+    final request = SubmitAssistantFeedbackRequest(conversationId: conversationId, grade: grade, comment: comment);
+    await _client.submitAssistantFeedback(request);
+  }
+
+  /// Get the Viam assistant usage cost for the current month for the given [context].
+  ///
+  /// For more information, see [Fleet Management API](https://docs.viam.com/reference/apis/fleet/).
+  Future<double> getAssistantUsage({AssistantConversationContext? context}) async {
+    final request = GetAssistantUsageRequest(context: context);
+    final response = await _client.getAssistantUsage(request);
+    return response.organizationMonthCostUsd;
   }
 }

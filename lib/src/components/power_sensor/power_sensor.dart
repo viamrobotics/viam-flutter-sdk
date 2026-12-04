@@ -12,6 +12,9 @@ typedef Current = GetCurrentResponse;
 /// {@category Viam SDK}
 typedef PowerSensorProperties = GetPropertiesResponse;
 
+/// {@category Viam SDK}
+typedef BatteryPercent = GetBatteryPercentResponse;
+
 /// {@category Components}
 /// PowerSensor reports information about voltage, current, and power.
 ///
@@ -63,20 +66,24 @@ abstract class PowerSensor extends Resource {
   /// For more information, see [Power Sensor component](https://docs.viam.com/reference/apis/components/power-sensor/#getpower).
   Future<double> power({Map<String, dynamic>? extra});
 
-  /// Get the remaining battery charge, as a percentage from 0 to 100.
+  /// Get the remaining battery charge, as a percentage from 0 to 100, and whether
+  /// the battery is currently charging.
   ///
   /// ```
   /// var batteryPercent = await myPowerSensor.batteryPercent();
+  /// double percent = batteryPercent.percent;
+  /// bool isCharging = batteryPercent.isCharging;
   /// ```
   ///
   /// For more information, see [Power Sensor component](https://docs.viam.com/reference/apis/components/power-sensor/#getbatterypercent).
-  Future<double> batteryPercent({Map<String, dynamic>? extra});
+  Future<BatteryPercent> batteryPercent({Map<String, dynamic>? extra});
 
   /// Get the [PowerSensorProperties] of this [PowerSensor], such as whether [batteryPercent] is supported.
   ///
   /// ```
   /// var properties = await myPowerSensor.properties();
   /// bool batterySupported = properties.isBatteryPercentSupported;
+  /// bool chargingSupported = properties.isChargingSupported;
   /// ```
   ///
   /// For more information, see [Power Sensor component](https://docs.viam.com/reference/apis/components/power-sensor/#getproperties).

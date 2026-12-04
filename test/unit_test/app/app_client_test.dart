@@ -2,6 +2,7 @@ import 'package:fixnum/fixnum.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mockito/mockito.dart';
 import 'package:viam_sdk/protos/app/app.dart';
+import 'package:viam_sdk/protos/app/assistant.dart';
 import 'package:viam_sdk/protos/app/packages.dart';
 import 'package:viam_sdk/protos/common/common.dart';
 import 'package:viam_sdk/src/app/app.dart';
@@ -977,6 +978,57 @@ void main() {
       when(serviceClient.updateRobotPartMetadata(any)).thenAnswer((_) => MockResponseFuture.value(UpdateRobotPartMetadataResponse()));
       await appClient.updateRobotPartMetadata('orgId', {'key': 'value'});
       verify(serviceClient.updateRobotPartMetadata(any)).called(1);
+    });
+
+    test('streamAssistantTurn', () async {
+      final expected = StreamAssistantTurnResponse()..textDelta = (AssistantTextDelta()..text = 'hello');
+      when(serviceClient.streamAssistantTurn(any)).thenAnswer((_) => MockResponseStream.list([expected]));
+      final stream = appClient.streamAssistantTurn(conversationId: 'conversationId', userMessage: 'hi');
+      expect(stream, emitsInOrder([emits(expected), emitsDone]));
+    });
+
+    test('stopAssistantTurn', () async {
+      when(serviceClient.stopAssistantTurn(any)).thenAnswer((_) => MockResponseFuture.value(StopAssistantTurnResponse()));
+      await appClient.stopAssistantTurn('conversationId');
+      verify(serviceClient.stopAssistantTurn(any)).called(1);
+    });
+
+    test('listAssistantConversations', () async {
+      final expected = ListAssistantConversationsResponse()
+        ..conversations.add(AssistantConversationListItem()..conversationId = 'conversationId')
+        ..nextPageToken = 'nextPageToken';
+      when(serviceClient.listAssistantConversations(any)).thenAnswer((_) => MockResponseFuture.value(expected));
+      final response = await appClient.listAssistantConversations('orgId');
+      expect(response, equals(expected));
+    });
+
+    test('getAssistantConversation', () async {
+      final expected = GetAssistantConversationResponse()..model = 'model';
+      when(serviceClient.getAssistantConversation(any)).thenAnswer((_) => MockResponseFuture.value(expected));
+      final response = await appClient.getAssistantConversation('conversationId');
+      expect(response, equals(expected));
+    });
+
+    test('listAssistantModels', () async {
+      final expected = ListAssistantModelsResponse()
+        ..models.add(AssistantModel()..id = 'modelId')
+        ..defaultModel = 'modelId';
+      when(serviceClient.listAssistantModels(any)).thenAnswer((_) => MockResponseFuture.value(expected));
+      final response = await appClient.listAssistantModels('orgId');
+      expect(response, equals(expected));
+    });
+
+    test('submitAssistantFeedback', () async {
+      when(serviceClient.submitAssistantFeedback(any)).thenAnswer((_) => MockResponseFuture.value(SubmitAssistantFeedbackResponse()));
+      await appClient.submitAssistantFeedback('conversationId', AssistantFeedbackGrade.ASSISTANT_FEEDBACK_GRADE_POSITIVE, comment: 'nice');
+      verify(serviceClient.submitAssistantFeedback(any)).called(1);
+    });
+
+    test('getAssistantUsage', () async {
+      final expected = GetAssistantUsageResponse()..organizationMonthCostUsd = 1.5;
+      when(serviceClient.getAssistantUsage(any)).thenAnswer((_) => MockResponseFuture.value(expected));
+      final response = await appClient.getAssistantUsage();
+      expect(response, expected.organizationMonthCostUsd);
     });
   });
 }
