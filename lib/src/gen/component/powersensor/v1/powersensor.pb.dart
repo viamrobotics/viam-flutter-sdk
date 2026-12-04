@@ -13,12 +13,12 @@ import 'dart:core' as $core;
 
 import 'package:protobuf/protobuf.dart' as $pb;
 
-import '../../../google/protobuf/struct.pb.dart' as $49;
+import '../../../google/protobuf/struct.pb.dart' as $50;
 
 class GetVoltageRequest extends $pb.GeneratedMessage {
   factory GetVoltageRequest({
     $core.String? name,
-    $49.Struct? extra,
+    $50.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -35,7 +35,7 @@ class GetVoltageRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetVoltageRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.powersensor.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$49.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -72,15 +72,15 @@ class GetVoltageRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $49.Struct get extra => $_getN(1);
+  $50.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($49.Struct v) { setField(99, v); }
+  set extra($50.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $49.Struct ensureExtra() => $_ensure(1);
+  $50.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetVoltageResponse extends $pb.GeneratedMessage {
@@ -152,7 +152,7 @@ class GetVoltageResponse extends $pb.GeneratedMessage {
 class GetCurrentRequest extends $pb.GeneratedMessage {
   factory GetCurrentRequest({
     $core.String? name,
-    $49.Struct? extra,
+    $50.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -169,7 +169,7 @@ class GetCurrentRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetCurrentRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.powersensor.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$49.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -206,15 +206,15 @@ class GetCurrentRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $49.Struct get extra => $_getN(1);
+  $50.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($49.Struct v) { setField(99, v); }
+  set extra($50.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $49.Struct ensureExtra() => $_ensure(1);
+  $50.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetCurrentResponse extends $pb.GeneratedMessage {
@@ -286,7 +286,7 @@ class GetCurrentResponse extends $pb.GeneratedMessage {
 class GetPowerRequest extends $pb.GeneratedMessage {
   factory GetPowerRequest({
     $core.String? name,
-    $49.Struct? extra,
+    $50.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -303,7 +303,7 @@ class GetPowerRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetPowerRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.powersensor.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$49.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -340,15 +340,15 @@ class GetPowerRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $49.Struct get extra => $_getN(1);
+  $50.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($49.Struct v) { setField(99, v); }
+  set extra($50.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $49.Struct ensureExtra() => $_ensure(1);
+  $50.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetPowerResponse extends $pb.GeneratedMessage {
@@ -405,7 +405,7 @@ class GetPowerResponse extends $pb.GeneratedMessage {
 class GetBatteryPercentRequest extends $pb.GeneratedMessage {
   factory GetBatteryPercentRequest({
     $core.String? name,
-    $49.Struct? extra,
+    $50.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -422,7 +422,7 @@ class GetBatteryPercentRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetBatteryPercentRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.powersensor.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$49.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -459,24 +459,28 @@ class GetBatteryPercentRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $49.Struct get extra => $_getN(1);
+  $50.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($49.Struct v) { setField(99, v); }
+  set extra($50.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $49.Struct ensureExtra() => $_ensure(1);
+  $50.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetBatteryPercentResponse extends $pb.GeneratedMessage {
   factory GetBatteryPercentResponse({
     $core.double? percent,
+    $core.bool? isCharging,
   }) {
     final $result = create();
     if (percent != null) {
       $result.percent = percent;
+    }
+    if (isCharging != null) {
+      $result.isCharging = isCharging;
     }
     return $result;
   }
@@ -486,6 +490,7 @@ class GetBatteryPercentResponse extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetBatteryPercentResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.powersensor.v1'), createEmptyInstance: create)
     ..a<$core.double>(1, _omitFieldNames ? '' : 'percent', $pb.PbFieldType.OD)
+    ..aOB(2, _omitFieldNames ? '' : 'isCharging')
     ..hasRequiredFields = false
   ;
 
@@ -519,12 +524,22 @@ class GetBatteryPercentResponse extends $pb.GeneratedMessage {
   $core.bool hasPercent() => $_has(0);
   @$pb.TagNumber(1)
   void clearPercent() => clearField(1);
+
+  /// Whether the battery is charging. Only meaningful when GetProperties reports is_charging_supported.
+  @$pb.TagNumber(2)
+  $core.bool get isCharging => $_getBF(1);
+  @$pb.TagNumber(2)
+  set isCharging($core.bool v) { $_setBool(1, v); }
+  @$pb.TagNumber(2)
+  $core.bool hasIsCharging() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearIsCharging() => clearField(2);
 }
 
 class GetPropertiesRequest extends $pb.GeneratedMessage {
   factory GetPropertiesRequest({
     $core.String? name,
-    $49.Struct? extra,
+    $50.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -541,7 +556,7 @@ class GetPropertiesRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetPropertiesRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.powersensor.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$49.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $49.Struct.create)
+    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -578,24 +593,28 @@ class GetPropertiesRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $49.Struct get extra => $_getN(1);
+  $50.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($49.Struct v) { setField(99, v); }
+  set extra($50.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $49.Struct ensureExtra() => $_ensure(1);
+  $50.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetPropertiesResponse extends $pb.GeneratedMessage {
   factory GetPropertiesResponse({
     $core.bool? isBatteryPercentSupported,
+    $core.bool? isChargingSupported,
   }) {
     final $result = create();
     if (isBatteryPercentSupported != null) {
       $result.isBatteryPercentSupported = isBatteryPercentSupported;
+    }
+    if (isChargingSupported != null) {
+      $result.isChargingSupported = isChargingSupported;
     }
     return $result;
   }
@@ -605,6 +624,7 @@ class GetPropertiesResponse extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetPropertiesResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.powersensor.v1'), createEmptyInstance: create)
     ..aOB(1, _omitFieldNames ? '' : 'isBatteryPercentSupported')
+    ..aOB(2, _omitFieldNames ? '' : 'isChargingSupported')
     ..hasRequiredFields = false
   ;
 
@@ -638,6 +658,16 @@ class GetPropertiesResponse extends $pb.GeneratedMessage {
   $core.bool hasIsBatteryPercentSupported() => $_has(0);
   @$pb.TagNumber(1)
   void clearIsBatteryPercentSupported() => clearField(1);
+
+  /// Whether GetBatteryPercent reports a meaningful is_charging
+  @$pb.TagNumber(2)
+  $core.bool get isChargingSupported => $_getBF(1);
+  @$pb.TagNumber(2)
+  set isChargingSupported($core.bool v) { $_setBool(1, v); }
+  @$pb.TagNumber(2)
+  $core.bool hasIsChargingSupported() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearIsChargingSupported() => clearField(2);
 }
 
 

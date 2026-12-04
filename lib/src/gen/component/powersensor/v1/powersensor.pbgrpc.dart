@@ -16,32 +16,32 @@ import 'package:grpc/service_api.dart' as $grpc;
 import 'package:protobuf/protobuf.dart' as $pb;
 
 import '../../../common/v1/common.pb.dart' as $9;
-import 'powersensor.pb.dart' as $30;
+import 'powersensor.pb.dart' as $32;
 
 export 'powersensor.pb.dart';
 
 @$pb.GrpcServiceName('viam.component.powersensor.v1.PowerSensorService')
 class PowerSensorServiceClient extends $grpc.Client {
-  static final _$getVoltage = $grpc.ClientMethod<$30.GetVoltageRequest, $30.GetVoltageResponse>(
+  static final _$getVoltage = $grpc.ClientMethod<$32.GetVoltageRequest, $32.GetVoltageResponse>(
       '/viam.component.powersensor.v1.PowerSensorService/GetVoltage',
-      ($30.GetVoltageRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $30.GetVoltageResponse.fromBuffer(value));
-  static final _$getCurrent = $grpc.ClientMethod<$30.GetCurrentRequest, $30.GetCurrentResponse>(
+      ($32.GetVoltageRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $32.GetVoltageResponse.fromBuffer(value));
+  static final _$getCurrent = $grpc.ClientMethod<$32.GetCurrentRequest, $32.GetCurrentResponse>(
       '/viam.component.powersensor.v1.PowerSensorService/GetCurrent',
-      ($30.GetCurrentRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $30.GetCurrentResponse.fromBuffer(value));
-  static final _$getPower = $grpc.ClientMethod<$30.GetPowerRequest, $30.GetPowerResponse>(
+      ($32.GetCurrentRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $32.GetCurrentResponse.fromBuffer(value));
+  static final _$getPower = $grpc.ClientMethod<$32.GetPowerRequest, $32.GetPowerResponse>(
       '/viam.component.powersensor.v1.PowerSensorService/GetPower',
-      ($30.GetPowerRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $30.GetPowerResponse.fromBuffer(value));
-  static final _$getBatteryPercent = $grpc.ClientMethod<$30.GetBatteryPercentRequest, $30.GetBatteryPercentResponse>(
+      ($32.GetPowerRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $32.GetPowerResponse.fromBuffer(value));
+  static final _$getBatteryPercent = $grpc.ClientMethod<$32.GetBatteryPercentRequest, $32.GetBatteryPercentResponse>(
       '/viam.component.powersensor.v1.PowerSensorService/GetBatteryPercent',
-      ($30.GetBatteryPercentRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $30.GetBatteryPercentResponse.fromBuffer(value));
-  static final _$getProperties = $grpc.ClientMethod<$30.GetPropertiesRequest, $30.GetPropertiesResponse>(
+      ($32.GetBatteryPercentRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $32.GetBatteryPercentResponse.fromBuffer(value));
+  static final _$getProperties = $grpc.ClientMethod<$32.GetPropertiesRequest, $32.GetPropertiesResponse>(
       '/viam.component.powersensor.v1.PowerSensorService/GetProperties',
-      ($30.GetPropertiesRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $30.GetPropertiesResponse.fromBuffer(value));
+      ($32.GetPropertiesRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $32.GetPropertiesResponse.fromBuffer(value));
   static final _$getReadings = $grpc.ClientMethod<$9.GetReadingsRequest, $9.GetReadingsResponse>(
       '/viam.component.powersensor.v1.PowerSensorService/GetReadings',
       ($9.GetReadingsRequest value) => value.writeToBuffer(),
@@ -61,23 +61,23 @@ class PowerSensorServiceClient extends $grpc.Client {
       : super(channel, options: options,
         interceptors: interceptors);
 
-  $grpc.ResponseFuture<$30.GetVoltageResponse> getVoltage($30.GetVoltageRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$32.GetVoltageResponse> getVoltage($32.GetVoltageRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getVoltage, request, options: options);
   }
 
-  $grpc.ResponseFuture<$30.GetCurrentResponse> getCurrent($30.GetCurrentRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$32.GetCurrentResponse> getCurrent($32.GetCurrentRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getCurrent, request, options: options);
   }
 
-  $grpc.ResponseFuture<$30.GetPowerResponse> getPower($30.GetPowerRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$32.GetPowerResponse> getPower($32.GetPowerRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getPower, request, options: options);
   }
 
-  $grpc.ResponseFuture<$30.GetBatteryPercentResponse> getBatteryPercent($30.GetBatteryPercentRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$32.GetBatteryPercentResponse> getBatteryPercent($32.GetBatteryPercentRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getBatteryPercent, request, options: options);
   }
 
-  $grpc.ResponseFuture<$30.GetPropertiesResponse> getProperties($30.GetPropertiesRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$32.GetPropertiesResponse> getProperties($32.GetPropertiesRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getProperties, request, options: options);
   }
 
@@ -99,41 +99,41 @@ abstract class PowerSensorServiceBase extends $grpc.Service {
   $core.String get $name => 'viam.component.powersensor.v1.PowerSensorService';
 
   PowerSensorServiceBase() {
-    $addMethod($grpc.ServiceMethod<$30.GetVoltageRequest, $30.GetVoltageResponse>(
+    $addMethod($grpc.ServiceMethod<$32.GetVoltageRequest, $32.GetVoltageResponse>(
         'GetVoltage',
         getVoltage_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $30.GetVoltageRequest.fromBuffer(value),
-        ($30.GetVoltageResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$30.GetCurrentRequest, $30.GetCurrentResponse>(
+        ($core.List<$core.int> value) => $32.GetVoltageRequest.fromBuffer(value),
+        ($32.GetVoltageResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$32.GetCurrentRequest, $32.GetCurrentResponse>(
         'GetCurrent',
         getCurrent_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $30.GetCurrentRequest.fromBuffer(value),
-        ($30.GetCurrentResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$30.GetPowerRequest, $30.GetPowerResponse>(
+        ($core.List<$core.int> value) => $32.GetCurrentRequest.fromBuffer(value),
+        ($32.GetCurrentResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$32.GetPowerRequest, $32.GetPowerResponse>(
         'GetPower',
         getPower_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $30.GetPowerRequest.fromBuffer(value),
-        ($30.GetPowerResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$30.GetBatteryPercentRequest, $30.GetBatteryPercentResponse>(
+        ($core.List<$core.int> value) => $32.GetPowerRequest.fromBuffer(value),
+        ($32.GetPowerResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$32.GetBatteryPercentRequest, $32.GetBatteryPercentResponse>(
         'GetBatteryPercent',
         getBatteryPercent_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $30.GetBatteryPercentRequest.fromBuffer(value),
-        ($30.GetBatteryPercentResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$30.GetPropertiesRequest, $30.GetPropertiesResponse>(
+        ($core.List<$core.int> value) => $32.GetBatteryPercentRequest.fromBuffer(value),
+        ($32.GetBatteryPercentResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$32.GetPropertiesRequest, $32.GetPropertiesResponse>(
         'GetProperties',
         getProperties_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $30.GetPropertiesRequest.fromBuffer(value),
-        ($30.GetPropertiesResponse value) => value.writeToBuffer()));
+        ($core.List<$core.int> value) => $32.GetPropertiesRequest.fromBuffer(value),
+        ($32.GetPropertiesResponse value) => value.writeToBuffer()));
     $addMethod($grpc.ServiceMethod<$9.GetReadingsRequest, $9.GetReadingsResponse>(
         'GetReadings',
         getReadings_Pre,
@@ -157,23 +157,23 @@ abstract class PowerSensorServiceBase extends $grpc.Service {
         ($9.GetStatusResponse value) => value.writeToBuffer()));
   }
 
-  $async.Future<$30.GetVoltageResponse> getVoltage_Pre($grpc.ServiceCall call, $async.Future<$30.GetVoltageRequest> request) async {
+  $async.Future<$32.GetVoltageResponse> getVoltage_Pre($grpc.ServiceCall call, $async.Future<$32.GetVoltageRequest> request) async {
     return getVoltage(call, await request);
   }
 
-  $async.Future<$30.GetCurrentResponse> getCurrent_Pre($grpc.ServiceCall call, $async.Future<$30.GetCurrentRequest> request) async {
+  $async.Future<$32.GetCurrentResponse> getCurrent_Pre($grpc.ServiceCall call, $async.Future<$32.GetCurrentRequest> request) async {
     return getCurrent(call, await request);
   }
 
-  $async.Future<$30.GetPowerResponse> getPower_Pre($grpc.ServiceCall call, $async.Future<$30.GetPowerRequest> request) async {
+  $async.Future<$32.GetPowerResponse> getPower_Pre($grpc.ServiceCall call, $async.Future<$32.GetPowerRequest> request) async {
     return getPower(call, await request);
   }
 
-  $async.Future<$30.GetBatteryPercentResponse> getBatteryPercent_Pre($grpc.ServiceCall call, $async.Future<$30.GetBatteryPercentRequest> request) async {
+  $async.Future<$32.GetBatteryPercentResponse> getBatteryPercent_Pre($grpc.ServiceCall call, $async.Future<$32.GetBatteryPercentRequest> request) async {
     return getBatteryPercent(call, await request);
   }
 
-  $async.Future<$30.GetPropertiesResponse> getProperties_Pre($grpc.ServiceCall call, $async.Future<$30.GetPropertiesRequest> request) async {
+  $async.Future<$32.GetPropertiesResponse> getProperties_Pre($grpc.ServiceCall call, $async.Future<$32.GetPropertiesRequest> request) async {
     return getProperties(call, await request);
   }
 
@@ -189,11 +189,11 @@ abstract class PowerSensorServiceBase extends $grpc.Service {
     return getStatus(call, await request);
   }
 
-  $async.Future<$30.GetVoltageResponse> getVoltage($grpc.ServiceCall call, $30.GetVoltageRequest request);
-  $async.Future<$30.GetCurrentResponse> getCurrent($grpc.ServiceCall call, $30.GetCurrentRequest request);
-  $async.Future<$30.GetPowerResponse> getPower($grpc.ServiceCall call, $30.GetPowerRequest request);
-  $async.Future<$30.GetBatteryPercentResponse> getBatteryPercent($grpc.ServiceCall call, $30.GetBatteryPercentRequest request);
-  $async.Future<$30.GetPropertiesResponse> getProperties($grpc.ServiceCall call, $30.GetPropertiesRequest request);
+  $async.Future<$32.GetVoltageResponse> getVoltage($grpc.ServiceCall call, $32.GetVoltageRequest request);
+  $async.Future<$32.GetCurrentResponse> getCurrent($grpc.ServiceCall call, $32.GetCurrentRequest request);
+  $async.Future<$32.GetPowerResponse> getPower($grpc.ServiceCall call, $32.GetPowerRequest request);
+  $async.Future<$32.GetBatteryPercentResponse> getBatteryPercent($grpc.ServiceCall call, $32.GetBatteryPercentRequest request);
+  $async.Future<$32.GetPropertiesResponse> getProperties($grpc.ServiceCall call, $32.GetPropertiesRequest request);
   $async.Future<$9.GetReadingsResponse> getReadings($grpc.ServiceCall call, $9.GetReadingsRequest request);
   $async.Future<$9.DoCommandResponse> doCommand($grpc.ServiceCall call, $9.DoCommandRequest request);
   $async.Future<$9.GetStatusResponse> getStatus($grpc.ServiceCall call, $9.GetStatusRequest request);

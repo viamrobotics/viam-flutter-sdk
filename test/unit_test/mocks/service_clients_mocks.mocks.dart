@@ -11,45 +11,46 @@ import 'package:grpc/src/client/call.dart' as _i3;
 import 'package:grpc/src/client/channel.dart' as _i5;
 import 'package:grpc/src/client/connection.dart' as _i2;
 import 'package:mockito/mockito.dart' as _i1;
-import 'package:viam_sdk/src/gen/app/data/v1/data.pb.dart' as _i14;
-import 'package:viam_sdk/src/gen/app/data/v1/data.pbgrpc.dart' as _i13;
-import 'package:viam_sdk/src/gen/app/dataset/v1/dataset.pb.dart' as _i29;
-import 'package:viam_sdk/src/gen/app/dataset/v1/dataset.pbgrpc.dart' as _i28;
-import 'package:viam_sdk/src/gen/app/mltraining/v1/ml_training.pb.dart' as _i27;
+import 'package:viam_sdk/src/gen/app/data/v1/data.pb.dart' as _i15;
+import 'package:viam_sdk/src/gen/app/data/v1/data.pbgrpc.dart' as _i14;
+import 'package:viam_sdk/src/gen/app/dataset/v1/dataset.pb.dart' as _i30;
+import 'package:viam_sdk/src/gen/app/dataset/v1/dataset.pbgrpc.dart' as _i29;
+import 'package:viam_sdk/src/gen/app/mltraining/v1/ml_training.pb.dart' as _i28;
 import 'package:viam_sdk/src/gen/app/mltraining/v1/ml_training.pbgrpc.dart'
-    as _i26;
+    as _i27;
 import 'package:viam_sdk/src/gen/app/v1/app.pb.dart' as _i12;
 import 'package:viam_sdk/src/gen/app/v1/app.pbgrpc.dart' as _i11;
-import 'package:viam_sdk/src/gen/app/v1/billing.pb.dart' as _i25;
-import 'package:viam_sdk/src/gen/app/v1/billing.pbgrpc.dart' as _i24;
+import 'package:viam_sdk/src/gen/app/v1/assistant.pb.dart' as _i13;
+import 'package:viam_sdk/src/gen/app/v1/billing.pb.dart' as _i26;
+import 'package:viam_sdk/src/gen/app/v1/billing.pbgrpc.dart' as _i25;
 import 'package:viam_sdk/src/gen/app/v1/robot.pb.dart' as _i10;
 import 'package:viam_sdk/src/gen/app/v1/robot.pbgrpc.dart' as _i9;
-import 'package:viam_sdk/src/gen/common/v1/common.pb.dart' as _i19;
-import 'package:viam_sdk/src/gen/provisioning/v1/provisioning.pb.dart' as _i16;
+import 'package:viam_sdk/src/gen/common/v1/common.pb.dart' as _i20;
+import 'package:viam_sdk/src/gen/provisioning/v1/provisioning.pb.dart' as _i17;
 import 'package:viam_sdk/src/gen/provisioning/v1/provisioning.pbgrpc.dart'
-    as _i15;
+    as _i16;
 import 'package:viam_sdk/src/gen/robot/v1/robot.pb.dart' as _i8;
 import 'package:viam_sdk/src/gen/robot/v1/robot.pbgrpc.dart' as _i7;
 import 'package:viam_sdk/src/gen/service/datamanager/v1/data_manager.pb.dart'
-    as _i31;
-import 'package:viam_sdk/src/gen/service/datamanager/v1/data_manager.pbgrpc.dart'
-    as _i30;
-import 'package:viam_sdk/src/gen/service/discovery/v1/discovery.pb.dart'
-    as _i33;
-import 'package:viam_sdk/src/gen/service/discovery/v1/discovery.pbgrpc.dart'
     as _i32;
-import 'package:viam_sdk/src/gen/service/generic/v1/generic.pbgrpc.dart'
+import 'package:viam_sdk/src/gen/service/datamanager/v1/data_manager.pbgrpc.dart'
+    as _i31;
+import 'package:viam_sdk/src/gen/service/discovery/v1/discovery.pb.dart'
     as _i34;
-import 'package:viam_sdk/src/gen/service/motion/v1/motion.pb.dart' as _i21;
-import 'package:viam_sdk/src/gen/service/motion/v1/motion.pbgrpc.dart' as _i20;
+import 'package:viam_sdk/src/gen/service/discovery/v1/discovery.pbgrpc.dart'
+    as _i33;
+import 'package:viam_sdk/src/gen/service/generic/v1/generic.pbgrpc.dart'
+    as _i35;
+import 'package:viam_sdk/src/gen/service/motion/v1/motion.pb.dart' as _i22;
+import 'package:viam_sdk/src/gen/service/motion/v1/motion.pbgrpc.dart' as _i21;
 import 'package:viam_sdk/src/gen/service/navigation/v1/navigation.pb.dart'
-    as _i23;
+    as _i24;
 import 'package:viam_sdk/src/gen/service/navigation/v1/navigation.pbgrpc.dart'
-    as _i22;
-import 'package:viam_sdk/src/gen/service/video/v1/video.pb.dart' as _i36;
-import 'package:viam_sdk/src/gen/service/video/v1/video.pbgrpc.dart' as _i35;
-import 'package:viam_sdk/src/gen/service/vision/v1/vision.pb.dart' as _i18;
-import 'package:viam_sdk/src/gen/service/vision/v1/vision.pbgrpc.dart' as _i17;
+    as _i23;
+import 'package:viam_sdk/src/gen/service/video/v1/video.pb.dart' as _i37;
+import 'package:viam_sdk/src/gen/service/video/v1/video.pbgrpc.dart' as _i36;
+import 'package:viam_sdk/src/gen/service/vision/v1/vision.pb.dart' as _i19;
+import 'package:viam_sdk/src/gen/service/vision/v1/vision.pbgrpc.dart' as _i18;
 
 // ignore_for_file: type=lint
 // ignore_for_file: avoid_redundant_argument_values
@@ -69,46 +70,26 @@ import 'package:viam_sdk/src/gen/service/vision/v1/vision.pbgrpc.dart' as _i17;
 
 class _FakeClientConnection_0 extends _i1.SmartFake
     implements _i2.ClientConnection {
-  _FakeClientConnection_0(
-    Object parent,
-    Invocation parentInvocation,
-  ) : super(
-          parent,
-          parentInvocation,
-        );
+  _FakeClientConnection_0(Object parent, Invocation parentInvocation)
+    : super(parent, parentInvocation);
 }
 
 class _FakeClientCall_1<Q1, R1> extends _i1.SmartFake
     implements _i3.ClientCall<Q1, R1> {
-  _FakeClientCall_1(
-    Object parent,
-    Invocation parentInvocation,
-  ) : super(
-          parent,
-          parentInvocation,
-        );
+  _FakeClientCall_1(Object parent, Invocation parentInvocation)
+    : super(parent, parentInvocation);
 }
 
 class _FakeResponseFuture_2<R> extends _i1.SmartFake
     implements _i4.ResponseFuture<R> {
-  _FakeResponseFuture_2(
-    Object parent,
-    Invocation parentInvocation,
-  ) : super(
-          parent,
-          parentInvocation,
-        );
+  _FakeResponseFuture_2(Object parent, Invocation parentInvocation)
+    : super(parent, parentInvocation);
 }
 
 class _FakeResponseStream_3<R> extends _i1.SmartFake
     implements _i4.ResponseStream<R> {
-  _FakeResponseStream_3(
-    Object parent,
-    Invocation parentInvocation,
-  ) : super(
-          parent,
-          parentInvocation,
-        );
+  _FakeResponseStream_3(Object parent, Invocation parentInvocation)
+    : super(parent, parentInvocation);
 }
 
 /// A class which mocks [ClientChannelBase].
@@ -125,108 +106,58 @@ class MockClientChannelBase extends _i1.Mock implements _i5.ClientChannelBase {
 
   @override
   _i6.Future<void> shutdown() => (super.noSuchMethod(
-        Invocation.method(
-          #shutdown,
-          [],
-        ),
-        returnValue: _i6.Future<void>.value(),
-        returnValueForMissingStub: _i6.Future<void>.value(),
-      ) as _i6.Future<void>);
+    Invocation.method(#shutdown, []),
+    returnValue: _i6.Future<void>.value(),
+    returnValueForMissingStub: _i6.Future<void>.value(),
+  ) as _i6.Future<void>);
 
   @override
   _i6.Future<void> terminate() => (super.noSuchMethod(
-        Invocation.method(
-          #terminate,
-          [],
-        ),
-        returnValue: _i6.Future<void>.value(),
-        returnValueForMissingStub: _i6.Future<void>.value(),
-      ) as _i6.Future<void>);
+    Invocation.method(#terminate, []),
+    returnValue: _i6.Future<void>.value(),
+    returnValueForMissingStub: _i6.Future<void>.value(),
+  ) as _i6.Future<void>);
 
   @override
   _i2.ClientConnection createConnection() => (super.noSuchMethod(
-        Invocation.method(
-          #createConnection,
-          [],
-        ),
-        returnValue: _FakeClientConnection_0(
-          this,
-          Invocation.method(
-            #createConnection,
-            [],
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientConnection_0(
-          this,
-          Invocation.method(
-            #createConnection,
-            [],
-          ),
-        ),
-      ) as _i2.ClientConnection);
+    Invocation.method(#createConnection, []),
+    returnValue: _FakeClientConnection_0(
+      this,
+      Invocation.method(#createConnection, []),
+    ),
+    returnValueForMissingStub: _FakeClientConnection_0(
+      this,
+      Invocation.method(#createConnection, []),
+    ),
+  ) as _i2.ClientConnection);
 
   @override
   _i6.Future<_i2.ClientConnection> getConnection() => (super.noSuchMethod(
-        Invocation.method(
-          #getConnection,
-          [],
-        ),
-        returnValue:
-            _i6.Future<_i2.ClientConnection>.value(_FakeClientConnection_0(
-          this,
-          Invocation.method(
-            #getConnection,
-            [],
-          ),
-        )),
-        returnValueForMissingStub:
-            _i6.Future<_i2.ClientConnection>.value(_FakeClientConnection_0(
-          this,
-          Invocation.method(
-            #getConnection,
-            [],
-          ),
-        )),
-      ) as _i6.Future<_i2.ClientConnection>);
+    Invocation.method(#getConnection, []),
+    returnValue: _i6.Future<_i2.ClientConnection>.value(
+      _FakeClientConnection_0(this, Invocation.method(#getConnection, [])),
+    ),
+    returnValueForMissingStub: _i6.Future<_i2.ClientConnection>.value(
+      _FakeClientConnection_0(this, Invocation.method(#getConnection, [])),
+    ),
+  ) as _i6.Future<_i2.ClientConnection>);
 
   @override
   _i3.ClientCall<Q, R> createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests,
     _i4.CallOptions? options,
-  ) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createCall,
-          [
-            method,
-            requests,
-            options,
-          ],
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #createCall,
-            [
-              method,
-              requests,
-              options,
-            ],
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #createCall,
-            [
-              method,
-              requests,
-              options,
-            ],
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#createCall, [method, requests, options]),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#createCall, [method, requests, options]),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#createCall, [method, requests, options]),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 }
 
 /// A class which mocks [RobotServiceClient].
@@ -238,104 +169,62 @@ class MockRobotServiceClient extends _i1.Mock
   _i4.ResponseFuture<_i8.GetOperationsResponse> getOperations(
     _i8.GetOperationsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getOperations,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.GetOperationsResponse>(
-          this,
-          Invocation.method(
-            #getOperations,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.GetOperationsResponse>(
-          this,
-          Invocation.method(
-            #getOperations,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.GetOperationsResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getOperations, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.GetOperationsResponse>(
+      this,
+      Invocation.method(#getOperations, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.GetOperationsResponse>(
+      this,
+      Invocation.method(#getOperations, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.GetOperationsResponse>);
 
   @override
   _i4.ResponseFuture<_i8.GetSessionsResponse> getSessions(
     _i8.GetSessionsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getSessions,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.GetSessionsResponse>(
-          this,
-          Invocation.method(
-            #getSessions,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.GetSessionsResponse>(
-          this,
-          Invocation.method(
-            #getSessions,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.GetSessionsResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getSessions, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.GetSessionsResponse>(
+      this,
+      Invocation.method(#getSessions, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.GetSessionsResponse>(
+      this,
+      Invocation.method(#getSessions, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.GetSessionsResponse>);
 
   @override
   _i4.ResponseFuture<_i8.ResourceNamesResponse> resourceNames(
     _i8.ResourceNamesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #resourceNames,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.ResourceNamesResponse>(
-          this,
-          Invocation.method(
-            #resourceNames,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.ResourceNamesResponse>(
-          this,
-          Invocation.method(
-            #resourceNames,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.ResourceNamesResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#resourceNames, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.ResourceNamesResponse>(
+      this,
+      Invocation.method(#resourceNames, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.ResourceNamesResponse>(
+      this,
+      Invocation.method(#resourceNames, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.ResourceNamesResponse>);
 
   @override
   _i4.ResponseFuture<_i8.ResourceRPCSubtypesResponse> resourceRPCSubtypes(
     _i8.ResourceRPCSubtypesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #resourceRPCSubtypes,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.ResourceRPCSubtypesResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#resourceRPCSubtypes, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.ResourceRPCSubtypesResponse>(
+      this,
+      Invocation.method(#resourceRPCSubtypes, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i8.ResourceRPCSubtypesResponse>(
           this,
           Invocation.method(
             #resourceRPCSubtypes,
@@ -343,89 +232,54 @@ class MockRobotServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.ResourceRPCSubtypesResponse>(
-          this,
-          Invocation.method(
-            #resourceRPCSubtypes,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.ResourceRPCSubtypesResponse>);
+  ) as _i4.ResponseFuture<_i8.ResourceRPCSubtypesResponse>);
 
   @override
   _i4.ResponseFuture<_i8.CancelOperationResponse> cancelOperation(
     _i8.CancelOperationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #cancelOperation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.CancelOperationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#cancelOperation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.CancelOperationResponse>(
+      this,
+      Invocation.method(#cancelOperation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i8.CancelOperationResponse>(
           this,
-          Invocation.method(
-            #cancelOperation,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#cancelOperation, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.CancelOperationResponse>(
-          this,
-          Invocation.method(
-            #cancelOperation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.CancelOperationResponse>);
+  ) as _i4.ResponseFuture<_i8.CancelOperationResponse>);
 
   @override
   _i4.ResponseFuture<_i8.BlockForOperationResponse> blockForOperation(
     _i8.BlockForOperationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #blockForOperation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.BlockForOperationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#blockForOperation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.BlockForOperationResponse>(
+      this,
+      Invocation.method(#blockForOperation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i8.BlockForOperationResponse>(
           this,
-          Invocation.method(
-            #blockForOperation,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#blockForOperation, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.BlockForOperationResponse>(
-          this,
-          Invocation.method(
-            #blockForOperation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.BlockForOperationResponse>);
+  ) as _i4.ResponseFuture<_i8.BlockForOperationResponse>);
 
   @override
   _i4.ResponseFuture<_i8.GetModelsFromModulesResponse> getModelsFromModules(
     _i8.GetModelsFromModulesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getModelsFromModules,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.GetModelsFromModulesResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getModelsFromModules, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.GetModelsFromModulesResponse>(
+      this,
+      Invocation.method(#getModelsFromModules, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i8.GetModelsFromModulesResponse>(
           this,
           Invocation.method(
             #getModelsFromModules,
@@ -433,147 +287,84 @@ class MockRobotServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.GetModelsFromModulesResponse>(
-          this,
-          Invocation.method(
-            #getModelsFromModules,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.GetModelsFromModulesResponse>);
+  ) as _i4.ResponseFuture<_i8.GetModelsFromModulesResponse>);
 
   @override
   _i4.ResponseFuture<_i8.GetStatusResponse> getStatus(
     _i8.GetStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i8.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.GetStatusResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getStatus, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.GetStatusResponse>);
 
   @override
   _i4.ResponseStream<_i8.StreamStatusResponse> streamStatus(
     _i8.StreamStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #streamStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<_i8.StreamStatusResponse>(
-          this,
-          Invocation.method(
-            #streamStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseStream_3<_i8.StreamStatusResponse>(
-          this,
-          Invocation.method(
-            #streamStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<_i8.StreamStatusResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#streamStatus, [request], {#options: options}),
+    returnValue: _FakeResponseStream_3<_i8.StreamStatusResponse>(
+      this,
+      Invocation.method(#streamStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<_i8.StreamStatusResponse>(
+      this,
+      Invocation.method(#streamStatus, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseStream<_i8.StreamStatusResponse>);
 
   @override
   _i4.ResponseFuture<_i8.StopAllResponse> stopAll(
     _i8.StopAllRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #stopAll,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.StopAllResponse>(
-          this,
-          Invocation.method(
-            #stopAll,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i8.StopAllResponse>(
-          this,
-          Invocation.method(
-            #stopAll,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.StopAllResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#stopAll, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.StopAllResponse>(
+      this,
+      Invocation.method(#stopAll, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.StopAllResponse>(
+      this,
+      Invocation.method(#stopAll, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.StopAllResponse>);
 
   @override
   _i4.ResponseFuture<_i8.StartSessionResponse> startSession(
     _i8.StartSessionRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #startSession,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.StartSessionResponse>(
-          this,
-          Invocation.method(
-            #startSession,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.StartSessionResponse>(
-          this,
-          Invocation.method(
-            #startSession,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.StartSessionResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#startSession, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.StartSessionResponse>(
+      this,
+      Invocation.method(#startSession, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.StartSessionResponse>(
+      this,
+      Invocation.method(#startSession, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.StartSessionResponse>);
 
   @override
   _i4.ResponseFuture<_i8.SendSessionHeartbeatResponse> sendSessionHeartbeat(
     _i8.SendSessionHeartbeatRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #sendSessionHeartbeat,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.SendSessionHeartbeatResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#sendSessionHeartbeat, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.SendSessionHeartbeatResponse>(
+      this,
+      Invocation.method(#sendSessionHeartbeat, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i8.SendSessionHeartbeatResponse>(
           this,
           Invocation.method(
             #sendSessionHeartbeat,
@@ -581,415 +372,231 @@ class MockRobotServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.SendSessionHeartbeatResponse>(
-          this,
-          Invocation.method(
-            #sendSessionHeartbeat,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.SendSessionHeartbeatResponse>);
+  ) as _i4.ResponseFuture<_i8.SendSessionHeartbeatResponse>);
 
   @override
   _i4.ResponseFuture<_i8.LogResponse> log(
     _i8.LogRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #log,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.LogResponse>(
-          this,
-          Invocation.method(
-            #log,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i8.LogResponse>(
-          this,
-          Invocation.method(
-            #log,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.LogResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#log, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.LogResponse>(
+      this,
+      Invocation.method(#log, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.LogResponse>(
+      this,
+      Invocation.method(#log, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.LogResponse>);
 
   @override
   _i4.ResponseFuture<_i8.GetCloudMetadataResponse> getCloudMetadata(
     _i8.GetCloudMetadataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getCloudMetadata,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.GetCloudMetadataResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getCloudMetadata, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.GetCloudMetadataResponse>(
+      this,
+      Invocation.method(#getCloudMetadata, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i8.GetCloudMetadataResponse>(
           this,
-          Invocation.method(
-            #getCloudMetadata,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getCloudMetadata, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.GetCloudMetadataResponse>(
-          this,
-          Invocation.method(
-            #getCloudMetadata,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.GetCloudMetadataResponse>);
+  ) as _i4.ResponseFuture<_i8.GetCloudMetadataResponse>);
 
   @override
   _i4.ResponseFuture<_i8.RestartModuleResponse> restartModule(
     _i8.RestartModuleRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #restartModule,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.RestartModuleResponse>(
-          this,
-          Invocation.method(
-            #restartModule,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.RestartModuleResponse>(
-          this,
-          Invocation.method(
-            #restartModule,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.RestartModuleResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#restartModule, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.RestartModuleResponse>(
+      this,
+      Invocation.method(#restartModule, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.RestartModuleResponse>(
+      this,
+      Invocation.method(#restartModule, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.RestartModuleResponse>);
 
   @override
   _i4.ResponseFuture<_i8.ShutdownResponse> shutdown(
     _i8.ShutdownRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #shutdown,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.ShutdownResponse>(
-          this,
-          Invocation.method(
-            #shutdown,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i8.ShutdownResponse>(
-          this,
-          Invocation.method(
-            #shutdown,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.ShutdownResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#shutdown, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.ShutdownResponse>(
+      this,
+      Invocation.method(#shutdown, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.ShutdownResponse>(
+      this,
+      Invocation.method(#shutdown, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.ShutdownResponse>);
 
   @override
   _i4.ResponseFuture<_i8.GetMachineStatusResponse> getMachineStatus(
     _i8.GetMachineStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getMachineStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.GetMachineStatusResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getMachineStatus, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.GetMachineStatusResponse>(
+      this,
+      Invocation.method(#getMachineStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i8.GetMachineStatusResponse>(
           this,
-          Invocation.method(
-            #getMachineStatus,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getMachineStatus, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.GetMachineStatusResponse>(
-          this,
-          Invocation.method(
-            #getMachineStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.GetMachineStatusResponse>);
+  ) as _i4.ResponseFuture<_i8.GetMachineStatusResponse>);
 
   @override
   _i4.ResponseFuture<_i8.GetVersionResponse> getVersion(
     _i8.GetVersionRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getVersion,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.GetVersionResponse>(
-          this,
-          Invocation.method(
-            #getVersion,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.GetVersionResponse>(
-          this,
-          Invocation.method(
-            #getVersion,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.GetVersionResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getVersion, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.GetVersionResponse>(
+      this,
+      Invocation.method(#getVersion, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.GetVersionResponse>(
+      this,
+      Invocation.method(#getVersion, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.GetVersionResponse>);
 
   @override
   _i4.ResponseStream<_i8.TunnelResponse> tunnel(
     _i6.Stream<_i8.TunnelRequest>? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #tunnel,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<_i8.TunnelResponse>(
-          this,
-          Invocation.method(
-            #tunnel,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<_i8.TunnelResponse>(
-          this,
-          Invocation.method(
-            #tunnel,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<_i8.TunnelResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#tunnel, [request], {#options: options}),
+    returnValue: _FakeResponseStream_3<_i8.TunnelResponse>(
+      this,
+      Invocation.method(#tunnel, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<_i8.TunnelResponse>(
+      this,
+      Invocation.method(#tunnel, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseStream<_i8.TunnelResponse>);
 
   @override
   _i4.ResponseFuture<_i8.ListTunnelsResponse> listTunnels(
     _i8.ListTunnelsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listTunnels,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.ListTunnelsResponse>(
-          this,
-          Invocation.method(
-            #listTunnels,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.ListTunnelsResponse>(
-          this,
-          Invocation.method(
-            #listTunnels,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.ListTunnelsResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#listTunnels, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.ListTunnelsResponse>(
+      this,
+      Invocation.method(#listTunnels, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.ListTunnelsResponse>(
+      this,
+      Invocation.method(#listTunnels, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.ListTunnelsResponse>);
 
   @override
   _i4.ResponseFuture<_i8.FrameSystemConfigResponse> frameSystemConfig(
     _i8.FrameSystemConfigRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #frameSystemConfig,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.FrameSystemConfigResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#frameSystemConfig, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.FrameSystemConfigResponse>(
+      this,
+      Invocation.method(#frameSystemConfig, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i8.FrameSystemConfigResponse>(
           this,
-          Invocation.method(
-            #frameSystemConfig,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#frameSystemConfig, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.FrameSystemConfigResponse>(
-          this,
-          Invocation.method(
-            #frameSystemConfig,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.FrameSystemConfigResponse>);
+  ) as _i4.ResponseFuture<_i8.FrameSystemConfigResponse>);
 
   @override
   _i4.ResponseFuture<_i8.GetPoseResponse> getPose(
     _i8.GetPoseRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getPose,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.GetPoseResponse>(
-          this,
-          Invocation.method(
-            #getPose,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i8.GetPoseResponse>(
-          this,
-          Invocation.method(
-            #getPose,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.GetPoseResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getPose, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.GetPoseResponse>(
+      this,
+      Invocation.method(#getPose, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.GetPoseResponse>(
+      this,
+      Invocation.method(#getPose, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.GetPoseResponse>);
 
   @override
   _i4.ResponseFuture<_i8.TransformPoseResponse> transformPose(
     _i8.TransformPoseRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #transformPose,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.TransformPoseResponse>(
-          this,
-          Invocation.method(
-            #transformPose,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.TransformPoseResponse>(
-          this,
-          Invocation.method(
-            #transformPose,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.TransformPoseResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#transformPose, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.TransformPoseResponse>(
+      this,
+      Invocation.method(#transformPose, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.TransformPoseResponse>(
+      this,
+      Invocation.method(#transformPose, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.TransformPoseResponse>);
 
   @override
   _i4.ResponseFuture<_i8.TransformPCDResponse> transformPCD(
     _i8.TransformPCDRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #transformPCD,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.TransformPCDResponse>(
-          this,
-          Invocation.method(
-            #transformPCD,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.TransformPCDResponse>(
-          this,
-          Invocation.method(
-            #transformPCD,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.TransformPCDResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#transformPCD, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.TransformPCDResponse>(
+      this,
+      Invocation.method(#transformPCD, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.TransformPCDResponse>(
+      this,
+      Invocation.method(#transformPCD, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.TransformPCDResponse>);
 
   @override
   _i4.ResponseFuture<_i8.SendTracesResponse> sendTraces(
     _i8.SendTracesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #sendTraces,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.SendTracesResponse>(
-          this,
-          Invocation.method(
-            #sendTraces,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.SendTracesResponse>(
-          this,
-          Invocation.method(
-            #sendTraces,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.SendTracesResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#sendTraces, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.SendTracesResponse>(
+      this,
+      Invocation.method(#sendTraces, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i8.SendTracesResponse>(
+      this,
+      Invocation.method(#sendTraces, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i8.SendTracesResponse>);
 
   @override
   _i4.ResponseFuture<_i8.UploadDataFromPathResponse> uploadDataFromPath(
     _i8.UploadDataFromPathRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #uploadDataFromPath,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i8.UploadDataFromPathResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#uploadDataFromPath, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i8.UploadDataFromPathResponse>(
+      this,
+      Invocation.method(#uploadDataFromPath, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i8.UploadDataFromPathResponse>(
           this,
           Invocation.method(
             #uploadDataFromPath,
@@ -997,133 +604,82 @@ class MockRobotServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i8.UploadDataFromPathResponse>(
-          this,
-          Invocation.method(
-            #uploadDataFromPath,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i8.UploadDataFromPathResponse>);
+  ) as _i4.ResponseFuture<_i8.UploadDataFromPathResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [RobotServiceClient].
@@ -1135,236 +691,140 @@ class MockAppRobotServiceClient extends _i1.Mock
   _i4.ResponseFuture<_i10.ConfigResponse> config(
     _i10.ConfigRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #config,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i10.ConfigResponse>(
-          this,
-          Invocation.method(
-            #config,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i10.ConfigResponse>(
-          this,
-          Invocation.method(
-            #config,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i10.ConfigResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#config, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i10.ConfigResponse>(
+      this,
+      Invocation.method(#config, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i10.ConfigResponse>(
+      this,
+      Invocation.method(#config, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i10.ConfigResponse>);
 
   @override
   _i4.ResponseFuture<_i10.CertificateResponse> certificate(
     _i10.CertificateRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #certificate,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i10.CertificateResponse>(
-          this,
-          Invocation.method(
-            #certificate,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i10.CertificateResponse>(
-          this,
-          Invocation.method(
-            #certificate,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i10.CertificateResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#certificate, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i10.CertificateResponse>(
+      this,
+      Invocation.method(#certificate, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i10.CertificateResponse>(
+      this,
+      Invocation.method(#certificate, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i10.CertificateResponse>);
 
   @override
   _i4.ResponseFuture<_i10.LogResponse> log(
     _i10.LogRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #log,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i10.LogResponse>(
-          this,
-          Invocation.method(
-            #log,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i10.LogResponse>(
-          this,
-          Invocation.method(
-            #log,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i10.LogResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#log, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i10.LogResponse>(
+      this,
+      Invocation.method(#log, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i10.LogResponse>(
+      this,
+      Invocation.method(#log, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i10.LogResponse>);
 
   @override
   _i4.ResponseFuture<_i10.NeedsRestartResponse> needsRestart(
     _i10.NeedsRestartRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #needsRestart,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i10.NeedsRestartResponse>(
-          this,
-          Invocation.method(
-            #needsRestart,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i10.NeedsRestartResponse>(
-          this,
-          Invocation.method(
-            #needsRestart,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i10.NeedsRestartResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#needsRestart, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i10.NeedsRestartResponse>(
+      this,
+      Invocation.method(#needsRestart, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i10.NeedsRestartResponse>(
+      this,
+      Invocation.method(#needsRestart, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i10.NeedsRestartResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [AppServiceClient].
@@ -1375,44 +835,31 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
   _i4.ResponseFuture<_i12.GetUserIDByEmailResponse> getUserIDByEmail(
     _i12.GetUserIDByEmailRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getUserIDByEmail,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetUserIDByEmailResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getUserIDByEmail, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetUserIDByEmailResponse>(
+      this,
+      Invocation.method(#getUserIDByEmail, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetUserIDByEmailResponse>(
           this,
-          Invocation.method(
-            #getUserIDByEmail,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getUserIDByEmail, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetUserIDByEmailResponse>(
-          this,
-          Invocation.method(
-            #getUserIDByEmail,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetUserIDByEmailResponse>);
+  ) as _i4.ResponseFuture<_i12.GetUserIDByEmailResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateOrganizationResponse> createOrganization(
     _i12.CreateOrganizationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createOrganization,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.CreateOrganizationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#createOrganization, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.CreateOrganizationResponse>(
+      this,
+      Invocation.method(#createOrganization, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.CreateOrganizationResponse>(
           this,
           Invocation.method(
             #createOrganization,
@@ -1420,124 +867,98 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.CreateOrganizationResponse>(
-          this,
-          Invocation.method(
-            #createOrganization,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.CreateOrganizationResponse>);
+  ) as _i4.ResponseFuture<_i12.CreateOrganizationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListOrganizationsResponse> listOrganizations(
     _i12.ListOrganizationsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listOrganizations,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListOrganizationsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listOrganizations, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListOrganizationsResponse>(
+      this,
+      Invocation.method(#listOrganizations, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListOrganizationsResponse>(
           this,
-          Invocation.method(
-            #listOrganizations,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listOrganizations, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListOrganizationsResponse>(
-          this,
-          Invocation.method(
-            #listOrganizations,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListOrganizationsResponse>);
+  ) as _i4.ResponseFuture<_i12.ListOrganizationsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetOrganizationsWithAccessToLocationResponse>
-      getOrganizationsWithAccessToLocation(
+  getOrganizationsWithAccessToLocation(
     _i12.GetOrganizationsWithAccessToLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #getOrganizationsWithAccessToLocation,
-              [request],
-              {#options: options},
-            ),
-            returnValue: _FakeResponseFuture_2<
-                _i12.GetOrganizationsWithAccessToLocationResponse>(
-              this,
-              Invocation.method(
-                #getOrganizationsWithAccessToLocation,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub: _FakeResponseFuture_2<
-                _i12.GetOrganizationsWithAccessToLocationResponse>(
-              this,
-              Invocation.method(
-                #getOrganizationsWithAccessToLocation,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<
-              _i12.GetOrganizationsWithAccessToLocationResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #getOrganizationsWithAccessToLocation,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<
+          _i12.GetOrganizationsWithAccessToLocationResponse
+        >(
+          this,
+          Invocation.method(
+            #getOrganizationsWithAccessToLocation,
+            [request],
+            {#options: options},
+          ),
+        ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<
+          _i12.GetOrganizationsWithAccessToLocationResponse
+        >(
+          this,
+          Invocation.method(
+            #getOrganizationsWithAccessToLocation,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.GetOrganizationsWithAccessToLocationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListOrganizationsByUserResponse>
-      listOrganizationsByUser(
+  listOrganizationsByUser(
     _i12.ListOrganizationsByUserRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #listOrganizationsByUser,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.ListOrganizationsByUserResponse>(
-              this,
-              Invocation.method(
-                #listOrganizationsByUser,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.ListOrganizationsByUserResponse>(
-              this,
-              Invocation.method(
-                #listOrganizationsByUser,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.ListOrganizationsByUserResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#listOrganizationsByUser, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListOrganizationsByUserResponse>(
+      this,
+      Invocation.method(
+        #listOrganizationsByUser,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListOrganizationsByUserResponse>(
+          this,
+          Invocation.method(
+            #listOrganizationsByUser,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.ListOrganizationsByUserResponse>);
 
   @override
   _i4.ResponseFuture<_i12.SearchOrganizationsResponse> searchOrganizations(
     _i12.SearchOrganizationsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #searchOrganizations,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.SearchOrganizationsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#searchOrganizations, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.SearchOrganizationsResponse>(
+      this,
+      Invocation.method(#searchOrganizations, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.SearchOrganizationsResponse>(
           this,
           Invocation.method(
             #searchOrganizations,
@@ -1545,92 +966,72 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.SearchOrganizationsResponse>(
-          this,
-          Invocation.method(
-            #searchOrganizations,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.SearchOrganizationsResponse>);
+  ) as _i4.ResponseFuture<_i12.SearchOrganizationsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetOrganizationResponse> getOrganization(
     _i12.GetOrganizationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getOrganization,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetOrganizationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getOrganization, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetOrganizationResponse>(
+      this,
+      Invocation.method(#getOrganization, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetOrganizationResponse>(
           this,
-          Invocation.method(
-            #getOrganization,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getOrganization, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetOrganizationResponse>(
-          this,
-          Invocation.method(
-            #getOrganization,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetOrganizationResponse>);
+  ) as _i4.ResponseFuture<_i12.GetOrganizationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetOrganizationNamespaceAvailabilityResponse>
-      getOrganizationNamespaceAvailability(
+  getOrganizationNamespaceAvailability(
     _i12.GetOrganizationNamespaceAvailabilityRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #getOrganizationNamespaceAvailability,
-              [request],
-              {#options: options},
-            ),
-            returnValue: _FakeResponseFuture_2<
-                _i12.GetOrganizationNamespaceAvailabilityResponse>(
-              this,
-              Invocation.method(
-                #getOrganizationNamespaceAvailability,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub: _FakeResponseFuture_2<
-                _i12.GetOrganizationNamespaceAvailabilityResponse>(
-              this,
-              Invocation.method(
-                #getOrganizationNamespaceAvailability,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<
-              _i12.GetOrganizationNamespaceAvailabilityResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #getOrganizationNamespaceAvailability,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<
+          _i12.GetOrganizationNamespaceAvailabilityResponse
+        >(
+          this,
+          Invocation.method(
+            #getOrganizationNamespaceAvailability,
+            [request],
+            {#options: options},
+          ),
+        ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<
+          _i12.GetOrganizationNamespaceAvailabilityResponse
+        >(
+          this,
+          Invocation.method(
+            #getOrganizationNamespaceAvailability,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.GetOrganizationNamespaceAvailabilityResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateOrganizationResponse> updateOrganization(
     _i12.UpdateOrganizationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateOrganization,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UpdateOrganizationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateOrganization, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateOrganizationResponse>(
+      this,
+      Invocation.method(#updateOrganization, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateOrganizationResponse>(
           this,
           Invocation.method(
             #updateOrganization,
@@ -1638,61 +1039,51 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UpdateOrganizationResponse>(
-          this,
-          Invocation.method(
-            #updateOrganization,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UpdateOrganizationResponse>);
+  ) as _i4.ResponseFuture<_i12.UpdateOrganizationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateOrganizationNamespaceResponse>
-      updateOrganizationNamespace(
+  updateOrganizationNamespace(
     _i12.UpdateOrganizationNamespaceRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #updateOrganizationNamespace,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.UpdateOrganizationNamespaceResponse>(
-              this,
-              Invocation.method(
-                #updateOrganizationNamespace,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.UpdateOrganizationNamespaceResponse>(
-              this,
-              Invocation.method(
-                #updateOrganizationNamespace,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.UpdateOrganizationNamespaceResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #updateOrganizationNamespace,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i12.UpdateOrganizationNamespaceResponse>(
+          this,
+          Invocation.method(
+            #updateOrganizationNamespace,
+            [request],
+            {#options: options},
+          ),
+        ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateOrganizationNamespaceResponse>(
+          this,
+          Invocation.method(
+            #updateOrganizationNamespace,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.UpdateOrganizationNamespaceResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteOrganizationResponse> deleteOrganization(
     _i12.DeleteOrganizationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteOrganization,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteOrganizationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteOrganization, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteOrganizationResponse>(
+      this,
+      Invocation.method(#deleteOrganization, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteOrganizationResponse>(
           this,
           Invocation.method(
             #deleteOrganization,
@@ -1700,286 +1091,257 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteOrganizationResponse>(
-          this,
-          Invocation.method(
-            #deleteOrganization,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteOrganizationResponse>);
+  ) as _i4.ResponseFuture<_i12.DeleteOrganizationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetOrganizationMetadataResponse>
-      getOrganizationMetadata(
+  getOrganizationMetadata(
     _i12.GetOrganizationMetadataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #getOrganizationMetadata,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.GetOrganizationMetadataResponse>(
-              this,
-              Invocation.method(
-                #getOrganizationMetadata,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.GetOrganizationMetadataResponse>(
-              this,
-              Invocation.method(
-                #getOrganizationMetadata,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.GetOrganizationMetadataResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getOrganizationMetadata, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetOrganizationMetadataResponse>(
+      this,
+      Invocation.method(
+        #getOrganizationMetadata,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetOrganizationMetadataResponse>(
+          this,
+          Invocation.method(
+            #getOrganizationMetadata,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.GetOrganizationMetadataResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateOrganizationMetadataResponse>
-      updateOrganizationMetadata(
+  updateOrganizationMetadata(
     _i12.UpdateOrganizationMetadataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #updateOrganizationMetadata,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.UpdateOrganizationMetadataResponse>(
-              this,
-              Invocation.method(
-                #updateOrganizationMetadata,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.UpdateOrganizationMetadataResponse>(
-              this,
-              Invocation.method(
-                #updateOrganizationMetadata,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.UpdateOrganizationMetadataResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #updateOrganizationMetadata,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateOrganizationMetadataResponse>(
+      this,
+      Invocation.method(
+        #updateOrganizationMetadata,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateOrganizationMetadataResponse>(
+          this,
+          Invocation.method(
+            #updateOrganizationMetadata,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.UpdateOrganizationMetadataResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListOrganizationMembersResponse>
-      listOrganizationMembers(
+  listOrganizationMembers(
     _i12.ListOrganizationMembersRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #listOrganizationMembers,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.ListOrganizationMembersResponse>(
-              this,
-              Invocation.method(
-                #listOrganizationMembers,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.ListOrganizationMembersResponse>(
-              this,
-              Invocation.method(
-                #listOrganizationMembers,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.ListOrganizationMembersResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#listOrganizationMembers, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListOrganizationMembersResponse>(
+      this,
+      Invocation.method(
+        #listOrganizationMembers,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListOrganizationMembersResponse>(
+          this,
+          Invocation.method(
+            #listOrganizationMembers,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.ListOrganizationMembersResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateOrganizationInviteResponse>
-      createOrganizationInvite(
+  createOrganizationInvite(
     _i12.CreateOrganizationInviteRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #createOrganizationInvite,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.CreateOrganizationInviteResponse>(
-              this,
-              Invocation.method(
-                #createOrganizationInvite,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.CreateOrganizationInviteResponse>(
-              this,
-              Invocation.method(
-                #createOrganizationInvite,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.CreateOrganizationInviteResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #createOrganizationInvite,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i12.CreateOrganizationInviteResponse>(
+      this,
+      Invocation.method(
+        #createOrganizationInvite,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.CreateOrganizationInviteResponse>(
+          this,
+          Invocation.method(
+            #createOrganizationInvite,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.CreateOrganizationInviteResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateOrganizationInviteAuthorizationsResponse>
-      updateOrganizationInviteAuthorizations(
+  updateOrganizationInviteAuthorizations(
     _i12.UpdateOrganizationInviteAuthorizationsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #updateOrganizationInviteAuthorizations,
-              [request],
-              {#options: options},
-            ),
-            returnValue: _FakeResponseFuture_2<
-                _i12.UpdateOrganizationInviteAuthorizationsResponse>(
-              this,
-              Invocation.method(
-                #updateOrganizationInviteAuthorizations,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub: _FakeResponseFuture_2<
-                _i12.UpdateOrganizationInviteAuthorizationsResponse>(
-              this,
-              Invocation.method(
-                #updateOrganizationInviteAuthorizations,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<
-              _i12.UpdateOrganizationInviteAuthorizationsResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #updateOrganizationInviteAuthorizations,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<
+          _i12.UpdateOrganizationInviteAuthorizationsResponse
+        >(
+          this,
+          Invocation.method(
+            #updateOrganizationInviteAuthorizations,
+            [request],
+            {#options: options},
+          ),
+        ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<
+          _i12.UpdateOrganizationInviteAuthorizationsResponse
+        >(
+          this,
+          Invocation.method(
+            #updateOrganizationInviteAuthorizations,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.UpdateOrganizationInviteAuthorizationsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteOrganizationMemberResponse>
-      deleteOrganizationMember(
+  deleteOrganizationMember(
     _i12.DeleteOrganizationMemberRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #deleteOrganizationMember,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.DeleteOrganizationMemberResponse>(
-              this,
-              Invocation.method(
-                #deleteOrganizationMember,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.DeleteOrganizationMemberResponse>(
-              this,
-              Invocation.method(
-                #deleteOrganizationMember,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.DeleteOrganizationMemberResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #deleteOrganizationMember,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteOrganizationMemberResponse>(
+      this,
+      Invocation.method(
+        #deleteOrganizationMember,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteOrganizationMemberResponse>(
+          this,
+          Invocation.method(
+            #deleteOrganizationMember,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.DeleteOrganizationMemberResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteOrganizationInviteResponse>
-      deleteOrganizationInvite(
+  deleteOrganizationInvite(
     _i12.DeleteOrganizationInviteRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #deleteOrganizationInvite,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.DeleteOrganizationInviteResponse>(
-              this,
-              Invocation.method(
-                #deleteOrganizationInvite,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.DeleteOrganizationInviteResponse>(
-              this,
-              Invocation.method(
-                #deleteOrganizationInvite,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.DeleteOrganizationInviteResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #deleteOrganizationInvite,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteOrganizationInviteResponse>(
+      this,
+      Invocation.method(
+        #deleteOrganizationInvite,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteOrganizationInviteResponse>(
+          this,
+          Invocation.method(
+            #deleteOrganizationInvite,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.DeleteOrganizationInviteResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ResendOrganizationInviteResponse>
-      resendOrganizationInvite(
+  resendOrganizationInvite(
     _i12.ResendOrganizationInviteRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #resendOrganizationInvite,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.ResendOrganizationInviteResponse>(
-              this,
-              Invocation.method(
-                #resendOrganizationInvite,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.ResendOrganizationInviteResponse>(
-              this,
-              Invocation.method(
-                #resendOrganizationInvite,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.ResendOrganizationInviteResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #resendOrganizationInvite,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i12.ResendOrganizationInviteResponse>(
+      this,
+      Invocation.method(
+        #resendOrganizationInvite,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ResendOrganizationInviteResponse>(
+          this,
+          Invocation.method(
+            #resendOrganizationInvite,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.ResendOrganizationInviteResponse>);
 
   @override
   _i4.ResponseFuture<_i12.EnableBillingServiceResponse> enableBillingService(
     _i12.EnableBillingServiceRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #enableBillingService,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.EnableBillingServiceResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#enableBillingService, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.EnableBillingServiceResponse>(
+      this,
+      Invocation.method(#enableBillingService, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.EnableBillingServiceResponse>(
           this,
           Invocation.method(
             #enableBillingService,
@@ -1987,29 +1349,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.EnableBillingServiceResponse>(
-          this,
-          Invocation.method(
-            #enableBillingService,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.EnableBillingServiceResponse>);
+  ) as _i4.ResponseFuture<_i12.EnableBillingServiceResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DisableBillingServiceResponse> disableBillingService(
     _i12.DisableBillingServiceRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #disableBillingService,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DisableBillingServiceResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#disableBillingService, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DisableBillingServiceResponse>(
+      this,
+      Invocation.method(#disableBillingService, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DisableBillingServiceResponse>(
           this,
           Invocation.method(
             #disableBillingService,
@@ -2017,29 +1370,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DisableBillingServiceResponse>(
-          this,
-          Invocation.method(
-            #disableBillingService,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DisableBillingServiceResponse>);
+  ) as _i4.ResponseFuture<_i12.DisableBillingServiceResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateBillingServiceResponse> updateBillingService(
     _i12.UpdateBillingServiceRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateBillingService,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UpdateBillingServiceResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateBillingService, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateBillingServiceResponse>(
+      this,
+      Invocation.method(#updateBillingService, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateBillingServiceResponse>(
           this,
           Invocation.method(
             #updateBillingService,
@@ -2047,125 +1391,108 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UpdateBillingServiceResponse>(
-          this,
-          Invocation.method(
-            #updateBillingService,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UpdateBillingServiceResponse>);
+  ) as _i4.ResponseFuture<_i12.UpdateBillingServiceResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetBillingServiceConfigResponse>
-      getBillingServiceConfig(
+  getBillingServiceConfig(
     _i12.GetBillingServiceConfigRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #getBillingServiceConfig,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.GetBillingServiceConfigResponse>(
-              this,
-              Invocation.method(
-                #getBillingServiceConfig,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.GetBillingServiceConfigResponse>(
-              this,
-              Invocation.method(
-                #getBillingServiceConfig,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.GetBillingServiceConfigResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getBillingServiceConfig, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetBillingServiceConfigResponse>(
+      this,
+      Invocation.method(
+        #getBillingServiceConfig,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetBillingServiceConfigResponse>(
+          this,
+          Invocation.method(
+            #getBillingServiceConfig,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.GetBillingServiceConfigResponse>);
 
   @override
   _i4.ResponseFuture<_i12.OrganizationSetSupportEmailResponse>
-      organizationSetSupportEmail(
+  organizationSetSupportEmail(
     _i12.OrganizationSetSupportEmailRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #organizationSetSupportEmail,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.OrganizationSetSupportEmailResponse>(
-              this,
-              Invocation.method(
-                #organizationSetSupportEmail,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.OrganizationSetSupportEmailResponse>(
-              this,
-              Invocation.method(
-                #organizationSetSupportEmail,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.OrganizationSetSupportEmailResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #organizationSetSupportEmail,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i12.OrganizationSetSupportEmailResponse>(
+          this,
+          Invocation.method(
+            #organizationSetSupportEmail,
+            [request],
+            {#options: options},
+          ),
+        ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.OrganizationSetSupportEmailResponse>(
+          this,
+          Invocation.method(
+            #organizationSetSupportEmail,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.OrganizationSetSupportEmailResponse>);
 
   @override
   _i4.ResponseFuture<_i12.OrganizationGetSupportEmailResponse>
-      organizationGetSupportEmail(
+  organizationGetSupportEmail(
     _i12.OrganizationGetSupportEmailRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #organizationGetSupportEmail,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.OrganizationGetSupportEmailResponse>(
-              this,
-              Invocation.method(
-                #organizationGetSupportEmail,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.OrganizationGetSupportEmailResponse>(
-              this,
-              Invocation.method(
-                #organizationGetSupportEmail,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.OrganizationGetSupportEmailResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #organizationGetSupportEmail,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i12.OrganizationGetSupportEmailResponse>(
+          this,
+          Invocation.method(
+            #organizationGetSupportEmail,
+            [request],
+            {#options: options},
+          ),
+        ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.OrganizationGetSupportEmailResponse>(
+          this,
+          Invocation.method(
+            #organizationGetSupportEmail,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.OrganizationGetSupportEmailResponse>);
 
   @override
   _i4.ResponseFuture<_i12.OrganizationSetLogoResponse> organizationSetLogo(
     _i12.OrganizationSetLogoRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #organizationSetLogo,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.OrganizationSetLogoResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#organizationSetLogo, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.OrganizationSetLogoResponse>(
+      this,
+      Invocation.method(#organizationSetLogo, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.OrganizationSetLogoResponse>(
           this,
           Invocation.method(
             #organizationSetLogo,
@@ -2173,29 +1500,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.OrganizationSetLogoResponse>(
-          this,
-          Invocation.method(
-            #organizationSetLogo,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.OrganizationSetLogoResponse>);
+  ) as _i4.ResponseFuture<_i12.OrganizationSetLogoResponse>);
 
   @override
   _i4.ResponseFuture<_i12.OrganizationGetLogoResponse> organizationGetLogo(
     _i12.OrganizationGetLogoRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #organizationGetLogo,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.OrganizationGetLogoResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#organizationGetLogo, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.OrganizationGetLogoResponse>(
+      this,
+      Invocation.method(#organizationGetLogo, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.OrganizationGetLogoResponse>(
           this,
           Invocation.method(
             #organizationGetLogo,
@@ -2203,59 +1521,37 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.OrganizationGetLogoResponse>(
-          this,
-          Invocation.method(
-            #organizationGetLogo,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.OrganizationGetLogoResponse>);
+  ) as _i4.ResponseFuture<_i12.OrganizationGetLogoResponse>);
 
   @override
   _i4.ResponseFuture<_i12.EnableAuthServiceResponse> enableAuthService(
     _i12.EnableAuthServiceRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #enableAuthService,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.EnableAuthServiceResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#enableAuthService, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.EnableAuthServiceResponse>(
+      this,
+      Invocation.method(#enableAuthService, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.EnableAuthServiceResponse>(
           this,
-          Invocation.method(
-            #enableAuthService,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#enableAuthService, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.EnableAuthServiceResponse>(
-          this,
-          Invocation.method(
-            #enableAuthService,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.EnableAuthServiceResponse>);
+  ) as _i4.ResponseFuture<_i12.EnableAuthServiceResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DisableAuthServiceResponse> disableAuthService(
     _i12.DisableAuthServiceRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #disableAuthService,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DisableAuthServiceResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#disableAuthService, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DisableAuthServiceResponse>(
+      this,
+      Invocation.method(#disableAuthService, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DisableAuthServiceResponse>(
           this,
           Invocation.method(
             #disableAuthService,
@@ -2263,179 +1559,104 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DisableAuthServiceResponse>(
-          this,
-          Invocation.method(
-            #disableAuthService,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DisableAuthServiceResponse>);
+  ) as _i4.ResponseFuture<_i12.DisableAuthServiceResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateOAuthAppResponse> createOAuthApp(
     _i12.CreateOAuthAppRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createOAuthApp,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.CreateOAuthAppResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#createOAuthApp, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.CreateOAuthAppResponse>(
+      this,
+      Invocation.method(#createOAuthApp, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.CreateOAuthAppResponse>(
           this,
-          Invocation.method(
-            #createOAuthApp,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#createOAuthApp, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.CreateOAuthAppResponse>(
-          this,
-          Invocation.method(
-            #createOAuthApp,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.CreateOAuthAppResponse>);
+  ) as _i4.ResponseFuture<_i12.CreateOAuthAppResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ReadOAuthAppResponse> readOAuthApp(
     _i12.ReadOAuthAppRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #readOAuthApp,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ReadOAuthAppResponse>(
-          this,
-          Invocation.method(
-            #readOAuthApp,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ReadOAuthAppResponse>(
-          this,
-          Invocation.method(
-            #readOAuthApp,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ReadOAuthAppResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#readOAuthApp, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ReadOAuthAppResponse>(
+      this,
+      Invocation.method(#readOAuthApp, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.ReadOAuthAppResponse>(
+      this,
+      Invocation.method(#readOAuthApp, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.ReadOAuthAppResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateOAuthAppResponse> updateOAuthApp(
     _i12.UpdateOAuthAppRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateOAuthApp,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UpdateOAuthAppResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateOAuthApp, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateOAuthAppResponse>(
+      this,
+      Invocation.method(#updateOAuthApp, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateOAuthAppResponse>(
           this,
-          Invocation.method(
-            #updateOAuthApp,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#updateOAuthApp, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UpdateOAuthAppResponse>(
-          this,
-          Invocation.method(
-            #updateOAuthApp,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UpdateOAuthAppResponse>);
+  ) as _i4.ResponseFuture<_i12.UpdateOAuthAppResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteOAuthAppResponse> deleteOAuthApp(
     _i12.DeleteOAuthAppRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteOAuthApp,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteOAuthAppResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteOAuthApp, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteOAuthAppResponse>(
+      this,
+      Invocation.method(#deleteOAuthApp, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteOAuthAppResponse>(
           this,
-          Invocation.method(
-            #deleteOAuthApp,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#deleteOAuthApp, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteOAuthAppResponse>(
-          this,
-          Invocation.method(
-            #deleteOAuthApp,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteOAuthAppResponse>);
+  ) as _i4.ResponseFuture<_i12.DeleteOAuthAppResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListOAuthAppsResponse> listOAuthApps(
     _i12.ListOAuthAppsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listOAuthApps,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListOAuthAppsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listOAuthApps, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListOAuthAppsResponse>(
+      this,
+      Invocation.method(#listOAuthApps, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListOAuthAppsResponse>(
           this,
-          Invocation.method(
-            #listOAuthApps,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listOAuthApps, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListOAuthAppsResponse>(
-          this,
-          Invocation.method(
-            #listOAuthApps,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListOAuthAppsResponse>);
+  ) as _i4.ResponseFuture<_i12.ListOAuthAppsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateOAuthAppUserResponse> createOAuthAppUser(
     _i12.CreateOAuthAppUserRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createOAuthAppUser,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.CreateOAuthAppUserResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#createOAuthAppUser, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.CreateOAuthAppUserResponse>(
+      this,
+      Invocation.method(#createOAuthAppUser, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.CreateOAuthAppUserResponse>(
           this,
           Invocation.method(
             #createOAuthAppUser,
@@ -2443,149 +1664,87 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.CreateOAuthAppUserResponse>(
-          this,
-          Invocation.method(
-            #createOAuthAppUser,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.CreateOAuthAppUserResponse>);
+  ) as _i4.ResponseFuture<_i12.CreateOAuthAppUserResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateLocationResponse> createLocation(
     _i12.CreateLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.CreateLocationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#createLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.CreateLocationResponse>(
+      this,
+      Invocation.method(#createLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.CreateLocationResponse>(
           this,
-          Invocation.method(
-            #createLocation,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#createLocation, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.CreateLocationResponse>(
-          this,
-          Invocation.method(
-            #createLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.CreateLocationResponse>);
+  ) as _i4.ResponseFuture<_i12.CreateLocationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetLocationResponse> getLocation(
     _i12.GetLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetLocationResponse>(
-          this,
-          Invocation.method(
-            #getLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetLocationResponse>(
-          this,
-          Invocation.method(
-            #getLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetLocationResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetLocationResponse>(
+      this,
+      Invocation.method(#getLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.GetLocationResponse>(
+      this,
+      Invocation.method(#getLocation, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.GetLocationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateLocationResponse> updateLocation(
     _i12.UpdateLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UpdateLocationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateLocationResponse>(
+      this,
+      Invocation.method(#updateLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateLocationResponse>(
           this,
-          Invocation.method(
-            #updateLocation,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#updateLocation, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UpdateLocationResponse>(
-          this,
-          Invocation.method(
-            #updateLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UpdateLocationResponse>);
+  ) as _i4.ResponseFuture<_i12.UpdateLocationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteLocationResponse> deleteLocation(
     _i12.DeleteLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteLocationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteLocationResponse>(
+      this,
+      Invocation.method(#deleteLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteLocationResponse>(
           this,
-          Invocation.method(
-            #deleteLocation,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#deleteLocation, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteLocationResponse>(
-          this,
-          Invocation.method(
-            #deleteLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteLocationResponse>);
+  ) as _i4.ResponseFuture<_i12.DeleteLocationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetLocationMetadataResponse> getLocationMetadata(
     _i12.GetLocationMetadataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getLocationMetadata,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetLocationMetadataResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getLocationMetadata, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetLocationMetadataResponse>(
+      this,
+      Invocation.method(#getLocationMetadata, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetLocationMetadataResponse>(
           this,
           Invocation.method(
             #getLocationMetadata,
@@ -2593,181 +1752,113 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetLocationMetadataResponse>(
-          this,
-          Invocation.method(
-            #getLocationMetadata,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetLocationMetadataResponse>);
+  ) as _i4.ResponseFuture<_i12.GetLocationMetadataResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateLocationMetadataResponse>
-      updateLocationMetadata(
+  updateLocationMetadata(
     _i12.UpdateLocationMetadataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #updateLocationMetadata,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.UpdateLocationMetadataResponse>(
-              this,
-              Invocation.method(
-                #updateLocationMetadata,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.UpdateLocationMetadataResponse>(
-              this,
-              Invocation.method(
-                #updateLocationMetadata,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.UpdateLocationMetadataResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateLocationMetadata, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateLocationMetadataResponse>(
+      this,
+      Invocation.method(
+        #updateLocationMetadata,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateLocationMetadataResponse>(
+          this,
+          Invocation.method(
+            #updateLocationMetadata,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.UpdateLocationMetadataResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListLocationsResponse> listLocations(
     _i12.ListLocationsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listLocations,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListLocationsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listLocations, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListLocationsResponse>(
+      this,
+      Invocation.method(#listLocations, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListLocationsResponse>(
           this,
-          Invocation.method(
-            #listLocations,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listLocations, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListLocationsResponse>(
-          this,
-          Invocation.method(
-            #listLocations,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListLocationsResponse>);
+  ) as _i4.ResponseFuture<_i12.ListLocationsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ShareLocationResponse> shareLocation(
     _i12.ShareLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #shareLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ShareLocationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#shareLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ShareLocationResponse>(
+      this,
+      Invocation.method(#shareLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ShareLocationResponse>(
           this,
-          Invocation.method(
-            #shareLocation,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#shareLocation, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ShareLocationResponse>(
-          this,
-          Invocation.method(
-            #shareLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ShareLocationResponse>);
+  ) as _i4.ResponseFuture<_i12.ShareLocationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UnshareLocationResponse> unshareLocation(
     _i12.UnshareLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #unshareLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UnshareLocationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#unshareLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UnshareLocationResponse>(
+      this,
+      Invocation.method(#unshareLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UnshareLocationResponse>(
           this,
-          Invocation.method(
-            #unshareLocation,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#unshareLocation, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UnshareLocationResponse>(
-          this,
-          Invocation.method(
-            #unshareLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UnshareLocationResponse>);
+  ) as _i4.ResponseFuture<_i12.UnshareLocationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.LocationAuthResponse> locationAuth(
     _i12.LocationAuthRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #locationAuth,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.LocationAuthResponse>(
-          this,
-          Invocation.method(
-            #locationAuth,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.LocationAuthResponse>(
-          this,
-          Invocation.method(
-            #locationAuth,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.LocationAuthResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#locationAuth, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.LocationAuthResponse>(
+      this,
+      Invocation.method(#locationAuth, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.LocationAuthResponse>(
+      this,
+      Invocation.method(#locationAuth, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.LocationAuthResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateLocationSecretResponse> createLocationSecret(
     _i12.CreateLocationSecretRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createLocationSecret,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.CreateLocationSecretResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#createLocationSecret, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.CreateLocationSecretResponse>(
+      this,
+      Invocation.method(#createLocationSecret, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.CreateLocationSecretResponse>(
           this,
           Invocation.method(
             #createLocationSecret,
@@ -2775,29 +1866,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.CreateLocationSecretResponse>(
-          this,
-          Invocation.method(
-            #createLocationSecret,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.CreateLocationSecretResponse>);
+  ) as _i4.ResponseFuture<_i12.CreateLocationSecretResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteLocationSecretResponse> deleteLocationSecret(
     _i12.DeleteLocationSecretRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteLocationSecret,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteLocationSecretResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteLocationSecret, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteLocationSecretResponse>(
+      this,
+      Invocation.method(#deleteLocationSecret, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteLocationSecretResponse>(
           this,
           Invocation.method(
             #deleteLocationSecret,
@@ -2805,88 +1887,53 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteLocationSecretResponse>(
-          this,
-          Invocation.method(
-            #deleteLocationSecret,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteLocationSecretResponse>);
+  ) as _i4.ResponseFuture<_i12.DeleteLocationSecretResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetRobotResponse> getRobot(
     _i12.GetRobotRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRobot,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetRobotResponse>(
-          this,
-          Invocation.method(
-            #getRobot,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i12.GetRobotResponse>(
-          this,
-          Invocation.method(
-            #getRobot,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetRobotResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getRobot, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetRobotResponse>(
+      this,
+      Invocation.method(#getRobot, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.GetRobotResponse>(
+      this,
+      Invocation.method(#getRobot, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.GetRobotResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetRobotMetadataResponse> getRobotMetadata(
     _i12.GetRobotMetadataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRobotMetadata,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetRobotMetadataResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getRobotMetadata, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetRobotMetadataResponse>(
+      this,
+      Invocation.method(#getRobotMetadata, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetRobotMetadataResponse>(
           this,
-          Invocation.method(
-            #getRobotMetadata,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getRobotMetadata, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetRobotMetadataResponse>(
-          this,
-          Invocation.method(
-            #getRobotMetadata,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetRobotMetadataResponse>);
+  ) as _i4.ResponseFuture<_i12.GetRobotMetadataResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateRobotMetadataResponse> updateRobotMetadata(
     _i12.UpdateRobotMetadataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateRobotMetadata,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UpdateRobotMetadataResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateRobotMetadata, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateRobotMetadataResponse>(
+      this,
+      Invocation.method(#updateRobotMetadata, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateRobotMetadataResponse>(
           this,
           Invocation.method(
             #updateRobotMetadata,
@@ -2894,29 +1941,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UpdateRobotMetadataResponse>(
-          this,
-          Invocation.method(
-            #updateRobotMetadata,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UpdateRobotMetadataResponse>);
+  ) as _i4.ResponseFuture<_i12.UpdateRobotMetadataResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetRoverRentalRobotsResponse> getRoverRentalRobots(
     _i12.GetRoverRentalRobotsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRoverRentalRobots,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetRoverRentalRobotsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getRoverRentalRobots, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetRoverRentalRobotsResponse>(
+      this,
+      Invocation.method(#getRoverRentalRobots, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetRoverRentalRobotsResponse>(
           this,
           Invocation.method(
             #getRoverRentalRobots,
@@ -2924,91 +1962,54 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetRoverRentalRobotsResponse>(
-          this,
-          Invocation.method(
-            #getRoverRentalRobots,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetRoverRentalRobotsResponse>);
+  ) as _i4.ResponseFuture<_i12.GetRoverRentalRobotsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetRobotPartsResponse> getRobotParts(
     _i12.GetRobotPartsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRobotParts,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetRobotPartsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getRobotParts, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetRobotPartsResponse>(
+      this,
+      Invocation.method(#getRobotParts, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetRobotPartsResponse>(
           this,
-          Invocation.method(
-            #getRobotParts,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getRobotParts, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetRobotPartsResponse>(
-          this,
-          Invocation.method(
-            #getRobotParts,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetRobotPartsResponse>);
+  ) as _i4.ResponseFuture<_i12.GetRobotPartsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetRobotPartResponse> getRobotPart(
     _i12.GetRobotPartRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRobotPart,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetRobotPartResponse>(
-          this,
-          Invocation.method(
-            #getRobotPart,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetRobotPartResponse>(
-          this,
-          Invocation.method(
-            #getRobotPart,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetRobotPartResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getRobotPart, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetRobotPartResponse>(
+      this,
+      Invocation.method(#getRobotPart, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.GetRobotPartResponse>(
+      this,
+      Invocation.method(#getRobotPart, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.GetRobotPartResponse>);
 
   @override
-  _i4.ResponseFuture<
-      _i12.GetRobotPartByNameAndLocationResponse> getRobotPartByNameAndLocation(
+  _i4.ResponseFuture<_i12.GetRobotPartByNameAndLocationResponse>
+  getRobotPartByNameAndLocation(
     _i12.GetRobotPartByNameAndLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRobotPartByNameAndLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue:
-            _FakeResponseFuture_2<_i12.GetRobotPartByNameAndLocationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #getRobotPartByNameAndLocation,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i12.GetRobotPartByNameAndLocationResponse>(
           this,
           Invocation.method(
             #getRobotPartByNameAndLocation,
@@ -3016,8 +2017,8 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetRobotPartByNameAndLocationResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetRobotPartByNameAndLocationResponse>(
           this,
           Invocation.method(
             #getRobotPartByNameAndLocation,
@@ -3025,80 +2026,54 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i12.GetRobotPartByNameAndLocationResponse>);
+  ) as _i4.ResponseFuture<_i12.GetRobotPartByNameAndLocationResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetRobotPartLogsResponse> getRobotPartLogs(
     _i12.GetRobotPartLogsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRobotPartLogs,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetRobotPartLogsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getRobotPartLogs, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetRobotPartLogsResponse>(
+      this,
+      Invocation.method(#getRobotPartLogs, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetRobotPartLogsResponse>(
           this,
-          Invocation.method(
-            #getRobotPartLogs,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getRobotPartLogs, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetRobotPartLogsResponse>(
-          this,
-          Invocation.method(
-            #getRobotPartLogs,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetRobotPartLogsResponse>);
+  ) as _i4.ResponseFuture<_i12.GetRobotPartLogsResponse>);
 
   @override
   _i4.ResponseStream<_i12.TailRobotPartLogsResponse> tailRobotPartLogs(
     _i12.TailRobotPartLogsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #tailRobotPartLogs,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<_i12.TailRobotPartLogsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#tailRobotPartLogs, [request], {#options: options}),
+    returnValue: _FakeResponseStream_3<_i12.TailRobotPartLogsResponse>(
+      this,
+      Invocation.method(#tailRobotPartLogs, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseStream_3<_i12.TailRobotPartLogsResponse>(
           this,
-          Invocation.method(
-            #tailRobotPartLogs,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#tailRobotPartLogs, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseStream_3<_i12.TailRobotPartLogsResponse>(
-          this,
-          Invocation.method(
-            #tailRobotPartLogs,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<_i12.TailRobotPartLogsResponse>);
+  ) as _i4.ResponseStream<_i12.TailRobotPartLogsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetRobotPartHistoryResponse> getRobotPartHistory(
     _i12.GetRobotPartHistoryRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRobotPartHistory,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetRobotPartHistoryResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getRobotPartHistory, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetRobotPartHistoryResponse>(
+      this,
+      Invocation.method(#getRobotPartHistory, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetRobotPartHistoryResponse>(
           this,
           Invocation.method(
             #getRobotPartHistory,
@@ -3106,149 +2081,87 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetRobotPartHistoryResponse>(
-          this,
-          Invocation.method(
-            #getRobotPartHistory,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetRobotPartHistoryResponse>);
+  ) as _i4.ResponseFuture<_i12.GetRobotPartHistoryResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateRobotPartResponse> updateRobotPart(
     _i12.UpdateRobotPartRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateRobotPart,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UpdateRobotPartResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateRobotPart, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateRobotPartResponse>(
+      this,
+      Invocation.method(#updateRobotPart, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateRobotPartResponse>(
           this,
-          Invocation.method(
-            #updateRobotPart,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#updateRobotPart, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UpdateRobotPartResponse>(
-          this,
-          Invocation.method(
-            #updateRobotPart,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UpdateRobotPartResponse>);
+  ) as _i4.ResponseFuture<_i12.UpdateRobotPartResponse>);
 
   @override
   _i4.ResponseFuture<_i12.SetConfigPropertyResponse> setConfigProperty(
     _i12.SetConfigPropertyRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #setConfigProperty,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.SetConfigPropertyResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#setConfigProperty, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.SetConfigPropertyResponse>(
+      this,
+      Invocation.method(#setConfigProperty, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.SetConfigPropertyResponse>(
           this,
-          Invocation.method(
-            #setConfigProperty,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#setConfigProperty, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.SetConfigPropertyResponse>(
-          this,
-          Invocation.method(
-            #setConfigProperty,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.SetConfigPropertyResponse>);
+  ) as _i4.ResponseFuture<_i12.SetConfigPropertyResponse>);
 
   @override
   _i4.ResponseFuture<_i12.NewRobotPartResponse> newRobotPart(
     _i12.NewRobotPartRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #newRobotPart,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.NewRobotPartResponse>(
-          this,
-          Invocation.method(
-            #newRobotPart,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.NewRobotPartResponse>(
-          this,
-          Invocation.method(
-            #newRobotPart,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.NewRobotPartResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#newRobotPart, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.NewRobotPartResponse>(
+      this,
+      Invocation.method(#newRobotPart, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.NewRobotPartResponse>(
+      this,
+      Invocation.method(#newRobotPart, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.NewRobotPartResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteRobotPartResponse> deleteRobotPart(
     _i12.DeleteRobotPartRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteRobotPart,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteRobotPartResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteRobotPart, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteRobotPartResponse>(
+      this,
+      Invocation.method(#deleteRobotPart, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteRobotPartResponse>(
           this,
-          Invocation.method(
-            #deleteRobotPart,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#deleteRobotPart, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteRobotPartResponse>(
-          this,
-          Invocation.method(
-            #deleteRobotPart,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteRobotPartResponse>);
+  ) as _i4.ResponseFuture<_i12.DeleteRobotPartResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetRobotPartMetadataResponse> getRobotPartMetadata(
     _i12.GetRobotPartMetadataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRobotPartMetadata,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetRobotPartMetadataResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getRobotPartMetadata, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetRobotPartMetadataResponse>(
+      this,
+      Invocation.method(#getRobotPartMetadata, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetRobotPartMetadataResponse>(
           this,
           Invocation.method(
             #getRobotPartMetadata,
@@ -3256,121 +2169,80 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetRobotPartMetadataResponse>(
-          this,
-          Invocation.method(
-            #getRobotPartMetadata,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetRobotPartMetadataResponse>);
+  ) as _i4.ResponseFuture<_i12.GetRobotPartMetadataResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateRobotPartMetadataResponse>
-      updateRobotPartMetadata(
+  updateRobotPartMetadata(
     _i12.UpdateRobotPartMetadataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #updateRobotPartMetadata,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.UpdateRobotPartMetadataResponse>(
-              this,
-              Invocation.method(
-                #updateRobotPartMetadata,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.UpdateRobotPartMetadataResponse>(
-              this,
-              Invocation.method(
-                #updateRobotPartMetadata,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.UpdateRobotPartMetadataResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateRobotPartMetadata, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateRobotPartMetadataResponse>(
+      this,
+      Invocation.method(
+        #updateRobotPartMetadata,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateRobotPartMetadataResponse>(
+          this,
+          Invocation.method(
+            #updateRobotPartMetadata,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.UpdateRobotPartMetadataResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetRobotAPIKeysResponse> getRobotAPIKeys(
     _i12.GetRobotAPIKeysRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRobotAPIKeys,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetRobotAPIKeysResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getRobotAPIKeys, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetRobotAPIKeysResponse>(
+      this,
+      Invocation.method(#getRobotAPIKeys, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetRobotAPIKeysResponse>(
           this,
-          Invocation.method(
-            #getRobotAPIKeys,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getRobotAPIKeys, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetRobotAPIKeysResponse>(
-          this,
-          Invocation.method(
-            #getRobotAPIKeys,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetRobotAPIKeysResponse>);
+  ) as _i4.ResponseFuture<_i12.GetRobotAPIKeysResponse>);
 
   @override
   _i4.ResponseFuture<_i12.MarkPartAsMainResponse> markPartAsMain(
     _i12.MarkPartAsMainRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #markPartAsMain,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.MarkPartAsMainResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#markPartAsMain, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.MarkPartAsMainResponse>(
+      this,
+      Invocation.method(#markPartAsMain, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.MarkPartAsMainResponse>(
           this,
-          Invocation.method(
-            #markPartAsMain,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#markPartAsMain, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.MarkPartAsMainResponse>(
-          this,
-          Invocation.method(
-            #markPartAsMain,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.MarkPartAsMainResponse>);
+  ) as _i4.ResponseFuture<_i12.MarkPartAsMainResponse>);
 
   @override
   _i4.ResponseFuture<_i12.MarkPartForRestartResponse> markPartForRestart(
     _i12.MarkPartForRestartRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #markPartForRestart,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.MarkPartForRestartResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#markPartForRestart, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.MarkPartForRestartResponse>(
+      this,
+      Invocation.method(#markPartForRestart, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.MarkPartForRestartResponse>(
           this,
           Invocation.method(
             #markPartForRestart,
@@ -3378,29 +2250,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.MarkPartForRestartResponse>(
-          this,
-          Invocation.method(
-            #markPartForRestart,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.MarkPartForRestartResponse>);
+  ) as _i4.ResponseFuture<_i12.MarkPartForRestartResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateRobotPartSecretResponse> createRobotPartSecret(
     _i12.CreateRobotPartSecretRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createRobotPartSecret,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.CreateRobotPartSecretResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#createRobotPartSecret, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.CreateRobotPartSecretResponse>(
+      this,
+      Invocation.method(#createRobotPartSecret, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.CreateRobotPartSecretResponse>(
           this,
           Invocation.method(
             #createRobotPartSecret,
@@ -3408,29 +2271,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.CreateRobotPartSecretResponse>(
-          this,
-          Invocation.method(
-            #createRobotPartSecret,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.CreateRobotPartSecretResponse>);
+  ) as _i4.ResponseFuture<_i12.CreateRobotPartSecretResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteRobotPartSecretResponse> deleteRobotPartSecret(
     _i12.DeleteRobotPartSecretRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteRobotPartSecret,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteRobotPartSecretResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteRobotPartSecret, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteRobotPartSecretResponse>(
+      this,
+      Invocation.method(#deleteRobotPartSecret, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteRobotPartSecretResponse>(
           this,
           Invocation.method(
             #deleteRobotPartSecret,
@@ -3438,210 +2292,127 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteRobotPartSecretResponse>(
-          this,
-          Invocation.method(
-            #deleteRobotPartSecret,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteRobotPartSecretResponse>);
+  ) as _i4.ResponseFuture<_i12.DeleteRobotPartSecretResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListRobotsResponse> listRobots(
     _i12.ListRobotsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listRobots,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListRobotsResponse>(
-          this,
-          Invocation.method(
-            #listRobots,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListRobotsResponse>(
-          this,
-          Invocation.method(
-            #listRobots,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListRobotsResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#listRobots, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListRobotsResponse>(
+      this,
+      Invocation.method(#listRobots, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.ListRobotsResponse>(
+      this,
+      Invocation.method(#listRobots, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.ListRobotsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListRobotsForLocationsResponse>
-      listRobotsForLocations(
+  listRobotsForLocations(
     _i12.ListRobotsForLocationsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #listRobotsForLocations,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.ListRobotsForLocationsResponse>(
-              this,
-              Invocation.method(
-                #listRobotsForLocations,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.ListRobotsForLocationsResponse>(
-              this,
-              Invocation.method(
-                #listRobotsForLocations,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.ListRobotsForLocationsResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#listRobotsForLocations, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListRobotsForLocationsResponse>(
+      this,
+      Invocation.method(
+        #listRobotsForLocations,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListRobotsForLocationsResponse>(
+          this,
+          Invocation.method(
+            #listRobotsForLocations,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.ListRobotsForLocationsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListRobotsForOrgResponse> listRobotsForOrg(
     _i12.ListRobotsForOrgRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listRobotsForOrg,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListRobotsForOrgResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listRobotsForOrg, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListRobotsForOrgResponse>(
+      this,
+      Invocation.method(#listRobotsForOrg, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListRobotsForOrgResponse>(
           this,
-          Invocation.method(
-            #listRobotsForOrg,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listRobotsForOrg, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListRobotsForOrgResponse>(
-          this,
-          Invocation.method(
-            #listRobotsForOrg,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListRobotsForOrgResponse>);
+  ) as _i4.ResponseFuture<_i12.ListRobotsForOrgResponse>);
 
   @override
   _i4.ResponseFuture<_i12.NewRobotResponse> newRobot(
     _i12.NewRobotRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #newRobot,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.NewRobotResponse>(
-          this,
-          Invocation.method(
-            #newRobot,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i12.NewRobotResponse>(
-          this,
-          Invocation.method(
-            #newRobot,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.NewRobotResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#newRobot, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.NewRobotResponse>(
+      this,
+      Invocation.method(#newRobot, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.NewRobotResponse>(
+      this,
+      Invocation.method(#newRobot, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.NewRobotResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateRobotResponse> updateRobot(
     _i12.UpdateRobotRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateRobot,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UpdateRobotResponse>(
-          this,
-          Invocation.method(
-            #updateRobot,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UpdateRobotResponse>(
-          this,
-          Invocation.method(
-            #updateRobot,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UpdateRobotResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateRobot, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateRobotResponse>(
+      this,
+      Invocation.method(#updateRobot, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.UpdateRobotResponse>(
+      this,
+      Invocation.method(#updateRobot, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.UpdateRobotResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteRobotResponse> deleteRobot(
     _i12.DeleteRobotRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteRobot,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteRobotResponse>(
-          this,
-          Invocation.method(
-            #deleteRobot,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteRobotResponse>(
-          this,
-          Invocation.method(
-            #deleteRobot,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteRobotResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteRobot, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteRobotResponse>(
+      this,
+      Invocation.method(#deleteRobot, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.DeleteRobotResponse>(
+      this,
+      Invocation.method(#deleteRobot, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.DeleteRobotResponse>);
 
   @override
   _i4.ResponseFuture<_i12.AddFavoriteMachineResponse> addFavoriteMachine(
     _i12.AddFavoriteMachineRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #addFavoriteMachine,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.AddFavoriteMachineResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#addFavoriteMachine, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.AddFavoriteMachineResponse>(
+      this,
+      Invocation.method(#addFavoriteMachine, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.AddFavoriteMachineResponse>(
           this,
           Invocation.method(
             #addFavoriteMachine,
@@ -3649,29 +2420,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.AddFavoriteMachineResponse>(
-          this,
-          Invocation.method(
-            #addFavoriteMachine,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.AddFavoriteMachineResponse>);
+  ) as _i4.ResponseFuture<_i12.AddFavoriteMachineResponse>);
 
   @override
   _i4.ResponseFuture<_i12.RemoveFavoriteMachineResponse> removeFavoriteMachine(
     _i12.RemoveFavoriteMachineRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #removeFavoriteMachine,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.RemoveFavoriteMachineResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#removeFavoriteMachine, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.RemoveFavoriteMachineResponse>(
+      this,
+      Invocation.method(#removeFavoriteMachine, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.RemoveFavoriteMachineResponse>(
           this,
           Invocation.method(
             #removeFavoriteMachine,
@@ -3679,29 +2441,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.RemoveFavoriteMachineResponse>(
-          this,
-          Invocation.method(
-            #removeFavoriteMachine,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.RemoveFavoriteMachineResponse>);
+  ) as _i4.ResponseFuture<_i12.RemoveFavoriteMachineResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListFavoriteMachinesResponse> listFavoriteMachines(
     _i12.ListFavoriteMachinesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listFavoriteMachines,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListFavoriteMachinesResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listFavoriteMachines, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListFavoriteMachinesResponse>(
+      this,
+      Invocation.method(#listFavoriteMachines, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListFavoriteMachinesResponse>(
           this,
           Invocation.method(
             #listFavoriteMachines,
@@ -3709,179 +2462,104 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListFavoriteMachinesResponse>(
-          this,
-          Invocation.method(
-            #listFavoriteMachines,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListFavoriteMachinesResponse>);
+  ) as _i4.ResponseFuture<_i12.ListFavoriteMachinesResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListFragmentsResponse> listFragments(
     _i12.ListFragmentsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listFragments,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListFragmentsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listFragments, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListFragmentsResponse>(
+      this,
+      Invocation.method(#listFragments, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListFragmentsResponse>(
           this,
-          Invocation.method(
-            #listFragments,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listFragments, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListFragmentsResponse>(
-          this,
-          Invocation.method(
-            #listFragments,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListFragmentsResponse>);
+  ) as _i4.ResponseFuture<_i12.ListFragmentsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetFragmentResponse> getFragment(
     _i12.GetFragmentRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getFragment,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetFragmentResponse>(
-          this,
-          Invocation.method(
-            #getFragment,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetFragmentResponse>(
-          this,
-          Invocation.method(
-            #getFragment,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetFragmentResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getFragment, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetFragmentResponse>(
+      this,
+      Invocation.method(#getFragment, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.GetFragmentResponse>(
+      this,
+      Invocation.method(#getFragment, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.GetFragmentResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateFragmentResponse> createFragment(
     _i12.CreateFragmentRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createFragment,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.CreateFragmentResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#createFragment, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.CreateFragmentResponse>(
+      this,
+      Invocation.method(#createFragment, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.CreateFragmentResponse>(
           this,
-          Invocation.method(
-            #createFragment,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#createFragment, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.CreateFragmentResponse>(
-          this,
-          Invocation.method(
-            #createFragment,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.CreateFragmentResponse>);
+  ) as _i4.ResponseFuture<_i12.CreateFragmentResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateFragmentResponse> updateFragment(
     _i12.UpdateFragmentRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateFragment,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UpdateFragmentResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateFragment, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateFragmentResponse>(
+      this,
+      Invocation.method(#updateFragment, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateFragmentResponse>(
           this,
-          Invocation.method(
-            #updateFragment,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#updateFragment, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UpdateFragmentResponse>(
-          this,
-          Invocation.method(
-            #updateFragment,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UpdateFragmentResponse>);
+  ) as _i4.ResponseFuture<_i12.UpdateFragmentResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteFragmentResponse> deleteFragment(
     _i12.DeleteFragmentRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteFragment,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteFragmentResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteFragment, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteFragmentResponse>(
+      this,
+      Invocation.method(#deleteFragment, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteFragmentResponse>(
           this,
-          Invocation.method(
-            #deleteFragment,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#deleteFragment, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteFragmentResponse>(
-          this,
-          Invocation.method(
-            #deleteFragment,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteFragmentResponse>);
+  ) as _i4.ResponseFuture<_i12.DeleteFragmentResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListNestedFragmentsResponse> listNestedFragments(
     _i12.ListNestedFragmentsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listNestedFragments,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListNestedFragmentsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listNestedFragments, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListNestedFragmentsResponse>(
+      this,
+      Invocation.method(#listNestedFragments, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListNestedFragmentsResponse>(
           this,
           Invocation.method(
             #listNestedFragments,
@@ -3889,29 +2567,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListNestedFragmentsResponse>(
-          this,
-          Invocation.method(
-            #listNestedFragments,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListNestedFragmentsResponse>);
+  ) as _i4.ResponseFuture<_i12.ListNestedFragmentsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListMachineFragmentsResponse> listMachineFragments(
     _i12.ListMachineFragmentsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listMachineFragments,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListMachineFragmentsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listMachineFragments, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListMachineFragmentsResponse>(
+      this,
+      Invocation.method(#listMachineFragments, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListMachineFragmentsResponse>(
           this,
           Invocation.method(
             #listMachineFragments,
@@ -3919,29 +2588,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListMachineFragmentsResponse>(
-          this,
-          Invocation.method(
-            #listMachineFragments,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListMachineFragmentsResponse>);
+  ) as _i4.ResponseFuture<_i12.ListMachineFragmentsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListMachineSummariesResponse> listMachineSummaries(
     _i12.ListMachineSummariesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listMachineSummaries,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListMachineSummariesResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listMachineSummaries, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListMachineSummariesResponse>(
+      this,
+      Invocation.method(#listMachineSummaries, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListMachineSummariesResponse>(
           this,
           Invocation.method(
             #listMachineSummaries,
@@ -3949,29 +2609,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListMachineSummariesResponse>(
-          this,
-          Invocation.method(
-            #listMachineSummaries,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListMachineSummariesResponse>);
+  ) as _i4.ResponseFuture<_i12.ListMachineSummariesResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetFragmentHistoryResponse> getFragmentHistory(
     _i12.GetFragmentHistoryRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getFragmentHistory,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetFragmentHistoryResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getFragmentHistory, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetFragmentHistoryResponse>(
+      this,
+      Invocation.method(#getFragmentHistory, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetFragmentHistoryResponse>(
           this,
           Invocation.method(
             #getFragmentHistory,
@@ -3979,208 +2630,119 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetFragmentHistoryResponse>(
-          this,
-          Invocation.method(
-            #getFragmentHistory,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetFragmentHistoryResponse>);
+  ) as _i4.ResponseFuture<_i12.GetFragmentHistoryResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetFragmentUsageResponse> getFragmentUsage(
     _i12.GetFragmentUsageRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getFragmentUsage,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetFragmentUsageResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getFragmentUsage, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetFragmentUsageResponse>(
+      this,
+      Invocation.method(#getFragmentUsage, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetFragmentUsageResponse>(
           this,
-          Invocation.method(
-            #getFragmentUsage,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getFragmentUsage, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetFragmentUsageResponse>(
-          this,
-          Invocation.method(
-            #getFragmentUsage,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetFragmentUsageResponse>);
+  ) as _i4.ResponseFuture<_i12.GetFragmentUsageResponse>);
 
   @override
   _i4.ResponseFuture<_i12.SetFragmentTagResponse> setFragmentTag(
     _i12.SetFragmentTagRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #setFragmentTag,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.SetFragmentTagResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#setFragmentTag, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.SetFragmentTagResponse>(
+      this,
+      Invocation.method(#setFragmentTag, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.SetFragmentTagResponse>(
           this,
-          Invocation.method(
-            #setFragmentTag,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#setFragmentTag, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.SetFragmentTagResponse>(
-          this,
-          Invocation.method(
-            #setFragmentTag,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.SetFragmentTagResponse>);
+  ) as _i4.ResponseFuture<_i12.SetFragmentTagResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteFragmentTagResponse> deleteFragmentTag(
     _i12.DeleteFragmentTagRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteFragmentTag,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteFragmentTagResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteFragmentTag, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteFragmentTagResponse>(
+      this,
+      Invocation.method(#deleteFragmentTag, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteFragmentTagResponse>(
           this,
-          Invocation.method(
-            #deleteFragmentTag,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#deleteFragmentTag, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteFragmentTagResponse>(
-          this,
-          Invocation.method(
-            #deleteFragmentTag,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteFragmentTagResponse>);
+  ) as _i4.ResponseFuture<_i12.DeleteFragmentTagResponse>);
 
   @override
   _i4.ResponseFuture<_i12.AddRoleResponse> addRole(
     _i12.AddRoleRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #addRole,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.AddRoleResponse>(
-          this,
-          Invocation.method(
-            #addRole,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i12.AddRoleResponse>(
-          this,
-          Invocation.method(
-            #addRole,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.AddRoleResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#addRole, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.AddRoleResponse>(
+      this,
+      Invocation.method(#addRole, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.AddRoleResponse>(
+      this,
+      Invocation.method(#addRole, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.AddRoleResponse>);
 
   @override
   _i4.ResponseFuture<_i12.RemoveRoleResponse> removeRole(
     _i12.RemoveRoleRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #removeRole,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.RemoveRoleResponse>(
-          this,
-          Invocation.method(
-            #removeRole,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.RemoveRoleResponse>(
-          this,
-          Invocation.method(
-            #removeRole,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.RemoveRoleResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#removeRole, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.RemoveRoleResponse>(
+      this,
+      Invocation.method(#removeRole, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.RemoveRoleResponse>(
+      this,
+      Invocation.method(#removeRole, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.RemoveRoleResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ChangeRoleResponse> changeRole(
     _i12.ChangeRoleRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #changeRole,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ChangeRoleResponse>(
-          this,
-          Invocation.method(
-            #changeRole,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ChangeRoleResponse>(
-          this,
-          Invocation.method(
-            #changeRole,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ChangeRoleResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#changeRole, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ChangeRoleResponse>(
+      this,
+      Invocation.method(#changeRole, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.ChangeRoleResponse>(
+      this,
+      Invocation.method(#changeRole, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.ChangeRoleResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListAuthorizationsResponse> listAuthorizations(
     _i12.ListAuthorizationsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listAuthorizations,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListAuthorizationsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listAuthorizations, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListAuthorizationsResponse>(
+      this,
+      Invocation.method(#listAuthorizations, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListAuthorizationsResponse>(
           this,
           Invocation.method(
             #listAuthorizations,
@@ -4188,89 +2750,54 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListAuthorizationsResponse>(
-          this,
-          Invocation.method(
-            #listAuthorizations,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListAuthorizationsResponse>);
+  ) as _i4.ResponseFuture<_i12.ListAuthorizationsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CheckPermissionsResponse> checkPermissions(
     _i12.CheckPermissionsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #checkPermissions,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.CheckPermissionsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#checkPermissions, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.CheckPermissionsResponse>(
+      this,
+      Invocation.method(#checkPermissions, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.CheckPermissionsResponse>(
           this,
-          Invocation.method(
-            #checkPermissions,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#checkPermissions, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.CheckPermissionsResponse>(
-          this,
-          Invocation.method(
-            #checkPermissions,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.CheckPermissionsResponse>);
+  ) as _i4.ResponseFuture<_i12.CheckPermissionsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetRegistryItemResponse> getRegistryItem(
     _i12.GetRegistryItemRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRegistryItem,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetRegistryItemResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getRegistryItem, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetRegistryItemResponse>(
+      this,
+      Invocation.method(#getRegistryItem, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetRegistryItemResponse>(
           this,
-          Invocation.method(
-            #getRegistryItem,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getRegistryItem, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetRegistryItemResponse>(
-          this,
-          Invocation.method(
-            #getRegistryItem,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetRegistryItemResponse>);
+  ) as _i4.ResponseFuture<_i12.GetRegistryItemResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateRegistryItemResponse> createRegistryItem(
     _i12.CreateRegistryItemRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createRegistryItem,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.CreateRegistryItemResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#createRegistryItem, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.CreateRegistryItemResponse>(
+      this,
+      Invocation.method(#createRegistryItem, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.CreateRegistryItemResponse>(
           this,
           Invocation.method(
             #createRegistryItem,
@@ -4278,29 +2805,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.CreateRegistryItemResponse>(
-          this,
-          Invocation.method(
-            #createRegistryItem,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.CreateRegistryItemResponse>);
+  ) as _i4.ResponseFuture<_i12.CreateRegistryItemResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateRegistryItemResponse> updateRegistryItem(
     _i12.UpdateRegistryItemRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateRegistryItem,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UpdateRegistryItemResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateRegistryItem, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateRegistryItemResponse>(
+      this,
+      Invocation.method(#updateRegistryItem, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UpdateRegistryItemResponse>(
           this,
           Invocation.method(
             #updateRegistryItem,
@@ -4308,59 +2826,37 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UpdateRegistryItemResponse>(
-          this,
-          Invocation.method(
-            #updateRegistryItem,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UpdateRegistryItemResponse>);
+  ) as _i4.ResponseFuture<_i12.UpdateRegistryItemResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListRegistryItemsResponse> listRegistryItems(
     _i12.ListRegistryItemsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listRegistryItems,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListRegistryItemsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listRegistryItems, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListRegistryItemsResponse>(
+      this,
+      Invocation.method(#listRegistryItems, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.ListRegistryItemsResponse>(
           this,
-          Invocation.method(
-            #listRegistryItems,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listRegistryItems, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListRegistryItemsResponse>(
-          this,
-          Invocation.method(
-            #listRegistryItems,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListRegistryItemsResponse>);
+  ) as _i4.ResponseFuture<_i12.ListRegistryItemsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteRegistryItemResponse> deleteRegistryItem(
     _i12.DeleteRegistryItemRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteRegistryItem,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteRegistryItemResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteRegistryItem, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteRegistryItemResponse>(
+      this,
+      Invocation.method(#deleteRegistryItem, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteRegistryItemResponse>(
           this,
           Invocation.method(
             #deleteRegistryItem,
@@ -4368,29 +2864,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteRegistryItemResponse>(
-          this,
-          Invocation.method(
-            #deleteRegistryItem,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteRegistryItemResponse>);
+  ) as _i4.ResponseFuture<_i12.DeleteRegistryItemResponse>);
 
   @override
   _i4.ResponseFuture<_i12.RenameRegistryItemResponse> renameRegistryItem(
     _i12.RenameRegistryItemRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #renameRegistryItem,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.RenameRegistryItemResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#renameRegistryItem, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.RenameRegistryItemResponse>(
+      this,
+      Invocation.method(#renameRegistryItem, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.RenameRegistryItemResponse>(
           this,
           Invocation.method(
             #renameRegistryItem,
@@ -4398,29 +2885,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.RenameRegistryItemResponse>(
-          this,
-          Invocation.method(
-            #renameRegistryItem,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.RenameRegistryItemResponse>);
+  ) as _i4.ResponseFuture<_i12.RenameRegistryItemResponse>);
 
   @override
   _i4.ResponseFuture<_i12.TransferRegistryItemResponse> transferRegistryItem(
     _i12.TransferRegistryItemRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #transferRegistryItem,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.TransferRegistryItemResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#transferRegistryItem, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.TransferRegistryItemResponse>(
+      this,
+      Invocation.method(#transferRegistryItem, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.TransferRegistryItemResponse>(
           this,
           Invocation.method(
             #transferRegistryItem,
@@ -4428,29 +2906,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.TransferRegistryItemResponse>(
-          this,
-          Invocation.method(
-            #transferRegistryItem,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.TransferRegistryItemResponse>);
+  ) as _i4.ResponseFuture<_i12.TransferRegistryItemResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeprecateRegistryItemResponse> deprecateRegistryItem(
     _i12.DeprecateRegistryItemRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deprecateRegistryItem,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeprecateRegistryItemResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deprecateRegistryItem, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeprecateRegistryItemResponse>(
+      this,
+      Invocation.method(#deprecateRegistryItem, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeprecateRegistryItemResponse>(
           this,
           Invocation.method(
             #deprecateRegistryItem,
@@ -4458,213 +2927,128 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeprecateRegistryItemResponse>(
-          this,
-          Invocation.method(
-            #deprecateRegistryItem,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeprecateRegistryItemResponse>);
+  ) as _i4.ResponseFuture<_i12.DeprecateRegistryItemResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UndeprecateRegistryItemResponse>
-      undeprecateRegistryItem(
+  undeprecateRegistryItem(
     _i12.UndeprecateRegistryItemRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #undeprecateRegistryItem,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i12.UndeprecateRegistryItemResponse>(
-              this,
-              Invocation.method(
-                #undeprecateRegistryItem,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i12.UndeprecateRegistryItemResponse>(
-              this,
-              Invocation.method(
-                #undeprecateRegistryItem,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i12.UndeprecateRegistryItemResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#undeprecateRegistryItem, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UndeprecateRegistryItemResponse>(
+      this,
+      Invocation.method(
+        #undeprecateRegistryItem,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UndeprecateRegistryItemResponse>(
+          this,
+          Invocation.method(
+            #undeprecateRegistryItem,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.UndeprecateRegistryItemResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateModuleResponse> createModule(
     _i12.CreateModuleRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createModule,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.CreateModuleResponse>(
-          this,
-          Invocation.method(
-            #createModule,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.CreateModuleResponse>(
-          this,
-          Invocation.method(
-            #createModule,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.CreateModuleResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#createModule, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.CreateModuleResponse>(
+      this,
+      Invocation.method(#createModule, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.CreateModuleResponse>(
+      this,
+      Invocation.method(#createModule, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.CreateModuleResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UpdateModuleResponse> updateModule(
     _i12.UpdateModuleRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateModule,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UpdateModuleResponse>(
-          this,
-          Invocation.method(
-            #updateModule,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UpdateModuleResponse>(
-          this,
-          Invocation.method(
-            #updateModule,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UpdateModuleResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateModule, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UpdateModuleResponse>(
+      this,
+      Invocation.method(#updateModule, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.UpdateModuleResponse>(
+      this,
+      Invocation.method(#updateModule, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.UpdateModuleResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UploadModuleFileResponse> uploadModuleFile(
     _i6.Stream<_i12.UploadModuleFileRequest>? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #uploadModuleFile,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UploadModuleFileResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#uploadModuleFile, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UploadModuleFileResponse>(
+      this,
+      Invocation.method(#uploadModuleFile, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UploadModuleFileResponse>(
           this,
-          Invocation.method(
-            #uploadModuleFile,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#uploadModuleFile, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UploadModuleFileResponse>(
-          this,
-          Invocation.method(
-            #uploadModuleFile,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UploadModuleFileResponse>);
+  ) as _i4.ResponseFuture<_i12.UploadModuleFileResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetModuleResponse> getModule(
     _i12.GetModuleRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getModule,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetModuleResponse>(
-          this,
-          Invocation.method(
-            #getModule,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetModuleResponse>(
-          this,
-          Invocation.method(
-            #getModule,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetModuleResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getModule, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetModuleResponse>(
+      this,
+      Invocation.method(#getModule, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.GetModuleResponse>(
+      this,
+      Invocation.method(#getModule, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.GetModuleResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListModulesResponse> listModules(
     _i12.ListModulesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listModules,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListModulesResponse>(
-          this,
-          Invocation.method(
-            #listModules,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.ListModulesResponse>(
-          this,
-          Invocation.method(
-            #listModules,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListModulesResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#listModules, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListModulesResponse>(
+      this,
+      Invocation.method(#listModules, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.ListModulesResponse>(
+      this,
+      Invocation.method(#listModules, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.ListModulesResponse>);
 
   @override
-  _i4.ResponseFuture<
-      _i12.DeprecateRegistryItemVersionResponse> deprecateRegistryItemVersion(
+  _i4.ResponseFuture<_i12.DeprecateRegistryItemVersionResponse>
+  deprecateRegistryItemVersion(
     _i12.DeprecateRegistryItemVersionRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deprecateRegistryItemVersion,
-          [request],
-          {#options: options},
-        ),
-        returnValue:
-            _FakeResponseFuture_2<_i12.DeprecateRegistryItemVersionResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #deprecateRegistryItemVersion,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i12.DeprecateRegistryItemVersionResponse>(
           this,
           Invocation.method(
             #deprecateRegistryItemVersion,
@@ -4672,8 +3056,8 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeprecateRegistryItemVersionResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeprecateRegistryItemVersionResponse>(
           this,
           Invocation.method(
             #deprecateRegistryItemVersion,
@@ -4681,23 +3065,21 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i12.DeprecateRegistryItemVersionResponse>);
+  ) as _i4.ResponseFuture<_i12.DeprecateRegistryItemVersionResponse>);
 
   @override
-  _i4.ResponseFuture<
-      _i12
-      .UndeprecateRegistryItemVersionResponse> undeprecateRegistryItemVersion(
+  _i4.ResponseFuture<_i12.UndeprecateRegistryItemVersionResponse>
+  undeprecateRegistryItemVersion(
     _i12.UndeprecateRegistryItemVersionRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #undeprecateRegistryItemVersion,
-          [request],
-          {#options: options},
-        ),
-        returnValue:
-            _FakeResponseFuture_2<_i12.UndeprecateRegistryItemVersionResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #undeprecateRegistryItemVersion,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i12.UndeprecateRegistryItemVersionResponse>(
           this,
           Invocation.method(
             #undeprecateRegistryItemVersion,
@@ -4705,8 +3087,8 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UndeprecateRegistryItemVersionResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UndeprecateRegistryItemVersionResponse>(
           this,
           Invocation.method(
             #undeprecateRegistryItemVersion,
@@ -4714,262 +3096,169 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i12.UndeprecateRegistryItemVersionResponse>);
+  ) as _i4.ResponseFuture<_i12.UndeprecateRegistryItemVersionResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateKeyResponse> createKey(
     _i12.CreateKeyRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createKey,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.CreateKeyResponse>(
-          this,
-          Invocation.method(
-            #createKey,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.CreateKeyResponse>(
-          this,
-          Invocation.method(
-            #createKey,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.CreateKeyResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#createKey, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.CreateKeyResponse>(
+      this,
+      Invocation.method(#createKey, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.CreateKeyResponse>(
+      this,
+      Invocation.method(#createKey, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.CreateKeyResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteKeyResponse> deleteKey(
     _i12.DeleteKeyRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteKey,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteKeyResponse>(
-          this,
-          Invocation.method(
-            #deleteKey,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteKeyResponse>(
-          this,
-          Invocation.method(
-            #deleteKey,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteKeyResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteKey, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteKeyResponse>(
+      this,
+      Invocation.method(#deleteKey, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.DeleteKeyResponse>(
+      this,
+      Invocation.method(#deleteKey, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.DeleteKeyResponse>);
 
   @override
   _i4.ResponseFuture<_i12.ListKeysResponse> listKeys(
     _i12.ListKeysRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listKeys,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.ListKeysResponse>(
-          this,
-          Invocation.method(
-            #listKeys,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i12.ListKeysResponse>(
-          this,
-          Invocation.method(
-            #listKeys,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.ListKeysResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#listKeys, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.ListKeysResponse>(
+      this,
+      Invocation.method(#listKeys, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.ListKeysResponse>(
+      this,
+      Invocation.method(#listKeys, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.ListKeysResponse>);
 
   @override
   _i4.ResponseFuture<_i12.RenameKeyResponse> renameKey(
     _i12.RenameKeyRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #renameKey,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.RenameKeyResponse>(
-          this,
-          Invocation.method(
-            #renameKey,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.RenameKeyResponse>(
-          this,
-          Invocation.method(
-            #renameKey,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.RenameKeyResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#renameKey, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.RenameKeyResponse>(
+      this,
+      Invocation.method(#renameKey, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.RenameKeyResponse>(
+      this,
+      Invocation.method(#renameKey, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.RenameKeyResponse>);
 
   @override
   _i4.ResponseFuture<_i12.RotateKeyResponse> rotateKey(
     _i12.RotateKeyRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #rotateKey,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.RotateKeyResponse>(
-          this,
-          Invocation.method(
-            #rotateKey,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.RotateKeyResponse>(
-          this,
-          Invocation.method(
-            #rotateKey,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.RotateKeyResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#rotateKey, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.RotateKeyResponse>(
+      this,
+      Invocation.method(#rotateKey, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i12.RotateKeyResponse>(
+      this,
+      Invocation.method(#rotateKey, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i12.RotateKeyResponse>);
 
   @override
   _i4.ResponseFuture<_i12.CreateKeyFromExistingKeyAuthorizationsResponse>
-      createKeyFromExistingKeyAuthorizations(
+  createKeyFromExistingKeyAuthorizations(
     _i12.CreateKeyFromExistingKeyAuthorizationsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #createKeyFromExistingKeyAuthorizations,
-              [request],
-              {#options: options},
-            ),
-            returnValue: _FakeResponseFuture_2<
-                _i12.CreateKeyFromExistingKeyAuthorizationsResponse>(
-              this,
-              Invocation.method(
-                #createKeyFromExistingKeyAuthorizations,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub: _FakeResponseFuture_2<
-                _i12.CreateKeyFromExistingKeyAuthorizationsResponse>(
-              this,
-              Invocation.method(
-                #createKeyFromExistingKeyAuthorizations,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<
-              _i12.CreateKeyFromExistingKeyAuthorizationsResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #createKeyFromExistingKeyAuthorizations,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<
+          _i12.CreateKeyFromExistingKeyAuthorizationsResponse
+        >(
+          this,
+          Invocation.method(
+            #createKeyFromExistingKeyAuthorizations,
+            [request],
+            {#options: options},
+          ),
+        ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<
+          _i12.CreateKeyFromExistingKeyAuthorizationsResponse
+        >(
+          this,
+          Invocation.method(
+            #createKeyFromExistingKeyAuthorizations,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i12.CreateKeyFromExistingKeyAuthorizationsResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetAppContentResponse> getAppContent(
     _i12.GetAppContentRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getAppContent,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetAppContentResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getAppContent, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetAppContentResponse>(
+      this,
+      Invocation.method(#getAppContent, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetAppContentResponse>(
           this,
-          Invocation.method(
-            #getAppContent,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getAppContent, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetAppContentResponse>(
-          this,
-          Invocation.method(
-            #getAppContent,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetAppContentResponse>);
+  ) as _i4.ResponseFuture<_i12.GetAppContentResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetAppBrandingResponse> getAppBranding(
     _i12.GetAppBrandingRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getAppBranding,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetAppBrandingResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getAppBranding, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetAppBrandingResponse>(
+      this,
+      Invocation.method(#getAppBranding, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetAppBrandingResponse>(
           this,
-          Invocation.method(
-            #getAppBranding,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getAppBranding, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetAppBrandingResponse>(
-          this,
-          Invocation.method(
-            #getAppBranding,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetAppBrandingResponse>);
+  ) as _i4.ResponseFuture<_i12.GetAppBrandingResponse>);
 
   @override
   _i4.ResponseFuture<_i12.UploadDevicePushTokenResponse> uploadDevicePushToken(
     _i12.UploadDevicePushTokenRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #uploadDevicePushToken,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.UploadDevicePushTokenResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#uploadDevicePushToken, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.UploadDevicePushTokenResponse>(
+      this,
+      Invocation.method(#uploadDevicePushToken, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.UploadDevicePushTokenResponse>(
           this,
           Invocation.method(
             #uploadDevicePushToken,
@@ -4977,29 +3266,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.UploadDevicePushTokenResponse>(
-          this,
-          Invocation.method(
-            #uploadDevicePushToken,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.UploadDevicePushTokenResponse>);
+  ) as _i4.ResponseFuture<_i12.UploadDevicePushTokenResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteDevicePushTokenResponse> deleteDevicePushToken(
     _i12.DeleteDevicePushTokenRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteDevicePushToken,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteDevicePushTokenResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteDevicePushToken, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteDevicePushTokenResponse>(
+      this,
+      Invocation.method(#deleteDevicePushToken, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteDevicePushTokenResponse>(
           this,
           Invocation.method(
             #deleteDevicePushToken,
@@ -5007,29 +3287,20 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteDevicePushTokenResponse>(
-          this,
-          Invocation.method(
-            #deleteDevicePushToken,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.DeleteDevicePushTokenResponse>);
+  ) as _i4.ResponseFuture<_i12.DeleteDevicePushTokenResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetDevicePushTokensResponse> getDevicePushTokens(
     _i12.GetDevicePushTokensRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getDevicePushTokens,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetDevicePushTokensResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getDevicePushTokens, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetDevicePushTokensResponse>(
+      this,
+      Invocation.method(#getDevicePushTokens, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetDevicePushTokensResponse>(
           this,
           Invocation.method(
             #getDevicePushTokens,
@@ -5037,89 +3308,54 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetDevicePushTokensResponse>(
-          this,
-          Invocation.method(
-            #getDevicePushTokens,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetDevicePushTokensResponse>);
+  ) as _i4.ResponseFuture<_i12.GetDevicePushTokensResponse>);
 
   @override
   _i4.ResponseFuture<_i12.SetFirebaseConfigResponse> setFirebaseConfig(
     _i12.SetFirebaseConfigRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #setFirebaseConfig,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.SetFirebaseConfigResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#setFirebaseConfig, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.SetFirebaseConfigResponse>(
+      this,
+      Invocation.method(#setFirebaseConfig, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.SetFirebaseConfigResponse>(
           this,
-          Invocation.method(
-            #setFirebaseConfig,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#setFirebaseConfig, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.SetFirebaseConfigResponse>(
-          this,
-          Invocation.method(
-            #setFirebaseConfig,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.SetFirebaseConfigResponse>);
+  ) as _i4.ResponseFuture<_i12.SetFirebaseConfigResponse>);
 
   @override
   _i4.ResponseFuture<_i12.GetFirebaseConfigResponse> getFirebaseConfig(
     _i12.GetFirebaseConfigRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getFirebaseConfig,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.GetFirebaseConfigResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getFirebaseConfig, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.GetFirebaseConfigResponse>(
+      this,
+      Invocation.method(#getFirebaseConfig, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.GetFirebaseConfigResponse>(
           this,
-          Invocation.method(
-            #getFirebaseConfig,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getFirebaseConfig, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.GetFirebaseConfigResponse>(
-          this,
-          Invocation.method(
-            #getFirebaseConfig,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i12.GetFirebaseConfigResponse>);
+  ) as _i4.ResponseFuture<_i12.GetFirebaseConfigResponse>);
 
   @override
   _i4.ResponseFuture<_i12.DeleteFirebaseConfigResponse> deleteFirebaseConfig(
     _i12.DeleteFirebaseConfigRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteFirebaseConfig,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i12.DeleteFirebaseConfigResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteFirebaseConfig, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i12.DeleteFirebaseConfigResponse>(
+      this,
+      Invocation.method(#deleteFirebaseConfig, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i12.DeleteFirebaseConfigResponse>(
           this,
           Invocation.method(
             #deleteFirebaseConfig,
@@ -5127,151 +3363,262 @@ class MockAppServiceClient extends _i1.Mock implements _i11.AppServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i12.DeleteFirebaseConfigResponse>(
+  ) as _i4.ResponseFuture<_i12.DeleteFirebaseConfigResponse>);
+
+  @override
+  _i4.ResponseStream<_i13.StreamAssistantTurnResponse> streamAssistantTurn(
+    _i13.StreamAssistantTurnRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(#streamAssistantTurn, [request], {#options: options}),
+    returnValue: _FakeResponseStream_3<_i13.StreamAssistantTurnResponse>(
+      this,
+      Invocation.method(#streamAssistantTurn, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseStream_3<_i13.StreamAssistantTurnResponse>(
           this,
           Invocation.method(
-            #deleteFirebaseConfig,
+            #streamAssistantTurn,
             [request],
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i12.DeleteFirebaseConfigResponse>);
+  ) as _i4.ResponseStream<_i13.StreamAssistantTurnResponse>);
+
+  @override
+  _i4.ResponseFuture<_i13.StopAssistantTurnResponse> stopAssistantTurn(
+    _i13.StopAssistantTurnRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(#stopAssistantTurn, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i13.StopAssistantTurnResponse>(
+      this,
+      Invocation.method(#stopAssistantTurn, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i13.StopAssistantTurnResponse>(
+          this,
+          Invocation.method(#stopAssistantTurn, [request], {#options: options}),
+        ),
+  ) as _i4.ResponseFuture<_i13.StopAssistantTurnResponse>);
+
+  @override
+  _i4.ResponseFuture<_i13.ListAssistantConversationsResponse>
+  listAssistantConversations(
+    _i13.ListAssistantConversationsRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #listAssistantConversations,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i13.ListAssistantConversationsResponse>(
+      this,
+      Invocation.method(
+        #listAssistantConversations,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i13.ListAssistantConversationsResponse>(
+          this,
+          Invocation.method(
+            #listAssistantConversations,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i13.ListAssistantConversationsResponse>);
+
+  @override
+  _i4.ResponseFuture<_i13.GetAssistantConversationResponse>
+  getAssistantConversation(
+    _i13.GetAssistantConversationRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #getAssistantConversation,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i13.GetAssistantConversationResponse>(
+      this,
+      Invocation.method(
+        #getAssistantConversation,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i13.GetAssistantConversationResponse>(
+          this,
+          Invocation.method(
+            #getAssistantConversation,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i13.GetAssistantConversationResponse>);
+
+  @override
+  _i4.ResponseFuture<_i13.ListAssistantModelsResponse> listAssistantModels(
+    _i13.ListAssistantModelsRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(#listAssistantModels, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i13.ListAssistantModelsResponse>(
+      this,
+      Invocation.method(#listAssistantModels, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i13.ListAssistantModelsResponse>(
+          this,
+          Invocation.method(
+            #listAssistantModels,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i13.ListAssistantModelsResponse>);
+
+  @override
+  _i4.ResponseFuture<_i13.SubmitAssistantFeedbackResponse>
+  submitAssistantFeedback(
+    _i13.SubmitAssistantFeedbackRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(#submitAssistantFeedback, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i13.SubmitAssistantFeedbackResponse>(
+      this,
+      Invocation.method(
+        #submitAssistantFeedback,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i13.SubmitAssistantFeedbackResponse>(
+          this,
+          Invocation.method(
+            #submitAssistantFeedback,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i13.SubmitAssistantFeedbackResponse>);
+
+  @override
+  _i4.ResponseFuture<_i13.GetAssistantUsageResponse> getAssistantUsage(
+    _i13.GetAssistantUsageRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(#getAssistantUsage, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i13.GetAssistantUsageResponse>(
+      this,
+      Invocation.method(#getAssistantUsage, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i13.GetAssistantUsageResponse>(
+          this,
+          Invocation.method(#getAssistantUsage, [request], {#options: options}),
+        ),
+  ) as _i4.ResponseFuture<_i13.GetAssistantUsageResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [DataServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
-class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
+class MockDataServiceClient extends _i1.Mock implements _i14.DataServiceClient {
   @override
-  _i4.ResponseFuture<_i14.TabularDataByFilterResponse> tabularDataByFilter(
-    _i14.TabularDataByFilterRequest? request, {
+  _i4.ResponseFuture<_i15.TabularDataByFilterResponse> tabularDataByFilter(
+    _i15.TabularDataByFilterRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #tabularDataByFilter,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.TabularDataByFilterResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#tabularDataByFilter, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.TabularDataByFilterResponse>(
+      this,
+      Invocation.method(#tabularDataByFilter, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.TabularDataByFilterResponse>(
           this,
           Invocation.method(
             #tabularDataByFilter,
@@ -5279,119 +3626,71 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.TabularDataByFilterResponse>(
-          this,
-          Invocation.method(
-            #tabularDataByFilter,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.TabularDataByFilterResponse>);
+  ) as _i4.ResponseFuture<_i15.TabularDataByFilterResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.TabularDataBySQLResponse> tabularDataBySQL(
-    _i14.TabularDataBySQLRequest? request, {
+  _i4.ResponseFuture<_i15.TabularDataBySQLResponse> tabularDataBySQL(
+    _i15.TabularDataBySQLRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #tabularDataBySQL,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.TabularDataBySQLResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#tabularDataBySQL, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.TabularDataBySQLResponse>(
+      this,
+      Invocation.method(#tabularDataBySQL, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.TabularDataBySQLResponse>(
           this,
-          Invocation.method(
-            #tabularDataBySQL,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#tabularDataBySQL, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.TabularDataBySQLResponse>(
-          this,
-          Invocation.method(
-            #tabularDataBySQL,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.TabularDataBySQLResponse>);
+  ) as _i4.ResponseFuture<_i15.TabularDataBySQLResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.TabularDataByMQLResponse> tabularDataByMQL(
-    _i14.TabularDataByMQLRequest? request, {
+  _i4.ResponseFuture<_i15.TabularDataByMQLResponse> tabularDataByMQL(
+    _i15.TabularDataByMQLRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #tabularDataByMQL,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.TabularDataByMQLResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#tabularDataByMQL, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.TabularDataByMQLResponse>(
+      this,
+      Invocation.method(#tabularDataByMQL, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.TabularDataByMQLResponse>(
           this,
-          Invocation.method(
-            #tabularDataByMQL,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#tabularDataByMQL, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.TabularDataByMQLResponse>(
-          this,
-          Invocation.method(
-            #tabularDataByMQL,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.TabularDataByMQLResponse>);
+  ) as _i4.ResponseFuture<_i15.TabularDataByMQLResponse>);
 
   @override
-  _i4.ResponseStream<_i14.ExportTabularDataResponse> exportTabularData(
-    _i14.ExportTabularDataRequest? request, {
+  _i4.ResponseStream<_i15.ExportTabularDataResponse> exportTabularData(
+    _i15.ExportTabularDataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #exportTabularData,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<_i14.ExportTabularDataResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#exportTabularData, [request], {#options: options}),
+    returnValue: _FakeResponseStream_3<_i15.ExportTabularDataResponse>(
+      this,
+      Invocation.method(#exportTabularData, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseStream_3<_i15.ExportTabularDataResponse>(
           this,
-          Invocation.method(
-            #exportTabularData,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#exportTabularData, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseStream_3<_i14.ExportTabularDataResponse>(
-          this,
-          Invocation.method(
-            #exportTabularData,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<_i14.ExportTabularDataResponse>);
+  ) as _i4.ResponseStream<_i15.ExportTabularDataResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.GetLatestTabularDataResponse> getLatestTabularData(
-    _i14.GetLatestTabularDataRequest? request, {
+  _i4.ResponseFuture<_i15.GetLatestTabularDataResponse> getLatestTabularData(
+    _i15.GetLatestTabularDataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getLatestTabularData,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.GetLatestTabularDataResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getLatestTabularData, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.GetLatestTabularDataResponse>(
+      this,
+      Invocation.method(#getLatestTabularData, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.GetLatestTabularDataResponse>(
           this,
           Invocation.method(
             #getLatestTabularData,
@@ -5399,29 +3698,20 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.GetLatestTabularDataResponse>(
-          this,
-          Invocation.method(
-            #getLatestTabularData,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.GetLatestTabularDataResponse>);
+  ) as _i4.ResponseFuture<_i15.GetLatestTabularDataResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.BinaryDataByFilterResponse> binaryDataByFilter(
-    _i14.BinaryDataByFilterRequest? request, {
+  _i4.ResponseFuture<_i15.BinaryDataByFilterResponse> binaryDataByFilter(
+    _i15.BinaryDataByFilterRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #binaryDataByFilter,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.BinaryDataByFilterResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#binaryDataByFilter, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.BinaryDataByFilterResponse>(
+      this,
+      Invocation.method(#binaryDataByFilter, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.BinaryDataByFilterResponse>(
           this,
           Invocation.method(
             #binaryDataByFilter,
@@ -5429,121 +3719,84 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.BinaryDataByFilterResponse>(
-          this,
-          Invocation.method(
-            #binaryDataByFilter,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.BinaryDataByFilterResponse>);
+  ) as _i4.ResponseFuture<_i15.BinaryDataByFilterResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.BinaryDataByIDsResponse> binaryDataByIDs(
-    _i14.BinaryDataByIDsRequest? request, {
+  _i4.ResponseFuture<_i15.BinaryDataByIDsResponse> binaryDataByIDs(
+    _i15.BinaryDataByIDsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #binaryDataByIDs,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.BinaryDataByIDsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#binaryDataByIDs, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.BinaryDataByIDsResponse>(
+      this,
+      Invocation.method(#binaryDataByIDs, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.BinaryDataByIDsResponse>(
           this,
-          Invocation.method(
-            #binaryDataByIDs,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#binaryDataByIDs, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.BinaryDataByIDsResponse>(
-          this,
-          Invocation.method(
-            #binaryDataByIDs,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.BinaryDataByIDsResponse>);
+  ) as _i4.ResponseFuture<_i15.BinaryDataByIDsResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.DeleteTabularDataResponse> deleteTabularData(
-    _i14.DeleteTabularDataRequest? request, {
+  _i4.ResponseFuture<_i15.DeleteTabularDataResponse> deleteTabularData(
+    _i15.DeleteTabularDataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteTabularData,
-          [request],
-          {#options: options},
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteTabularData, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.DeleteTabularDataResponse>(
+      this,
+      Invocation.method(#deleteTabularData, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.DeleteTabularDataResponse>(
+          this,
+          Invocation.method(#deleteTabularData, [request], {#options: options}),
         ),
-        returnValue: _FakeResponseFuture_2<_i14.DeleteTabularDataResponse>(
+  ) as _i4.ResponseFuture<_i15.DeleteTabularDataResponse>);
+
+  @override
+  _i4.ResponseFuture<_i15.DeleteBinaryDataByFilterResponse>
+  deleteBinaryDataByFilter(
+    _i15.DeleteBinaryDataByFilterRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #deleteBinaryDataByFilter,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i15.DeleteBinaryDataByFilterResponse>(
+      this,
+      Invocation.method(
+        #deleteBinaryDataByFilter,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.DeleteBinaryDataByFilterResponse>(
           this,
           Invocation.method(
-            #deleteTabularData,
+            #deleteBinaryDataByFilter,
             [request],
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.DeleteTabularDataResponse>(
-          this,
-          Invocation.method(
-            #deleteTabularData,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.DeleteTabularDataResponse>);
+  ) as _i4.ResponseFuture<_i15.DeleteBinaryDataByFilterResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.DeleteBinaryDataByFilterResponse>
-      deleteBinaryDataByFilter(
-    _i14.DeleteBinaryDataByFilterRequest? request, {
+  _i4.ResponseFuture<_i15.DeleteBinaryDataByIDsResponse> deleteBinaryDataByIDs(
+    _i15.DeleteBinaryDataByIDsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #deleteBinaryDataByFilter,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i14.DeleteBinaryDataByFilterResponse>(
-              this,
-              Invocation.method(
-                #deleteBinaryDataByFilter,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i14.DeleteBinaryDataByFilterResponse>(
-              this,
-              Invocation.method(
-                #deleteBinaryDataByFilter,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i14.DeleteBinaryDataByFilterResponse>);
-
-  @override
-  _i4.ResponseFuture<_i14.DeleteBinaryDataByIDsResponse> deleteBinaryDataByIDs(
-    _i14.DeleteBinaryDataByIDsRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteBinaryDataByIDs,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.DeleteBinaryDataByIDsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteBinaryDataByIDs, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.DeleteBinaryDataByIDsResponse>(
+      this,
+      Invocation.method(#deleteBinaryDataByIDs, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.DeleteBinaryDataByIDsResponse>(
           this,
           Invocation.method(
             #deleteBinaryDataByIDs,
@@ -5551,95 +3804,82 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.DeleteBinaryDataByIDsResponse>(
+  ) as _i4.ResponseFuture<_i15.DeleteBinaryDataByIDsResponse>);
+
+  @override
+  _i4.ResponseFuture<_i15.AddTagsToBinaryDataByIDsResponse>
+  addTagsToBinaryDataByIDs(
+    _i15.AddTagsToBinaryDataByIDsRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #addTagsToBinaryDataByIDs,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i15.AddTagsToBinaryDataByIDsResponse>(
+      this,
+      Invocation.method(
+        #addTagsToBinaryDataByIDs,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.AddTagsToBinaryDataByIDsResponse>(
           this,
           Invocation.method(
-            #deleteBinaryDataByIDs,
+            #addTagsToBinaryDataByIDs,
             [request],
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i14.DeleteBinaryDataByIDsResponse>);
+  ) as _i4.ResponseFuture<_i15.AddTagsToBinaryDataByIDsResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.AddTagsToBinaryDataByIDsResponse>
-      addTagsToBinaryDataByIDs(
-    _i14.AddTagsToBinaryDataByIDsRequest? request, {
+  _i4.ResponseFuture<_i15.AddTagsToBinaryDataByFilterResponse>
+  addTagsToBinaryDataByFilter(
+    _i15.AddTagsToBinaryDataByFilterRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #addTagsToBinaryDataByIDs,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i14.AddTagsToBinaryDataByIDsResponse>(
-              this,
-              Invocation.method(
-                #addTagsToBinaryDataByIDs,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i14.AddTagsToBinaryDataByIDsResponse>(
-              this,
-              Invocation.method(
-                #addTagsToBinaryDataByIDs,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i14.AddTagsToBinaryDataByIDsResponse>);
-
-  @override
-  _i4.ResponseFuture<_i14.AddTagsToBinaryDataByFilterResponse>
-      addTagsToBinaryDataByFilter(
-    _i14.AddTagsToBinaryDataByFilterRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #addTagsToBinaryDataByFilter,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i14.AddTagsToBinaryDataByFilterResponse>(
-              this,
-              Invocation.method(
-                #addTagsToBinaryDataByFilter,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i14.AddTagsToBinaryDataByFilterResponse>(
-              this,
-              Invocation.method(
-                #addTagsToBinaryDataByFilter,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i14.AddTagsToBinaryDataByFilterResponse>);
-
-  @override
-  _i4.ResponseFuture<
-      _i14.RemoveTagsFromBinaryDataByIDsResponse> removeTagsFromBinaryDataByIDs(
-    _i14.RemoveTagsFromBinaryDataByIDsRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #removeTagsFromBinaryDataByIDs,
-          [request],
-          {#options: options},
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #addTagsToBinaryDataByFilter,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i15.AddTagsToBinaryDataByFilterResponse>(
+          this,
+          Invocation.method(
+            #addTagsToBinaryDataByFilter,
+            [request],
+            {#options: options},
+          ),
         ),
-        returnValue:
-            _FakeResponseFuture_2<_i14.RemoveTagsFromBinaryDataByIDsResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.AddTagsToBinaryDataByFilterResponse>(
+          this,
+          Invocation.method(
+            #addTagsToBinaryDataByFilter,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i15.AddTagsToBinaryDataByFilterResponse>);
+
+  @override
+  _i4.ResponseFuture<_i15.RemoveTagsFromBinaryDataByIDsResponse>
+  removeTagsFromBinaryDataByIDs(
+    _i15.RemoveTagsFromBinaryDataByIDsRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #removeTagsFromBinaryDataByIDs,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i15.RemoveTagsFromBinaryDataByIDsResponse>(
           this,
           Invocation.method(
             #removeTagsFromBinaryDataByIDs,
@@ -5647,8 +3887,8 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.RemoveTagsFromBinaryDataByIDsResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.RemoveTagsFromBinaryDataByIDsResponse>(
           this,
           Invocation.method(
             #removeTagsFromBinaryDataByIDs,
@@ -5656,118 +3896,98 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i14.RemoveTagsFromBinaryDataByIDsResponse>);
+  ) as _i4.ResponseFuture<_i15.RemoveTagsFromBinaryDataByIDsResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.RemoveTagsFromBinaryDataByFilterResponse>
-      removeTagsFromBinaryDataByFilter(
-    _i14.RemoveTagsFromBinaryDataByFilterRequest? request, {
+  _i4.ResponseFuture<_i15.RemoveTagsFromBinaryDataByFilterResponse>
+  removeTagsFromBinaryDataByFilter(
+    _i15.RemoveTagsFromBinaryDataByFilterRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #removeTagsFromBinaryDataByFilter,
-              [request],
-              {#options: options},
-            ),
-            returnValue: _FakeResponseFuture_2<
-                _i14.RemoveTagsFromBinaryDataByFilterResponse>(
-              this,
-              Invocation.method(
-                #removeTagsFromBinaryDataByFilter,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub: _FakeResponseFuture_2<
-                _i14.RemoveTagsFromBinaryDataByFilterResponse>(
-              this,
-              Invocation.method(
-                #removeTagsFromBinaryDataByFilter,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4
-              .ResponseFuture<_i14.RemoveTagsFromBinaryDataByFilterResponse>);
-
-  @override
-  _i4.ResponseFuture<_i14.TagsByFilterResponse> tagsByFilter(
-    _i14.TagsByFilterRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #tagsByFilter,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.TagsByFilterResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #removeTagsFromBinaryDataByFilter,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i15.RemoveTagsFromBinaryDataByFilterResponse>(
           this,
           Invocation.method(
-            #tagsByFilter,
+            #removeTagsFromBinaryDataByFilter,
             [request],
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.TagsByFilterResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.RemoveTagsFromBinaryDataByFilterResponse>(
           this,
           Invocation.method(
-            #tagsByFilter,
+            #removeTagsFromBinaryDataByFilter,
             [request],
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i14.TagsByFilterResponse>);
+  ) as _i4.ResponseFuture<_i15.RemoveTagsFromBinaryDataByFilterResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.AddBoundingBoxToImageByIDResponse>
-      addBoundingBoxToImageByID(
-    _i14.AddBoundingBoxToImageByIDRequest? request, {
+  _i4.ResponseFuture<_i15.TagsByFilterResponse> tagsByFilter(
+    _i15.TagsByFilterRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #addBoundingBoxToImageByID,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i14.AddBoundingBoxToImageByIDResponse>(
-              this,
-              Invocation.method(
-                #addBoundingBoxToImageByID,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i14.AddBoundingBoxToImageByIDResponse>(
-              this,
-              Invocation.method(
-                #addBoundingBoxToImageByID,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i14.AddBoundingBoxToImageByIDResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#tagsByFilter, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.TagsByFilterResponse>(
+      this,
+      Invocation.method(#tagsByFilter, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i15.TagsByFilterResponse>(
+      this,
+      Invocation.method(#tagsByFilter, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i15.TagsByFilterResponse>);
 
   @override
-  _i4.ResponseFuture<
-      _i14
-      .RemoveBoundingBoxFromImageByIDResponse> removeBoundingBoxFromImageByID(
-    _i14.RemoveBoundingBoxFromImageByIDRequest? request, {
+  _i4.ResponseFuture<_i15.AddBoundingBoxToImageByIDResponse>
+  addBoundingBoxToImageByID(
+    _i15.AddBoundingBoxToImageByIDRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #removeBoundingBoxFromImageByID,
-          [request],
-          {#options: options},
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #addBoundingBoxToImageByID,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i15.AddBoundingBoxToImageByIDResponse>(
+      this,
+      Invocation.method(
+        #addBoundingBoxToImageByID,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.AddBoundingBoxToImageByIDResponse>(
+          this,
+          Invocation.method(
+            #addBoundingBoxToImageByID,
+            [request],
+            {#options: options},
+          ),
         ),
-        returnValue:
-            _FakeResponseFuture_2<_i14.RemoveBoundingBoxFromImageByIDResponse>(
+  ) as _i4.ResponseFuture<_i15.AddBoundingBoxToImageByIDResponse>);
+
+  @override
+  _i4.ResponseFuture<_i15.RemoveBoundingBoxFromImageByIDResponse>
+  removeBoundingBoxFromImageByID(
+    _i15.RemoveBoundingBoxFromImageByIDRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #removeBoundingBoxFromImageByID,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i15.RemoveBoundingBoxFromImageByIDResponse>(
           this,
           Invocation.method(
             #removeBoundingBoxFromImageByID,
@@ -5775,8 +3995,8 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.RemoveBoundingBoxFromImageByIDResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.RemoveBoundingBoxFromImageByIDResponse>(
           this,
           Invocation.method(
             #removeBoundingBoxFromImageByID,
@@ -5784,82 +4004,67 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i14.RemoveBoundingBoxFromImageByIDResponse>);
+  ) as _i4.ResponseFuture<_i15.RemoveBoundingBoxFromImageByIDResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.BoundingBoxLabelsByFilterResponse>
-      boundingBoxLabelsByFilter(
-    _i14.BoundingBoxLabelsByFilterRequest? request, {
+  _i4.ResponseFuture<_i15.BoundingBoxLabelsByFilterResponse>
+  boundingBoxLabelsByFilter(
+    _i15.BoundingBoxLabelsByFilterRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #boundingBoxLabelsByFilter,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i14.BoundingBoxLabelsByFilterResponse>(
-              this,
-              Invocation.method(
-                #boundingBoxLabelsByFilter,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i14.BoundingBoxLabelsByFilterResponse>(
-              this,
-              Invocation.method(
-                #boundingBoxLabelsByFilter,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i14.BoundingBoxLabelsByFilterResponse>);
-
-  @override
-  _i4.ResponseFuture<_i14.UpdateBoundingBoxResponse> updateBoundingBox(
-    _i14.UpdateBoundingBoxRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateBoundingBox,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.UpdateBoundingBoxResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #boundingBoxLabelsByFilter,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i15.BoundingBoxLabelsByFilterResponse>(
+      this,
+      Invocation.method(
+        #boundingBoxLabelsByFilter,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.BoundingBoxLabelsByFilterResponse>(
           this,
           Invocation.method(
-            #updateBoundingBox,
+            #boundingBoxLabelsByFilter,
             [request],
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.UpdateBoundingBoxResponse>(
-          this,
-          Invocation.method(
-            #updateBoundingBox,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.UpdateBoundingBoxResponse>);
+  ) as _i4.ResponseFuture<_i15.BoundingBoxLabelsByFilterResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.GetDatabaseConnectionResponse> getDatabaseConnection(
-    _i14.GetDatabaseConnectionRequest? request, {
+  _i4.ResponseFuture<_i15.UpdateBoundingBoxResponse> updateBoundingBox(
+    _i15.UpdateBoundingBoxRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getDatabaseConnection,
-          [request],
-          {#options: options},
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateBoundingBox, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.UpdateBoundingBoxResponse>(
+      this,
+      Invocation.method(#updateBoundingBox, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.UpdateBoundingBoxResponse>(
+          this,
+          Invocation.method(#updateBoundingBox, [request], {#options: options}),
         ),
-        returnValue: _FakeResponseFuture_2<_i14.GetDatabaseConnectionResponse>(
+  ) as _i4.ResponseFuture<_i15.UpdateBoundingBoxResponse>);
+
+  @override
+  _i4.ResponseFuture<_i15.GetDatabaseConnectionResponse> getDatabaseConnection(
+    _i15.GetDatabaseConnectionRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(#getDatabaseConnection, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.GetDatabaseConnectionResponse>(
+      this,
+      Invocation.method(#getDatabaseConnection, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.GetDatabaseConnectionResponse>(
           this,
           Invocation.method(
             #getDatabaseConnection,
@@ -5867,29 +4072,20 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.GetDatabaseConnectionResponse>(
-          this,
-          Invocation.method(
-            #getDatabaseConnection,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.GetDatabaseConnectionResponse>);
+  ) as _i4.ResponseFuture<_i15.GetDatabaseConnectionResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.ConfigureDatabaseUserResponse> configureDatabaseUser(
-    _i14.ConfigureDatabaseUserRequest? request, {
+  _i4.ResponseFuture<_i15.ConfigureDatabaseUserResponse> configureDatabaseUser(
+    _i15.ConfigureDatabaseUserRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #configureDatabaseUser,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.ConfigureDatabaseUserResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#configureDatabaseUser, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.ConfigureDatabaseUserResponse>(
+      this,
+      Invocation.method(#configureDatabaseUser, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.ConfigureDatabaseUserResponse>(
           this,
           Invocation.method(
             #configureDatabaseUser,
@@ -5897,94 +4093,82 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.ConfigureDatabaseUserResponse>(
+  ) as _i4.ResponseFuture<_i15.ConfigureDatabaseUserResponse>);
+
+  @override
+  _i4.ResponseFuture<_i15.AddBinaryDataToDatasetByIDsResponse>
+  addBinaryDataToDatasetByIDs(
+    _i15.AddBinaryDataToDatasetByIDsRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #addBinaryDataToDatasetByIDs,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i15.AddBinaryDataToDatasetByIDsResponse>(
           this,
           Invocation.method(
-            #configureDatabaseUser,
+            #addBinaryDataToDatasetByIDs,
             [request],
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i14.ConfigureDatabaseUserResponse>);
-
-  @override
-  _i4.ResponseFuture<_i14.AddBinaryDataToDatasetByIDsResponse>
-      addBinaryDataToDatasetByIDs(
-    _i14.AddBinaryDataToDatasetByIDsRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #addBinaryDataToDatasetByIDs,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i14.AddBinaryDataToDatasetByIDsResponse>(
-              this,
-              Invocation.method(
-                #addBinaryDataToDatasetByIDs,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i14.AddBinaryDataToDatasetByIDsResponse>(
-              this,
-              Invocation.method(
-                #addBinaryDataToDatasetByIDs,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i14.AddBinaryDataToDatasetByIDsResponse>);
-
-  @override
-  _i4.ResponseFuture<_i14.RemoveBinaryDataFromDatasetByIDsResponse>
-      removeBinaryDataFromDatasetByIDs(
-    _i14.RemoveBinaryDataFromDatasetByIDsRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #removeBinaryDataFromDatasetByIDs,
-              [request],
-              {#options: options},
-            ),
-            returnValue: _FakeResponseFuture_2<
-                _i14.RemoveBinaryDataFromDatasetByIDsResponse>(
-              this,
-              Invocation.method(
-                #removeBinaryDataFromDatasetByIDs,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub: _FakeResponseFuture_2<
-                _i14.RemoveBinaryDataFromDatasetByIDsResponse>(
-              this,
-              Invocation.method(
-                #removeBinaryDataFromDatasetByIDs,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4
-              .ResponseFuture<_i14.RemoveBinaryDataFromDatasetByIDsResponse>);
-
-  @override
-  _i4.ResponseFuture<_i14.AddSequencesToDatasetResponse> addSequencesToDataset(
-    _i14.AddSequencesToDatasetRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #addSequencesToDataset,
-          [request],
-          {#options: options},
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.AddBinaryDataToDatasetByIDsResponse>(
+          this,
+          Invocation.method(
+            #addBinaryDataToDatasetByIDs,
+            [request],
+            {#options: options},
+          ),
         ),
-        returnValue: _FakeResponseFuture_2<_i14.AddSequencesToDatasetResponse>(
+  ) as _i4.ResponseFuture<_i15.AddBinaryDataToDatasetByIDsResponse>);
+
+  @override
+  _i4.ResponseFuture<_i15.RemoveBinaryDataFromDatasetByIDsResponse>
+  removeBinaryDataFromDatasetByIDs(
+    _i15.RemoveBinaryDataFromDatasetByIDsRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #removeBinaryDataFromDatasetByIDs,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i15.RemoveBinaryDataFromDatasetByIDsResponse>(
+          this,
+          Invocation.method(
+            #removeBinaryDataFromDatasetByIDs,
+            [request],
+            {#options: options},
+          ),
+        ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.RemoveBinaryDataFromDatasetByIDsResponse>(
+          this,
+          Invocation.method(
+            #removeBinaryDataFromDatasetByIDs,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i15.RemoveBinaryDataFromDatasetByIDsResponse>);
+
+  @override
+  _i4.ResponseFuture<_i15.AddSequencesToDatasetResponse> addSequencesToDataset(
+    _i15.AddSequencesToDatasetRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(#addSequencesToDataset, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.AddSequencesToDatasetResponse>(
+      this,
+      Invocation.method(#addSequencesToDataset, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.AddSequencesToDatasetResponse>(
           this,
           Invocation.method(
             #addSequencesToDataset,
@@ -5992,483 +4176,297 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.AddSequencesToDatasetResponse>(
-          this,
-          Invocation.method(
-            #addSequencesToDataset,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.AddSequencesToDatasetResponse>);
+  ) as _i4.ResponseFuture<_i15.AddSequencesToDatasetResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.RemoveSequencesFromDatasetResponse>
-      removeSequencesFromDataset(
-    _i14.RemoveSequencesFromDatasetRequest? request, {
+  _i4.ResponseFuture<_i15.RemoveSequencesFromDatasetResponse>
+  removeSequencesFromDataset(
+    _i15.RemoveSequencesFromDatasetRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #removeSequencesFromDataset,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i14.RemoveSequencesFromDatasetResponse>(
-              this,
-              Invocation.method(
-                #removeSequencesFromDataset,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i14.RemoveSequencesFromDatasetResponse>(
-              this,
-              Invocation.method(
-                #removeSequencesFromDataset,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i14.RemoveSequencesFromDatasetResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #removeSequencesFromDataset,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i15.RemoveSequencesFromDatasetResponse>(
+      this,
+      Invocation.method(
+        #removeSequencesFromDataset,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.RemoveSequencesFromDatasetResponse>(
+          this,
+          Invocation.method(
+            #removeSequencesFromDataset,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i15.RemoveSequencesFromDatasetResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.CreateIndexResponse> createIndex(
-    _i14.CreateIndexRequest? request, {
+  _i4.ResponseFuture<_i15.CreateIndexResponse> createIndex(
+    _i15.CreateIndexRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createIndex,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.CreateIndexResponse>(
-          this,
-          Invocation.method(
-            #createIndex,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.CreateIndexResponse>(
-          this,
-          Invocation.method(
-            #createIndex,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.CreateIndexResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#createIndex, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.CreateIndexResponse>(
+      this,
+      Invocation.method(#createIndex, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i15.CreateIndexResponse>(
+      this,
+      Invocation.method(#createIndex, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i15.CreateIndexResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.ListIndexesResponse> listIndexes(
-    _i14.ListIndexesRequest? request, {
+  _i4.ResponseFuture<_i15.ListIndexesResponse> listIndexes(
+    _i15.ListIndexesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listIndexes,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.ListIndexesResponse>(
-          this,
-          Invocation.method(
-            #listIndexes,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.ListIndexesResponse>(
-          this,
-          Invocation.method(
-            #listIndexes,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.ListIndexesResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#listIndexes, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.ListIndexesResponse>(
+      this,
+      Invocation.method(#listIndexes, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i15.ListIndexesResponse>(
+      this,
+      Invocation.method(#listIndexes, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i15.ListIndexesResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.DeleteIndexResponse> deleteIndex(
-    _i14.DeleteIndexRequest? request, {
+  _i4.ResponseFuture<_i15.DeleteIndexResponse> deleteIndex(
+    _i15.DeleteIndexRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteIndex,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.DeleteIndexResponse>(
-          this,
-          Invocation.method(
-            #deleteIndex,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.DeleteIndexResponse>(
-          this,
-          Invocation.method(
-            #deleteIndex,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.DeleteIndexResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteIndex, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.DeleteIndexResponse>(
+      this,
+      Invocation.method(#deleteIndex, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i15.DeleteIndexResponse>(
+      this,
+      Invocation.method(#deleteIndex, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i15.DeleteIndexResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.CreateSavedQueryResponse> createSavedQuery(
-    _i14.CreateSavedQueryRequest? request, {
+  _i4.ResponseFuture<_i15.CreateSavedQueryResponse> createSavedQuery(
+    _i15.CreateSavedQueryRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createSavedQuery,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.CreateSavedQueryResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#createSavedQuery, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.CreateSavedQueryResponse>(
+      this,
+      Invocation.method(#createSavedQuery, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.CreateSavedQueryResponse>(
           this,
-          Invocation.method(
-            #createSavedQuery,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#createSavedQuery, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.CreateSavedQueryResponse>(
-          this,
-          Invocation.method(
-            #createSavedQuery,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.CreateSavedQueryResponse>);
+  ) as _i4.ResponseFuture<_i15.CreateSavedQueryResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.UpdateSavedQueryResponse> updateSavedQuery(
-    _i14.UpdateSavedQueryRequest? request, {
+  _i4.ResponseFuture<_i15.UpdateSavedQueryResponse> updateSavedQuery(
+    _i15.UpdateSavedQueryRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateSavedQuery,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.UpdateSavedQueryResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateSavedQuery, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.UpdateSavedQueryResponse>(
+      this,
+      Invocation.method(#updateSavedQuery, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.UpdateSavedQueryResponse>(
           this,
-          Invocation.method(
-            #updateSavedQuery,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#updateSavedQuery, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.UpdateSavedQueryResponse>(
-          this,
-          Invocation.method(
-            #updateSavedQuery,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.UpdateSavedQueryResponse>);
+  ) as _i4.ResponseFuture<_i15.UpdateSavedQueryResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.GetSavedQueryResponse> getSavedQuery(
-    _i14.GetSavedQueryRequest? request, {
+  _i4.ResponseFuture<_i15.GetSavedQueryResponse> getSavedQuery(
+    _i15.GetSavedQueryRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getSavedQuery,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.GetSavedQueryResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getSavedQuery, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.GetSavedQueryResponse>(
+      this,
+      Invocation.method(#getSavedQuery, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.GetSavedQueryResponse>(
           this,
-          Invocation.method(
-            #getSavedQuery,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getSavedQuery, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.GetSavedQueryResponse>(
-          this,
-          Invocation.method(
-            #getSavedQuery,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.GetSavedQueryResponse>);
+  ) as _i4.ResponseFuture<_i15.GetSavedQueryResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.DeleteSavedQueryResponse> deleteSavedQuery(
-    _i14.DeleteSavedQueryRequest? request, {
+  _i4.ResponseFuture<_i15.DeleteSavedQueryResponse> deleteSavedQuery(
+    _i15.DeleteSavedQueryRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteSavedQuery,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.DeleteSavedQueryResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteSavedQuery, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.DeleteSavedQueryResponse>(
+      this,
+      Invocation.method(#deleteSavedQuery, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.DeleteSavedQueryResponse>(
           this,
-          Invocation.method(
-            #deleteSavedQuery,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#deleteSavedQuery, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.DeleteSavedQueryResponse>(
-          this,
-          Invocation.method(
-            #deleteSavedQuery,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.DeleteSavedQueryResponse>);
+  ) as _i4.ResponseFuture<_i15.DeleteSavedQueryResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.ListSavedQueriesResponse> listSavedQueries(
-    _i14.ListSavedQueriesRequest? request, {
+  _i4.ResponseFuture<_i15.ListSavedQueriesResponse> listSavedQueries(
+    _i15.ListSavedQueriesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listSavedQueries,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.ListSavedQueriesResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listSavedQueries, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.ListSavedQueriesResponse>(
+      this,
+      Invocation.method(#listSavedQueries, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.ListSavedQueriesResponse>(
           this,
-          Invocation.method(
-            #listSavedQueries,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listSavedQueries, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.ListSavedQueriesResponse>(
-          this,
-          Invocation.method(
-            #listSavedQueries,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.ListSavedQueriesResponse>);
+  ) as _i4.ResponseFuture<_i15.ListSavedQueriesResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.CreateBinaryDataSignedURLResponse>
-      createBinaryDataSignedURL(
-    _i14.CreateBinaryDataSignedURLRequest? request, {
+  _i4.ResponseFuture<_i15.CreateBinaryDataSignedURLResponse>
+  createBinaryDataSignedURL(
+    _i15.CreateBinaryDataSignedURLRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #createBinaryDataSignedURL,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i14.CreateBinaryDataSignedURLResponse>(
-              this,
-              Invocation.method(
-                #createBinaryDataSignedURL,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i14.CreateBinaryDataSignedURLResponse>(
-              this,
-              Invocation.method(
-                #createBinaryDataSignedURL,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i14.CreateBinaryDataSignedURLResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #createBinaryDataSignedURL,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i15.CreateBinaryDataSignedURLResponse>(
+      this,
+      Invocation.method(
+        #createBinaryDataSignedURL,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.CreateBinaryDataSignedURLResponse>(
+          this,
+          Invocation.method(
+            #createBinaryDataSignedURL,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i15.CreateBinaryDataSignedURLResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.CreateSequenceResponse> createSequence(
-    _i14.CreateSequenceRequest? request, {
+  _i4.ResponseFuture<_i15.CreateSequenceResponse> createSequence(
+    _i15.CreateSequenceRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createSequence,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.CreateSequenceResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#createSequence, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.CreateSequenceResponse>(
+      this,
+      Invocation.method(#createSequence, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.CreateSequenceResponse>(
           this,
-          Invocation.method(
-            #createSequence,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#createSequence, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.CreateSequenceResponse>(
-          this,
-          Invocation.method(
-            #createSequence,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.CreateSequenceResponse>);
+  ) as _i4.ResponseFuture<_i15.CreateSequenceResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.GetSequenceResponse> getSequence(
-    _i14.GetSequenceRequest? request, {
+  _i4.ResponseFuture<_i15.GetSequenceResponse> getSequence(
+    _i15.GetSequenceRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getSequence,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.GetSequenceResponse>(
-          this,
-          Invocation.method(
-            #getSequence,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.GetSequenceResponse>(
-          this,
-          Invocation.method(
-            #getSequence,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.GetSequenceResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getSequence, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.GetSequenceResponse>(
+      this,
+      Invocation.method(#getSequence, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i15.GetSequenceResponse>(
+      this,
+      Invocation.method(#getSequence, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i15.GetSequenceResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.UpdateSequenceResponse> updateSequence(
-    _i14.UpdateSequenceRequest? request, {
+  _i4.ResponseFuture<_i15.UpdateSequenceResponse> updateSequence(
+    _i15.UpdateSequenceRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateSequence,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.UpdateSequenceResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateSequence, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.UpdateSequenceResponse>(
+      this,
+      Invocation.method(#updateSequence, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.UpdateSequenceResponse>(
           this,
-          Invocation.method(
-            #updateSequence,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#updateSequence, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.UpdateSequenceResponse>(
-          this,
-          Invocation.method(
-            #updateSequence,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.UpdateSequenceResponse>);
+  ) as _i4.ResponseFuture<_i15.UpdateSequenceResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.DeleteSequenceResponse> deleteSequence(
-    _i14.DeleteSequenceRequest? request, {
+  _i4.ResponseFuture<_i15.DeleteSequenceResponse> deleteSequence(
+    _i15.DeleteSequenceRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteSequence,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.DeleteSequenceResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteSequence, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.DeleteSequenceResponse>(
+      this,
+      Invocation.method(#deleteSequence, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.DeleteSequenceResponse>(
           this,
-          Invocation.method(
-            #deleteSequence,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#deleteSequence, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.DeleteSequenceResponse>(
-          this,
-          Invocation.method(
-            #deleteSequence,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.DeleteSequenceResponse>);
+  ) as _i4.ResponseFuture<_i15.DeleteSequenceResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.ListSequencesResponse> listSequences(
-    _i14.ListSequencesRequest? request, {
+  _i4.ResponseFuture<_i15.ListSequencesResponse> listSequences(
+    _i15.ListSequencesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listSequences,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.ListSequencesResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listSequences, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.ListSequencesResponse>(
+      this,
+      Invocation.method(#listSequences, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.ListSequencesResponse>(
           this,
-          Invocation.method(
-            #listSequences,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listSequences, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.ListSequencesResponse>(
-          this,
-          Invocation.method(
-            #listSequences,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.ListSequencesResponse>);
+  ) as _i4.ResponseFuture<_i15.ListSequencesResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.SequencesByDatasetIDResponse> sequencesByDatasetID(
-    _i14.SequencesByDatasetIDRequest? request, {
+  _i4.ResponseFuture<_i15.SequencesByDatasetIDResponse> sequencesByDatasetID(
+    _i15.SequencesByDatasetIDRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #sequencesByDatasetID,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.SequencesByDatasetIDResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#sequencesByDatasetID, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.SequencesByDatasetIDResponse>(
+      this,
+      Invocation.method(#sequencesByDatasetID, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.SequencesByDatasetIDResponse>(
           this,
           Invocation.method(
             #sequencesByDatasetID,
@@ -6476,29 +4474,20 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.SequencesByDatasetIDResponse>(
-          this,
-          Invocation.method(
-            #sequencesByDatasetID,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.SequencesByDatasetIDResponse>);
+  ) as _i4.ResponseFuture<_i15.SequencesByDatasetIDResponse>);
 
   @override
-  _i4.ResponseFuture<_i14.GetSequenceBinaryDataResponse> getSequenceBinaryData(
-    _i14.GetSequenceBinaryDataRequest? request, {
+  _i4.ResponseFuture<_i15.GetSequenceBinaryDataResponse> getSequenceBinaryData(
+    _i15.GetSequenceBinaryDataRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getSequenceBinaryData,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i14.GetSequenceBinaryDataResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getSequenceBinaryData, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i15.GetSequenceBinaryDataResponse>(
+      this,
+      Invocation.method(#getSequenceBinaryData, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i15.GetSequenceBinaryDataResponse>(
           this,
           Invocation.method(
             #getSequenceBinaryData,
@@ -6506,152 +4495,101 @@ class MockDataServiceClient extends _i1.Mock implements _i13.DataServiceClient {
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i14.GetSequenceBinaryDataResponse>(
-          this,
-          Invocation.method(
-            #getSequenceBinaryData,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i14.GetSequenceBinaryDataResponse>);
+  ) as _i4.ResponseFuture<_i15.GetSequenceBinaryDataResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [ProvisioningServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockProvisioningServiceClient extends _i1.Mock
-    implements _i15.ProvisioningServiceClient {
+    implements _i16.ProvisioningServiceClient {
   @override
-  _i4.ResponseFuture<_i16.GetSmartMachineStatusResponse> getSmartMachineStatus(
-    _i16.GetSmartMachineStatusRequest? request, {
+  _i4.ResponseFuture<_i17.GetSmartMachineStatusResponse> getSmartMachineStatus(
+    _i17.GetSmartMachineStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getSmartMachineStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i16.GetSmartMachineStatusResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getSmartMachineStatus, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i17.GetSmartMachineStatusResponse>(
+      this,
+      Invocation.method(#getSmartMachineStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i17.GetSmartMachineStatusResponse>(
           this,
           Invocation.method(
             #getSmartMachineStatus,
@@ -6659,29 +4597,20 @@ class MockProvisioningServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i16.GetSmartMachineStatusResponse>(
-          this,
-          Invocation.method(
-            #getSmartMachineStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i16.GetSmartMachineStatusResponse>);
+  ) as _i4.ResponseFuture<_i17.GetSmartMachineStatusResponse>);
 
   @override
-  _i4.ResponseFuture<_i16.SetNetworkCredentialsResponse> setNetworkCredentials(
-    _i16.SetNetworkCredentialsRequest? request, {
+  _i4.ResponseFuture<_i17.SetNetworkCredentialsResponse> setNetworkCredentials(
+    _i17.SetNetworkCredentialsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #setNetworkCredentials,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i16.SetNetworkCredentialsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#setNetworkCredentials, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i17.SetNetworkCredentialsResponse>(
+      this,
+      Invocation.method(#setNetworkCredentials, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i17.SetNetworkCredentialsResponse>(
           this,
           Invocation.method(
             #setNetworkCredentials,
@@ -6689,308 +4618,209 @@ class MockProvisioningServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i16.SetNetworkCredentialsResponse>(
-          this,
-          Invocation.method(
-            #setNetworkCredentials,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i16.SetNetworkCredentialsResponse>);
+  ) as _i4.ResponseFuture<_i17.SetNetworkCredentialsResponse>);
 
   @override
-  _i4.ResponseFuture<_i16.SetSmartMachineCredentialsResponse>
-      setSmartMachineCredentials(
-    _i16.SetSmartMachineCredentialsRequest? request, {
+  _i4.ResponseFuture<_i17.SetSmartMachineCredentialsResponse>
+  setSmartMachineCredentials(
+    _i17.SetSmartMachineCredentialsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #setSmartMachineCredentials,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i16.SetSmartMachineCredentialsResponse>(
-              this,
-              Invocation.method(
-                #setSmartMachineCredentials,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i16.SetSmartMachineCredentialsResponse>(
-              this,
-              Invocation.method(
-                #setSmartMachineCredentials,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i16.SetSmartMachineCredentialsResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #setSmartMachineCredentials,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i17.SetSmartMachineCredentialsResponse>(
+      this,
+      Invocation.method(
+        #setSmartMachineCredentials,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i17.SetSmartMachineCredentialsResponse>(
+          this,
+          Invocation.method(
+            #setSmartMachineCredentials,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i17.SetSmartMachineCredentialsResponse>);
 
   @override
-  _i4.ResponseFuture<_i16.GetNetworkListResponse> getNetworkList(
-    _i16.GetNetworkListRequest? request, {
+  _i4.ResponseFuture<_i17.GetNetworkListResponse> getNetworkList(
+    _i17.GetNetworkListRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getNetworkList,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i16.GetNetworkListResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getNetworkList, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i17.GetNetworkListResponse>(
+      this,
+      Invocation.method(#getNetworkList, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i17.GetNetworkListResponse>(
           this,
-          Invocation.method(
-            #getNetworkList,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getNetworkList, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i16.GetNetworkListResponse>(
-          this,
-          Invocation.method(
-            #getNetworkList,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i16.GetNetworkListResponse>);
+  ) as _i4.ResponseFuture<_i17.GetNetworkListResponse>);
 
   @override
-  _i4.ResponseFuture<_i16.ExitProvisioningResponse> exitProvisioning(
-    _i16.ExitProvisioningRequest? request, {
+  _i4.ResponseFuture<_i17.ExitProvisioningResponse> exitProvisioning(
+    _i17.ExitProvisioningRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #exitProvisioning,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i16.ExitProvisioningResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#exitProvisioning, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i17.ExitProvisioningResponse>(
+      this,
+      Invocation.method(#exitProvisioning, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i17.ExitProvisioningResponse>(
           this,
-          Invocation.method(
-            #exitProvisioning,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#exitProvisioning, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i16.ExitProvisioningResponse>(
-          this,
-          Invocation.method(
-            #exitProvisioning,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i16.ExitProvisioningResponse>);
+  ) as _i4.ResponseFuture<_i17.ExitProvisioningResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [VisionServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockVisionServiceClient extends _i1.Mock
-    implements _i17.VisionServiceClient {
+    implements _i18.VisionServiceClient {
   @override
-  _i4.ResponseFuture<_i18.GetDetectionsFromCameraResponse>
-      getDetectionsFromCamera(
-    _i18.GetDetectionsFromCameraRequest? request, {
+  _i4.ResponseFuture<_i19.GetDetectionsFromCameraResponse>
+  getDetectionsFromCamera(
+    _i19.GetDetectionsFromCameraRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #getDetectionsFromCamera,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i18.GetDetectionsFromCameraResponse>(
-              this,
-              Invocation.method(
-                #getDetectionsFromCamera,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i18.GetDetectionsFromCameraResponse>(
-              this,
-              Invocation.method(
-                #getDetectionsFromCamera,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i18.GetDetectionsFromCameraResponse>);
-
-  @override
-  _i4.ResponseFuture<_i18.GetDetectionsResponse> getDetections(
-    _i18.GetDetectionsRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getDetections,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i18.GetDetectionsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getDetectionsFromCamera, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i19.GetDetectionsFromCameraResponse>(
+      this,
+      Invocation.method(
+        #getDetectionsFromCamera,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i19.GetDetectionsFromCameraResponse>(
           this,
           Invocation.method(
-            #getDetections,
+            #getDetectionsFromCamera,
             [request],
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i18.GetDetectionsResponse>(
-          this,
-          Invocation.method(
-            #getDetections,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i18.GetDetectionsResponse>);
+  ) as _i4.ResponseFuture<_i19.GetDetectionsFromCameraResponse>);
 
   @override
-  _i4.ResponseFuture<
-      _i18.GetClassificationsFromCameraResponse> getClassificationsFromCamera(
-    _i18.GetClassificationsFromCameraRequest? request, {
+  _i4.ResponseFuture<_i19.GetDetectionsResponse> getDetections(
+    _i19.GetDetectionsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getClassificationsFromCamera,
-          [request],
-          {#options: options},
+  }) => (super.noSuchMethod(
+    Invocation.method(#getDetections, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i19.GetDetectionsResponse>(
+      this,
+      Invocation.method(#getDetections, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i19.GetDetectionsResponse>(
+          this,
+          Invocation.method(#getDetections, [request], {#options: options}),
         ),
-        returnValue:
-            _FakeResponseFuture_2<_i18.GetClassificationsFromCameraResponse>(
+  ) as _i4.ResponseFuture<_i19.GetDetectionsResponse>);
+
+  @override
+  _i4.ResponseFuture<_i19.GetClassificationsFromCameraResponse>
+  getClassificationsFromCamera(
+    _i19.GetClassificationsFromCameraRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #getClassificationsFromCamera,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i19.GetClassificationsFromCameraResponse>(
           this,
           Invocation.method(
             #getClassificationsFromCamera,
@@ -6998,8 +4828,8 @@ class MockVisionServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i18.GetClassificationsFromCameraResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i19.GetClassificationsFromCameraResponse>(
           this,
           Invocation.method(
             #getClassificationsFromCamera,
@@ -7007,20 +4837,20 @@ class MockVisionServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i18.GetClassificationsFromCameraResponse>);
+  ) as _i4.ResponseFuture<_i19.GetClassificationsFromCameraResponse>);
 
   @override
-  _i4.ResponseFuture<_i18.GetClassificationsResponse> getClassifications(
-    _i18.GetClassificationsRequest? request, {
+  _i4.ResponseFuture<_i19.GetClassificationsResponse> getClassifications(
+    _i19.GetClassificationsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getClassifications,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i18.GetClassificationsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getClassifications, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i19.GetClassificationsResponse>(
+      this,
+      Invocation.method(#getClassifications, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i19.GetClassificationsResponse>(
           this,
           Invocation.method(
             #getClassifications,
@@ -7028,59 +4858,37 @@ class MockVisionServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i18.GetClassificationsResponse>(
-          this,
-          Invocation.method(
-            #getClassifications,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i18.GetClassificationsResponse>);
+  ) as _i4.ResponseFuture<_i19.GetClassificationsResponse>);
 
   @override
-  _i4.ResponseFuture<_i18.GetDetections3DResponse> getDetections3D(
-    _i18.GetDetections3DRequest? request, {
+  _i4.ResponseFuture<_i19.GetDetections3DResponse> getDetections3D(
+    _i19.GetDetections3DRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getDetections3D,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i18.GetDetections3DResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getDetections3D, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i19.GetDetections3DResponse>(
+      this,
+      Invocation.method(#getDetections3D, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i19.GetDetections3DResponse>(
           this,
-          Invocation.method(
-            #getDetections3D,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getDetections3D, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i18.GetDetections3DResponse>(
-          this,
-          Invocation.method(
-            #getDetections3D,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i18.GetDetections3DResponse>);
+  ) as _i4.ResponseFuture<_i19.GetDetections3DResponse>);
 
   @override
-  _i4.ResponseFuture<_i18.GetObjectPointCloudsResponse> getObjectPointClouds(
-    _i18.GetObjectPointCloudsRequest? request, {
+  _i4.ResponseFuture<_i19.GetObjectPointCloudsResponse> getObjectPointClouds(
+    _i19.GetObjectPointCloudsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getObjectPointClouds,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i18.GetObjectPointCloudsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getObjectPointClouds, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i19.GetObjectPointCloudsResponse>(
+      this,
+      Invocation.method(#getObjectPointClouds, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i19.GetObjectPointCloudsResponse>(
           this,
           Invocation.method(
             #getObjectPointClouds,
@@ -7088,59 +4896,37 @@ class MockVisionServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i18.GetObjectPointCloudsResponse>(
-          this,
-          Invocation.method(
-            #getObjectPointClouds,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i18.GetObjectPointCloudsResponse>);
+  ) as _i4.ResponseFuture<_i19.GetObjectPointCloudsResponse>);
 
   @override
-  _i4.ResponseFuture<_i18.GetPropertiesResponse> getProperties(
-    _i18.GetPropertiesRequest? request, {
+  _i4.ResponseFuture<_i19.GetPropertiesResponse> getProperties(
+    _i19.GetPropertiesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getProperties,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i18.GetPropertiesResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getProperties, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i19.GetPropertiesResponse>(
+      this,
+      Invocation.method(#getProperties, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i19.GetPropertiesResponse>(
           this,
-          Invocation.method(
-            #getProperties,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getProperties, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i18.GetPropertiesResponse>(
-          this,
-          Invocation.method(
-            #getProperties,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i18.GetPropertiesResponse>);
+  ) as _i4.ResponseFuture<_i19.GetPropertiesResponse>);
 
   @override
-  _i4.ResponseFuture<_i18.CaptureAllFromCameraResponse> captureAllFromCamera(
-    _i18.CaptureAllFromCameraRequest? request, {
+  _i4.ResponseFuture<_i19.CaptureAllFromCameraResponse> captureAllFromCamera(
+    _i19.CaptureAllFromCameraRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #captureAllFromCamera,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i18.CaptureAllFromCameraResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#captureAllFromCamera, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i19.CaptureAllFromCameraResponse>(
+      this,
+      Invocation.method(#captureAllFromCamera, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i19.CaptureAllFromCameraResponse>(
           this,
           Invocation.method(
             #captureAllFromCamera,
@@ -7148,1079 +4934,633 @@ class MockVisionServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i18.CaptureAllFromCameraResponse>(
-          this,
-          Invocation.method(
-            #captureAllFromCamera,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i18.CaptureAllFromCameraResponse>);
+  ) as _i4.ResponseFuture<_i19.CaptureAllFromCameraResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.DoCommandResponse> doCommand(
-    _i19.DoCommandRequest? request, {
+  _i4.ResponseFuture<_i20.DoCommandResponse> doCommand(
+    _i20.DoCommandRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #doCommand,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.DoCommandResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#doCommand, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.DoCommandResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.GetStatusResponse> getStatus(
-    _i19.GetStatusRequest? request, {
+  _i4.ResponseFuture<_i20.GetStatusResponse> getStatus(
+    _i20.GetStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.GetStatusResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getStatus, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.GetStatusResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [MotionServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockMotionServiceClient extends _i1.Mock
-    implements _i20.MotionServiceClient {
+    implements _i21.MotionServiceClient {
   @override
-  _i4.ResponseFuture<_i21.MoveResponse> move(
-    _i21.MoveRequest? request, {
+  _i4.ResponseFuture<_i22.MoveResponse> move(
+    _i22.MoveRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #move,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i21.MoveResponse>(
-          this,
-          Invocation.method(
-            #move,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i21.MoveResponse>(
-          this,
-          Invocation.method(
-            #move,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i21.MoveResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#move, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i22.MoveResponse>(
+      this,
+      Invocation.method(#move, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i22.MoveResponse>(
+      this,
+      Invocation.method(#move, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i22.MoveResponse>);
 
   @override
-  _i4.ResponseFuture<_i21.MoveOnMapResponse> moveOnMap(
-    _i21.MoveOnMapRequest? request, {
+  _i4.ResponseFuture<_i22.MoveOnMapResponse> moveOnMap(
+    _i22.MoveOnMapRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #moveOnMap,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i21.MoveOnMapResponse>(
-          this,
-          Invocation.method(
-            #moveOnMap,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i21.MoveOnMapResponse>(
-          this,
-          Invocation.method(
-            #moveOnMap,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i21.MoveOnMapResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#moveOnMap, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i22.MoveOnMapResponse>(
+      this,
+      Invocation.method(#moveOnMap, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i22.MoveOnMapResponse>(
+      this,
+      Invocation.method(#moveOnMap, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i22.MoveOnMapResponse>);
 
   @override
-  _i4.ResponseFuture<_i21.MoveOnGlobeResponse> moveOnGlobe(
-    _i21.MoveOnGlobeRequest? request, {
+  _i4.ResponseFuture<_i22.MoveOnGlobeResponse> moveOnGlobe(
+    _i22.MoveOnGlobeRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #moveOnGlobe,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i21.MoveOnGlobeResponse>(
-          this,
-          Invocation.method(
-            #moveOnGlobe,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i21.MoveOnGlobeResponse>(
-          this,
-          Invocation.method(
-            #moveOnGlobe,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i21.MoveOnGlobeResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#moveOnGlobe, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i22.MoveOnGlobeResponse>(
+      this,
+      Invocation.method(#moveOnGlobe, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i22.MoveOnGlobeResponse>(
+      this,
+      Invocation.method(#moveOnGlobe, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i22.MoveOnGlobeResponse>);
 
   @override
-  _i4.ResponseFuture<_i21.GetPoseResponse> getPose(
-    _i21.GetPoseRequest? request, {
+  _i4.ResponseFuture<_i22.GetPoseResponse> getPose(
+    _i22.GetPoseRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getPose,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i21.GetPoseResponse>(
-          this,
-          Invocation.method(
-            #getPose,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i21.GetPoseResponse>(
-          this,
-          Invocation.method(
-            #getPose,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i21.GetPoseResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getPose, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i22.GetPoseResponse>(
+      this,
+      Invocation.method(#getPose, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i22.GetPoseResponse>(
+      this,
+      Invocation.method(#getPose, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i22.GetPoseResponse>);
 
   @override
-  _i4.ResponseFuture<_i21.StopPlanResponse> stopPlan(
-    _i21.StopPlanRequest? request, {
+  _i4.ResponseFuture<_i22.StopPlanResponse> stopPlan(
+    _i22.StopPlanRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #stopPlan,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i21.StopPlanResponse>(
-          this,
-          Invocation.method(
-            #stopPlan,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i21.StopPlanResponse>(
-          this,
-          Invocation.method(
-            #stopPlan,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i21.StopPlanResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#stopPlan, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i22.StopPlanResponse>(
+      this,
+      Invocation.method(#stopPlan, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i22.StopPlanResponse>(
+      this,
+      Invocation.method(#stopPlan, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i22.StopPlanResponse>);
 
   @override
-  _i4.ResponseFuture<_i21.ListPlanStatusesResponse> listPlanStatuses(
-    _i21.ListPlanStatusesRequest? request, {
+  _i4.ResponseFuture<_i22.ListPlanStatusesResponse> listPlanStatuses(
+    _i22.ListPlanStatusesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listPlanStatuses,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i21.ListPlanStatusesResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listPlanStatuses, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i22.ListPlanStatusesResponse>(
+      this,
+      Invocation.method(#listPlanStatuses, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i22.ListPlanStatusesResponse>(
           this,
-          Invocation.method(
-            #listPlanStatuses,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listPlanStatuses, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i21.ListPlanStatusesResponse>(
-          this,
-          Invocation.method(
-            #listPlanStatuses,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i21.ListPlanStatusesResponse>);
+  ) as _i4.ResponseFuture<_i22.ListPlanStatusesResponse>);
 
   @override
-  _i4.ResponseFuture<_i21.GetPlanResponse> getPlan(
-    _i21.GetPlanRequest? request, {
+  _i4.ResponseFuture<_i22.GetPlanResponse> getPlan(
+    _i22.GetPlanRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getPlan,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i21.GetPlanResponse>(
-          this,
-          Invocation.method(
-            #getPlan,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i21.GetPlanResponse>(
-          this,
-          Invocation.method(
-            #getPlan,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i21.GetPlanResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getPlan, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i22.GetPlanResponse>(
+      this,
+      Invocation.method(#getPlan, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i22.GetPlanResponse>(
+      this,
+      Invocation.method(#getPlan, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i22.GetPlanResponse>);
 
   @override
-  _i4.ResponseStream<_i21.TempStreamArmJointPositionsResponse>
-      tempStreamArmJointPositions(
-    _i6.Stream<_i21.TempStreamArmJointPositionsRequest>? request, {
+  _i4.ResponseStream<_i22.TempStreamArmJointPositionsResponse>
+  tempStreamArmJointPositions(
+    _i6.Stream<_i22.TempStreamArmJointPositionsRequest>? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #tempStreamArmJointPositions,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseStream_3<_i21.TempStreamArmJointPositionsResponse>(
-              this,
-              Invocation.method(
-                #tempStreamArmJointPositions,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseStream_3<_i21.TempStreamArmJointPositionsResponse>(
-              this,
-              Invocation.method(
-                #tempStreamArmJointPositions,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseStream<_i21.TempStreamArmJointPositionsResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #tempStreamArmJointPositions,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseStream_3<_i22.TempStreamArmJointPositionsResponse>(
+          this,
+          Invocation.method(
+            #tempStreamArmJointPositions,
+            [request],
+            {#options: options},
+          ),
+        ),
+    returnValueForMissingStub:
+        _FakeResponseStream_3<_i22.TempStreamArmJointPositionsResponse>(
+          this,
+          Invocation.method(
+            #tempStreamArmJointPositions,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseStream<_i22.TempStreamArmJointPositionsResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.DoCommandResponse> doCommand(
-    _i19.DoCommandRequest? request, {
+  _i4.ResponseFuture<_i20.DoCommandResponse> doCommand(
+    _i20.DoCommandRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #doCommand,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.DoCommandResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#doCommand, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.DoCommandResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.GetStatusResponse> getStatus(
-    _i19.GetStatusRequest? request, {
+  _i4.ResponseFuture<_i20.GetStatusResponse> getStatus(
+    _i20.GetStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.GetStatusResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getStatus, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.GetStatusResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [NavigationServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockNavigationServiceClient extends _i1.Mock
-    implements _i22.NavigationServiceClient {
+    implements _i23.NavigationServiceClient {
   @override
-  _i4.ResponseFuture<_i23.AddLocationResponse> addLocation(
-    _i23.AddLocationRequest? request, {
+  _i4.ResponseFuture<_i24.AddLocationResponse> addLocation(
+    _i24.AddLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #addLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.AddLocationResponse>(
-          this,
-          Invocation.method(
-            #addLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.AddLocationResponse>(
-          this,
-          Invocation.method(
-            #addLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.AddLocationResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#addLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.AddLocationResponse>(
+      this,
+      Invocation.method(#addLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.AddLocationResponse>(
+      this,
+      Invocation.method(#addLocation, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.AddLocationResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.GetLocationResponse> getLocation(
-    _i23.GetLocationRequest? request, {
+  _i4.ResponseFuture<_i24.GetLocationResponse> getLocation(
+    _i24.GetLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.GetLocationResponse>(
-          this,
-          Invocation.method(
-            #getLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.GetLocationResponse>(
-          this,
-          Invocation.method(
-            #getLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.GetLocationResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.GetLocationResponse>(
+      this,
+      Invocation.method(#getLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.GetLocationResponse>(
+      this,
+      Invocation.method(#getLocation, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.GetLocationResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.ListLocationsResponse> listLocations(
-    _i23.ListLocationsRequest? request, {
+  _i4.ResponseFuture<_i24.ListLocationsResponse> listLocations(
+    _i24.ListLocationsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listLocations,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.ListLocationsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listLocations, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.ListLocationsResponse>(
+      this,
+      Invocation.method(#listLocations, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i24.ListLocationsResponse>(
           this,
-          Invocation.method(
-            #listLocations,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listLocations, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.ListLocationsResponse>(
-          this,
-          Invocation.method(
-            #listLocations,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.ListLocationsResponse>);
+  ) as _i4.ResponseFuture<_i24.ListLocationsResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.UpdateLocationResponse> updateLocation(
-    _i23.UpdateLocationRequest? request, {
+  _i4.ResponseFuture<_i24.UpdateLocationResponse> updateLocation(
+    _i24.UpdateLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.UpdateLocationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.UpdateLocationResponse>(
+      this,
+      Invocation.method(#updateLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i24.UpdateLocationResponse>(
           this,
-          Invocation.method(
-            #updateLocation,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#updateLocation, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.UpdateLocationResponse>(
-          this,
-          Invocation.method(
-            #updateLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.UpdateLocationResponse>);
+  ) as _i4.ResponseFuture<_i24.UpdateLocationResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.DeleteLocationResponse> deleteLocation(
-    _i23.DeleteLocationRequest? request, {
+  _i4.ResponseFuture<_i24.DeleteLocationResponse> deleteLocation(
+    _i24.DeleteLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.DeleteLocationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.DeleteLocationResponse>(
+      this,
+      Invocation.method(#deleteLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i24.DeleteLocationResponse>(
           this,
-          Invocation.method(
-            #deleteLocation,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#deleteLocation, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.DeleteLocationResponse>(
-          this,
-          Invocation.method(
-            #deleteLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.DeleteLocationResponse>);
+  ) as _i4.ResponseFuture<_i24.DeleteLocationResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.AddRouteResponse> addRoute(
-    _i23.AddRouteRequest? request, {
+  _i4.ResponseFuture<_i24.AddRouteResponse> addRoute(
+    _i24.AddRouteRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #addRoute,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.AddRouteResponse>(
-          this,
-          Invocation.method(
-            #addRoute,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i23.AddRouteResponse>(
-          this,
-          Invocation.method(
-            #addRoute,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.AddRouteResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#addRoute, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.AddRouteResponse>(
+      this,
+      Invocation.method(#addRoute, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.AddRouteResponse>(
+      this,
+      Invocation.method(#addRoute, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.AddRouteResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.GetRouteResponse> getRoute(
-    _i23.GetRouteRequest? request, {
+  _i4.ResponseFuture<_i24.GetRouteResponse> getRoute(
+    _i24.GetRouteRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getRoute,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.GetRouteResponse>(
-          this,
-          Invocation.method(
-            #getRoute,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i23.GetRouteResponse>(
-          this,
-          Invocation.method(
-            #getRoute,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.GetRouteResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getRoute, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.GetRouteResponse>(
+      this,
+      Invocation.method(#getRoute, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.GetRouteResponse>(
+      this,
+      Invocation.method(#getRoute, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.GetRouteResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.ListRoutesResponse> listRoutes(
-    _i23.ListRoutesRequest? request, {
+  _i4.ResponseFuture<_i24.ListRoutesResponse> listRoutes(
+    _i24.ListRoutesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listRoutes,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.ListRoutesResponse>(
-          this,
-          Invocation.method(
-            #listRoutes,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.ListRoutesResponse>(
-          this,
-          Invocation.method(
-            #listRoutes,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.ListRoutesResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#listRoutes, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.ListRoutesResponse>(
+      this,
+      Invocation.method(#listRoutes, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.ListRoutesResponse>(
+      this,
+      Invocation.method(#listRoutes, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.ListRoutesResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.UpdateRouteResponse> updateRoute(
-    _i23.UpdateRouteRequest? request, {
+  _i4.ResponseFuture<_i24.UpdateRouteResponse> updateRoute(
+    _i24.UpdateRouteRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateRoute,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.UpdateRouteResponse>(
-          this,
-          Invocation.method(
-            #updateRoute,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.UpdateRouteResponse>(
-          this,
-          Invocation.method(
-            #updateRoute,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.UpdateRouteResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateRoute, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.UpdateRouteResponse>(
+      this,
+      Invocation.method(#updateRoute, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.UpdateRouteResponse>(
+      this,
+      Invocation.method(#updateRoute, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.UpdateRouteResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.DeleteRouteResponse> deleteRoute(
-    _i23.DeleteRouteRequest? request, {
+  _i4.ResponseFuture<_i24.DeleteRouteResponse> deleteRoute(
+    _i24.DeleteRouteRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteRoute,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.DeleteRouteResponse>(
-          this,
-          Invocation.method(
-            #deleteRoute,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.DeleteRouteResponse>(
-          this,
-          Invocation.method(
-            #deleteRoute,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.DeleteRouteResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteRoute, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.DeleteRouteResponse>(
+      this,
+      Invocation.method(#deleteRoute, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.DeleteRouteResponse>(
+      this,
+      Invocation.method(#deleteRoute, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.DeleteRouteResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.AddZoneResponse> addZone(
-    _i23.AddZoneRequest? request, {
+  _i4.ResponseFuture<_i24.AddZoneResponse> addZone(
+    _i24.AddZoneRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #addZone,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.AddZoneResponse>(
-          this,
-          Invocation.method(
-            #addZone,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i23.AddZoneResponse>(
-          this,
-          Invocation.method(
-            #addZone,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.AddZoneResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#addZone, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.AddZoneResponse>(
+      this,
+      Invocation.method(#addZone, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.AddZoneResponse>(
+      this,
+      Invocation.method(#addZone, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.AddZoneResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.GetZoneResponse> getZone(
-    _i23.GetZoneRequest? request, {
+  _i4.ResponseFuture<_i24.GetZoneResponse> getZone(
+    _i24.GetZoneRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getZone,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.GetZoneResponse>(
-          this,
-          Invocation.method(
-            #getZone,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i23.GetZoneResponse>(
-          this,
-          Invocation.method(
-            #getZone,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.GetZoneResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getZone, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.GetZoneResponse>(
+      this,
+      Invocation.method(#getZone, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.GetZoneResponse>(
+      this,
+      Invocation.method(#getZone, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.GetZoneResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.ListZonesResponse> listZones(
-    _i23.ListZonesRequest? request, {
+  _i4.ResponseFuture<_i24.ListZonesResponse> listZones(
+    _i24.ListZonesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listZones,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.ListZonesResponse>(
-          this,
-          Invocation.method(
-            #listZones,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.ListZonesResponse>(
-          this,
-          Invocation.method(
-            #listZones,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.ListZonesResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#listZones, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.ListZonesResponse>(
+      this,
+      Invocation.method(#listZones, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.ListZonesResponse>(
+      this,
+      Invocation.method(#listZones, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.ListZonesResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.UpdateZoneResponse> updateZone(
-    _i23.UpdateZoneRequest? request, {
+  _i4.ResponseFuture<_i24.UpdateZoneResponse> updateZone(
+    _i24.UpdateZoneRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateZone,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.UpdateZoneResponse>(
-          this,
-          Invocation.method(
-            #updateZone,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.UpdateZoneResponse>(
-          this,
-          Invocation.method(
-            #updateZone,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.UpdateZoneResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#updateZone, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.UpdateZoneResponse>(
+      this,
+      Invocation.method(#updateZone, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.UpdateZoneResponse>(
+      this,
+      Invocation.method(#updateZone, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.UpdateZoneResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.DeleteZoneResponse> deleteZone(
-    _i23.DeleteZoneRequest? request, {
+  _i4.ResponseFuture<_i24.DeleteZoneResponse> deleteZone(
+    _i24.DeleteZoneRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteZone,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.DeleteZoneResponse>(
-          this,
-          Invocation.method(
-            #deleteZone,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.DeleteZoneResponse>(
-          this,
-          Invocation.method(
-            #deleteZone,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.DeleteZoneResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteZone, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.DeleteZoneResponse>(
+      this,
+      Invocation.method(#deleteZone, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.DeleteZoneResponse>(
+      this,
+      Invocation.method(#deleteZone, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.DeleteZoneResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.NavigateToLocationResponse> navigateToLocation(
-    _i23.NavigateToLocationRequest? request, {
+  _i4.ResponseFuture<_i24.NavigateToLocationResponse> navigateToLocation(
+    _i24.NavigateToLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #navigateToLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.NavigateToLocationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#navigateToLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.NavigateToLocationResponse>(
+      this,
+      Invocation.method(#navigateToLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i24.NavigateToLocationResponse>(
           this,
           Invocation.method(
             #navigateToLocation,
@@ -8228,356 +5568,199 @@ class MockNavigationServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.NavigateToLocationResponse>(
-          this,
-          Invocation.method(
-            #navigateToLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.NavigateToLocationResponse>);
+  ) as _i4.ResponseFuture<_i24.NavigateToLocationResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.NavigateToPointResponse> navigateToPoint(
-    _i23.NavigateToPointRequest? request, {
+  _i4.ResponseFuture<_i24.NavigateToPointResponse> navigateToPoint(
+    _i24.NavigateToPointRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #navigateToPoint,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.NavigateToPointResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#navigateToPoint, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.NavigateToPointResponse>(
+      this,
+      Invocation.method(#navigateToPoint, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i24.NavigateToPointResponse>(
           this,
-          Invocation.method(
-            #navigateToPoint,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#navigateToPoint, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.NavigateToPointResponse>(
-          this,
-          Invocation.method(
-            #navigateToPoint,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.NavigateToPointResponse>);
+  ) as _i4.ResponseFuture<_i24.NavigateToPointResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.NavigateRouteResponse> navigateRoute(
-    _i23.NavigateRouteRequest? request, {
+  _i4.ResponseFuture<_i24.NavigateRouteResponse> navigateRoute(
+    _i24.NavigateRouteRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #navigateRoute,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.NavigateRouteResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#navigateRoute, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.NavigateRouteResponse>(
+      this,
+      Invocation.method(#navigateRoute, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i24.NavigateRouteResponse>(
           this,
-          Invocation.method(
-            #navigateRoute,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#navigateRoute, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.NavigateRouteResponse>(
-          this,
-          Invocation.method(
-            #navigateRoute,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.NavigateRouteResponse>);
+  ) as _i4.ResponseFuture<_i24.NavigateRouteResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.PlanToPointResponse> planToPoint(
-    _i23.PlanToPointRequest? request, {
+  _i4.ResponseFuture<_i24.PlanToPointResponse> planToPoint(
+    _i24.PlanToPointRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #planToPoint,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.PlanToPointResponse>(
-          this,
-          Invocation.method(
-            #planToPoint,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.PlanToPointResponse>(
-          this,
-          Invocation.method(
-            #planToPoint,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.PlanToPointResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#planToPoint, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.PlanToPointResponse>(
+      this,
+      Invocation.method(#planToPoint, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.PlanToPointResponse>(
+      this,
+      Invocation.method(#planToPoint, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.PlanToPointResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.PlanToLocationResponse> planToLocation(
-    _i23.PlanToLocationRequest? request, {
+  _i4.ResponseFuture<_i24.PlanToLocationResponse> planToLocation(
+    _i24.PlanToLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #planToLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.PlanToLocationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#planToLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.PlanToLocationResponse>(
+      this,
+      Invocation.method(#planToLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i24.PlanToLocationResponse>(
           this,
-          Invocation.method(
-            #planToLocation,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#planToLocation, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.PlanToLocationResponse>(
-          this,
-          Invocation.method(
-            #planToLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.PlanToLocationResponse>);
+  ) as _i4.ResponseFuture<_i24.PlanToLocationResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.ExecutePlanResponse> executePlan(
-    _i23.ExecutePlanRequest? request, {
+  _i4.ResponseFuture<_i24.ExecutePlanResponse> executePlan(
+    _i24.ExecutePlanRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #executePlan,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.ExecutePlanResponse>(
-          this,
-          Invocation.method(
-            #executePlan,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.ExecutePlanResponse>(
-          this,
-          Invocation.method(
-            #executePlan,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.ExecutePlanResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#executePlan, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.ExecutePlanResponse>(
+      this,
+      Invocation.method(#executePlan, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.ExecutePlanResponse>(
+      this,
+      Invocation.method(#executePlan, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.ExecutePlanResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.GoToLocationResponse> goToLocation(
-    _i23.GoToLocationRequest? request, {
+  _i4.ResponseFuture<_i24.GoToLocationResponse> goToLocation(
+    _i24.GoToLocationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #goToLocation,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.GoToLocationResponse>(
-          this,
-          Invocation.method(
-            #goToLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.GoToLocationResponse>(
-          this,
-          Invocation.method(
-            #goToLocation,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.GoToLocationResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#goToLocation, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.GoToLocationResponse>(
+      this,
+      Invocation.method(#goToLocation, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.GoToLocationResponse>(
+      this,
+      Invocation.method(#goToLocation, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.GoToLocationResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.GoToPointResponse> goToPoint(
-    _i23.GoToPointRequest? request, {
+  _i4.ResponseFuture<_i24.GoToPointResponse> goToPoint(
+    _i24.GoToPointRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #goToPoint,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.GoToPointResponse>(
-          this,
-          Invocation.method(
-            #goToPoint,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.GoToPointResponse>(
-          this,
-          Invocation.method(
-            #goToPoint,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.GoToPointResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#goToPoint, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.GoToPointResponse>(
+      this,
+      Invocation.method(#goToPoint, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.GoToPointResponse>(
+      this,
+      Invocation.method(#goToPoint, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.GoToPointResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.SuspendResponse> suspend(
-    _i23.SuspendRequest? request, {
+  _i4.ResponseFuture<_i24.SuspendResponse> suspend(
+    _i24.SuspendRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #suspend,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.SuspendResponse>(
-          this,
-          Invocation.method(
-            #suspend,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i23.SuspendResponse>(
-          this,
-          Invocation.method(
-            #suspend,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.SuspendResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#suspend, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.SuspendResponse>(
+      this,
+      Invocation.method(#suspend, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.SuspendResponse>(
+      this,
+      Invocation.method(#suspend, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.SuspendResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.ResumeResponse> resume(
-    _i23.ResumeRequest? request, {
+  _i4.ResponseFuture<_i24.ResumeResponse> resume(
+    _i24.ResumeRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #resume,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.ResumeResponse>(
-          this,
-          Invocation.method(
-            #resume,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i23.ResumeResponse>(
-          this,
-          Invocation.method(
-            #resume,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.ResumeResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#resume, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.ResumeResponse>(
+      this,
+      Invocation.method(#resume, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.ResumeResponse>(
+      this,
+      Invocation.method(#resume, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.ResumeResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.CancelResponse> cancel(
-    _i23.CancelRequest? request, {
+  _i4.ResponseFuture<_i24.CancelResponse> cancel(
+    _i24.CancelRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #cancel,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.CancelResponse>(
-          this,
-          Invocation.method(
-            #cancel,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i23.CancelResponse>(
-          this,
-          Invocation.method(
-            #cancel,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.CancelResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#cancel, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.CancelResponse>(
+      this,
+      Invocation.method(#cancel, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.CancelResponse>(
+      this,
+      Invocation.method(#cancel, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.CancelResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.GetPositionResponse> getPosition(
-    _i23.GetPositionRequest? request, {
+  _i4.ResponseFuture<_i24.GetPositionResponse> getPosition(
+    _i24.GetPositionRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getPosition,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.GetPositionResponse>(
-          this,
-          Invocation.method(
-            #getPosition,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.GetPositionResponse>(
-          this,
-          Invocation.method(
-            #getPosition,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.GetPositionResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getPosition, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.GetPositionResponse>(
+      this,
+      Invocation.method(#getPosition, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.GetPositionResponse>(
+      this,
+      Invocation.method(#getPosition, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.GetPositionResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.GetNavigationStatusResponse> getNavigationStatus(
-    _i23.GetNavigationStatusRequest? request, {
+  _i4.ResponseFuture<_i24.GetNavigationStatusResponse> getNavigationStatus(
+    _i24.GetNavigationStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getNavigationStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.GetNavigationStatusResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getNavigationStatus, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.GetNavigationStatusResponse>(
+      this,
+      Invocation.method(#getNavigationStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i24.GetNavigationStatusResponse>(
           this,
           Invocation.method(
             #getNavigationStatus,
@@ -8585,272 +5768,166 @@ class MockNavigationServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.GetNavigationStatusResponse>(
-          this,
-          Invocation.method(
-            #getNavigationStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.GetNavigationStatusResponse>);
+  ) as _i4.ResponseFuture<_i24.GetNavigationStatusResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.GetPropertiesResponse> getProperties(
-    _i23.GetPropertiesRequest? request, {
+  _i4.ResponseFuture<_i24.GetPropertiesResponse> getProperties(
+    _i24.GetPropertiesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getProperties,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.GetPropertiesResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getProperties, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.GetPropertiesResponse>(
+      this,
+      Invocation.method(#getProperties, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i24.GetPropertiesResponse>(
           this,
-          Invocation.method(
-            #getProperties,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getProperties, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.GetPropertiesResponse>(
-          this,
-          Invocation.method(
-            #getProperties,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.GetPropertiesResponse>);
+  ) as _i4.ResponseFuture<_i24.GetPropertiesResponse>);
 
   @override
-  _i4.ResponseFuture<_i23.GetCostmapResponse> getCostmap(
-    _i23.GetCostmapRequest? request, {
+  _i4.ResponseFuture<_i24.GetCostmapResponse> getCostmap(
+    _i24.GetCostmapRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getCostmap,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i23.GetCostmapResponse>(
-          this,
-          Invocation.method(
-            #getCostmap,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i23.GetCostmapResponse>(
-          this,
-          Invocation.method(
-            #getCostmap,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i23.GetCostmapResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getCostmap, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i24.GetCostmapResponse>(
+      this,
+      Invocation.method(#getCostmap, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i24.GetCostmapResponse>(
+      this,
+      Invocation.method(#getCostmap, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i24.GetCostmapResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.DoCommandResponse> doCommand(
-    _i19.DoCommandRequest? request, {
+  _i4.ResponseFuture<_i20.DoCommandResponse> doCommand(
+    _i20.DoCommandRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #doCommand,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.DoCommandResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#doCommand, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.DoCommandResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.GetStatusResponse> getStatus(
-    _i19.GetStatusRequest? request, {
+  _i4.ResponseFuture<_i20.GetStatusResponse> getStatus(
+    _i20.GetStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.GetStatusResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getStatus, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.GetStatusResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [BillingServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockBillingServiceClient extends _i1.Mock
-    implements _i24.BillingServiceClient {
+    implements _i25.BillingServiceClient {
   @override
-  _i4.ResponseFuture<_i25.GetCurrentMonthUsageResponse> getCurrentMonthUsage(
-    _i25.GetCurrentMonthUsageRequest? request, {
+  _i4.ResponseFuture<_i26.GetCurrentMonthUsageResponse> getCurrentMonthUsage(
+    _i26.GetCurrentMonthUsageRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getCurrentMonthUsage,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i25.GetCurrentMonthUsageResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getCurrentMonthUsage, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i26.GetCurrentMonthUsageResponse>(
+      this,
+      Invocation.method(#getCurrentMonthUsage, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i26.GetCurrentMonthUsageResponse>(
           this,
           Invocation.method(
             #getCurrentMonthUsage,
@@ -8858,61 +5935,50 @@ class MockBillingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i25.GetCurrentMonthUsageResponse>(
+  ) as _i4.ResponseFuture<_i26.GetCurrentMonthUsageResponse>);
+
+  @override
+  _i4.ResponseFuture<_i26.GetOrgBillingInformationResponse>
+  getOrgBillingInformation(
+    _i26.GetOrgBillingInformationRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #getOrgBillingInformation,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i26.GetOrgBillingInformationResponse>(
+      this,
+      Invocation.method(
+        #getOrgBillingInformation,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i26.GetOrgBillingInformationResponse>(
           this,
           Invocation.method(
-            #getCurrentMonthUsage,
+            #getOrgBillingInformation,
             [request],
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i25.GetCurrentMonthUsageResponse>);
+  ) as _i4.ResponseFuture<_i26.GetOrgBillingInformationResponse>);
 
   @override
-  _i4.ResponseFuture<_i25.GetOrgBillingInformationResponse>
-      getOrgBillingInformation(
-    _i25.GetOrgBillingInformationRequest? request, {
+  _i4.ResponseFuture<_i26.GetInvoicesSummaryResponse> getInvoicesSummary(
+    _i26.GetInvoicesSummaryRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #getOrgBillingInformation,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i25.GetOrgBillingInformationResponse>(
-              this,
-              Invocation.method(
-                #getOrgBillingInformation,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i25.GetOrgBillingInformationResponse>(
-              this,
-              Invocation.method(
-                #getOrgBillingInformation,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i25.GetOrgBillingInformationResponse>);
-
-  @override
-  _i4.ResponseFuture<_i25.GetInvoicesSummaryResponse> getInvoicesSummary(
-    _i25.GetInvoicesSummaryRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getInvoicesSummary,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i25.GetInvoicesSummaryResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getInvoicesSummary, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i26.GetInvoicesSummaryResponse>(
+      this,
+      Invocation.method(#getInvoicesSummary, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i26.GetInvoicesSummaryResponse>(
           this,
           Invocation.method(
             #getInvoicesSummary,
@@ -8920,125 +5986,98 @@ class MockBillingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i25.GetInvoicesSummaryResponse>(
+  ) as _i4.ResponseFuture<_i26.GetInvoicesSummaryResponse>);
+
+  @override
+  _i4.ResponseStream<_i26.GetInvoicePdfResponse> getInvoicePdf(
+    _i26.GetInvoicePdfRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(#getInvoicePdf, [request], {#options: options}),
+    returnValue: _FakeResponseStream_3<_i26.GetInvoicePdfResponse>(
+      this,
+      Invocation.method(#getInvoicePdf, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseStream_3<_i26.GetInvoicePdfResponse>(
+          this,
+          Invocation.method(#getInvoicePdf, [request], {#options: options}),
+        ),
+  ) as _i4.ResponseStream<_i26.GetInvoicePdfResponse>);
+
+  @override
+  _i4.ResponseFuture<_i26.SendPaymentRequiredEmailResponse>
+  sendPaymentRequiredEmail(
+    _i26.SendPaymentRequiredEmailRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #sendPaymentRequiredEmail,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i26.SendPaymentRequiredEmailResponse>(
+      this,
+      Invocation.method(
+        #sendPaymentRequiredEmail,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i26.SendPaymentRequiredEmailResponse>(
           this,
           Invocation.method(
-            #getInvoicesSummary,
+            #sendPaymentRequiredEmail,
             [request],
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i25.GetInvoicesSummaryResponse>);
+  ) as _i4.ResponseFuture<_i26.SendPaymentRequiredEmailResponse>);
 
   @override
-  _i4.ResponseStream<_i25.GetInvoicePdfResponse> getInvoicePdf(
-    _i25.GetInvoicePdfRequest? request, {
+  _i4.ResponseFuture<_i26.GetAvailableBillingTiersResponse>
+  getAvailableBillingTiers(
+    _i26.GetAvailableBillingTiersRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getInvoicePdf,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<_i25.GetInvoicePdfResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #getAvailableBillingTiers,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i26.GetAvailableBillingTiersResponse>(
+      this,
+      Invocation.method(
+        #getAvailableBillingTiers,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i26.GetAvailableBillingTiersResponse>(
           this,
           Invocation.method(
-            #getInvoicePdf,
+            #getAvailableBillingTiers,
             [request],
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseStream_3<_i25.GetInvoicePdfResponse>(
-          this,
-          Invocation.method(
-            #getInvoicePdf,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<_i25.GetInvoicePdfResponse>);
+  ) as _i4.ResponseFuture<_i26.GetAvailableBillingTiersResponse>);
 
   @override
-  _i4.ResponseFuture<_i25.SendPaymentRequiredEmailResponse>
-      sendPaymentRequiredEmail(
-    _i25.SendPaymentRequiredEmailRequest? request, {
+  _i4.ResponseFuture<_i26.UpdateOrganizationBillingTierResponse>
+  updateOrganizationBillingTier(
+    _i26.UpdateOrganizationBillingTierRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #sendPaymentRequiredEmail,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i25.SendPaymentRequiredEmailResponse>(
-              this,
-              Invocation.method(
-                #sendPaymentRequiredEmail,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i25.SendPaymentRequiredEmailResponse>(
-              this,
-              Invocation.method(
-                #sendPaymentRequiredEmail,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i25.SendPaymentRequiredEmailResponse>);
-
-  @override
-  _i4.ResponseFuture<_i25.GetAvailableBillingTiersResponse>
-      getAvailableBillingTiers(
-    _i25.GetAvailableBillingTiersRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #getAvailableBillingTiers,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i25.GetAvailableBillingTiersResponse>(
-              this,
-              Invocation.method(
-                #getAvailableBillingTiers,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i25.GetAvailableBillingTiersResponse>(
-              this,
-              Invocation.method(
-                #getAvailableBillingTiers,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i25.GetAvailableBillingTiersResponse>);
-
-  @override
-  _i4.ResponseFuture<
-      _i25.UpdateOrganizationBillingTierResponse> updateOrganizationBillingTier(
-    _i25.UpdateOrganizationBillingTierRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #updateOrganizationBillingTier,
-          [request],
-          {#options: options},
-        ),
-        returnValue:
-            _FakeResponseFuture_2<_i25.UpdateOrganizationBillingTierResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #updateOrganizationBillingTier,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i26.UpdateOrganizationBillingTierResponse>(
           this,
           Invocation.method(
             #updateOrganizationBillingTier,
@@ -9046,8 +6085,8 @@ class MockBillingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i25.UpdateOrganizationBillingTierResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i26.UpdateOrganizationBillingTierResponse>(
           this,
           Invocation.method(
             #updateOrganizationBillingTier,
@@ -9055,23 +6094,21 @@ class MockBillingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i25.UpdateOrganizationBillingTierResponse>);
+  ) as _i4.ResponseFuture<_i26.UpdateOrganizationBillingTierResponse>);
 
   @override
-  _i4.ResponseFuture<
-      _i25
-      .GetLocationBillingOrganizationResponse> getLocationBillingOrganization(
-    _i25.GetLocationBillingOrganizationRequest? request, {
+  _i4.ResponseFuture<_i26.GetLocationBillingOrganizationResponse>
+  getLocationBillingOrganization(
+    _i26.GetLocationBillingOrganizationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getLocationBillingOrganization,
-          [request],
-          {#options: options},
-        ),
-        returnValue:
-            _FakeResponseFuture_2<_i25.GetLocationBillingOrganizationResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #getLocationBillingOrganization,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i26.GetLocationBillingOrganizationResponse>(
           this,
           Invocation.method(
             #getLocationBillingOrganization,
@@ -9079,8 +6116,8 @@ class MockBillingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i25.GetLocationBillingOrganizationResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i26.GetLocationBillingOrganizationResponse>(
           this,
           Invocation.method(
             #getLocationBillingOrganization,
@@ -9088,53 +6125,51 @@ class MockBillingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i25.GetLocationBillingOrganizationResponse>);
+  ) as _i4.ResponseFuture<_i26.GetLocationBillingOrganizationResponse>);
 
   @override
-  _i4.ResponseFuture<_i25.UpdateLocationBillingOrganizationResponse>
-      updateLocationBillingOrganization(
-    _i25.UpdateLocationBillingOrganizationRequest? request, {
+  _i4.ResponseFuture<_i26.UpdateLocationBillingOrganizationResponse>
+  updateLocationBillingOrganization(
+    _i26.UpdateLocationBillingOrganizationRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #updateLocationBillingOrganization,
-              [request],
-              {#options: options},
-            ),
-            returnValue: _FakeResponseFuture_2<
-                _i25.UpdateLocationBillingOrganizationResponse>(
-              this,
-              Invocation.method(
-                #updateLocationBillingOrganization,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub: _FakeResponseFuture_2<
-                _i25.UpdateLocationBillingOrganizationResponse>(
-              this,
-              Invocation.method(
-                #updateLocationBillingOrganization,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4
-              .ResponseFuture<_i25.UpdateLocationBillingOrganizationResponse>);
-
-  @override
-  _i4.ResponseFuture<_i25.ChargeOrganizationResponse> chargeOrganization(
-    _i25.ChargeOrganizationRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #chargeOrganization,
-          [request],
-          {#options: options},
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #updateLocationBillingOrganization,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i26.UpdateLocationBillingOrganizationResponse>(
+          this,
+          Invocation.method(
+            #updateLocationBillingOrganization,
+            [request],
+            {#options: options},
+          ),
         ),
-        returnValue: _FakeResponseFuture_2<_i25.ChargeOrganizationResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i26.UpdateLocationBillingOrganizationResponse>(
+          this,
+          Invocation.method(
+            #updateLocationBillingOrganization,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i26.UpdateLocationBillingOrganizationResponse>);
+
+  @override
+  _i4.ResponseFuture<_i26.ChargeOrganizationResponse> chargeOrganization(
+    _i26.ChargeOrganizationRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(#chargeOrganization, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i26.ChargeOrganizationResponse>(
+      this,
+      Invocation.method(#chargeOrganization, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i26.ChargeOrganizationResponse>(
           this,
           Invocation.method(
             #chargeOrganization,
@@ -9142,369 +6177,256 @@ class MockBillingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i25.ChargeOrganizationResponse>(
+  ) as _i4.ResponseFuture<_i26.ChargeOrganizationResponse>);
+
+  @override
+  _i4.ResponseFuture<_i26.CreateInvoiceAndChargeImmediatelyResponse>
+  createInvoiceAndChargeImmediately(
+    _i26.CreateInvoiceAndChargeImmediatelyRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #createInvoiceAndChargeImmediately,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i26.CreateInvoiceAndChargeImmediatelyResponse>(
           this,
           Invocation.method(
-            #chargeOrganization,
+            #createInvoiceAndChargeImmediately,
             [request],
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i25.ChargeOrganizationResponse>);
-
-  @override
-  _i4.ResponseFuture<_i25.CreateInvoiceAndChargeImmediatelyResponse>
-      createInvoiceAndChargeImmediately(
-    _i25.CreateInvoiceAndChargeImmediatelyRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #createInvoiceAndChargeImmediately,
-              [request],
-              {#options: options},
-            ),
-            returnValue: _FakeResponseFuture_2<
-                _i25.CreateInvoiceAndChargeImmediatelyResponse>(
-              this,
-              Invocation.method(
-                #createInvoiceAndChargeImmediately,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub: _FakeResponseFuture_2<
-                _i25.CreateInvoiceAndChargeImmediatelyResponse>(
-              this,
-              Invocation.method(
-                #createInvoiceAndChargeImmediately,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4
-              .ResponseFuture<_i25.CreateInvoiceAndChargeImmediatelyResponse>);
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i26.CreateInvoiceAndChargeImmediatelyResponse>(
+          this,
+          Invocation.method(
+            #createInvoiceAndChargeImmediately,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i26.CreateInvoiceAndChargeImmediatelyResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [MLTrainingServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockMLTrainingServiceClient extends _i1.Mock
-    implements _i26.MLTrainingServiceClient {
+    implements _i27.MLTrainingServiceClient {
   @override
-  _i4.ResponseFuture<_i27.SubmitTrainingJobResponse> submitTrainingJob(
-    _i27.SubmitTrainingJobRequest? request, {
+  _i4.ResponseFuture<_i28.SubmitTrainingJobResponse> submitTrainingJob(
+    _i28.SubmitTrainingJobRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #submitTrainingJob,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i27.SubmitTrainingJobResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#submitTrainingJob, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i28.SubmitTrainingJobResponse>(
+      this,
+      Invocation.method(#submitTrainingJob, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i28.SubmitTrainingJobResponse>(
           this,
-          Invocation.method(
-            #submitTrainingJob,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#submitTrainingJob, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i27.SubmitTrainingJobResponse>(
-          this,
-          Invocation.method(
-            #submitTrainingJob,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i27.SubmitTrainingJobResponse>);
+  ) as _i4.ResponseFuture<_i28.SubmitTrainingJobResponse>);
 
   @override
-  _i4.ResponseFuture<_i27.SubmitCustomTrainingJobResponse>
-      submitCustomTrainingJob(
-    _i27.SubmitCustomTrainingJobRequest? request, {
+  _i4.ResponseFuture<_i28.SubmitCustomTrainingJobResponse>
+  submitCustomTrainingJob(
+    _i28.SubmitCustomTrainingJobRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #submitCustomTrainingJob,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i27.SubmitCustomTrainingJobResponse>(
-              this,
-              Invocation.method(
-                #submitCustomTrainingJob,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i27.SubmitCustomTrainingJobResponse>(
-              this,
-              Invocation.method(
-                #submitCustomTrainingJob,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i27.SubmitCustomTrainingJobResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#submitCustomTrainingJob, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i28.SubmitCustomTrainingJobResponse>(
+      this,
+      Invocation.method(
+        #submitCustomTrainingJob,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i28.SubmitCustomTrainingJobResponse>(
+          this,
+          Invocation.method(
+            #submitCustomTrainingJob,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i28.SubmitCustomTrainingJobResponse>);
 
   @override
-  _i4.ResponseFuture<_i27.GetTrainingJobResponse> getTrainingJob(
-    _i27.GetTrainingJobRequest? request, {
+  _i4.ResponseFuture<_i28.GetTrainingJobResponse> getTrainingJob(
+    _i28.GetTrainingJobRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getTrainingJob,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i27.GetTrainingJobResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getTrainingJob, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i28.GetTrainingJobResponse>(
+      this,
+      Invocation.method(#getTrainingJob, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i28.GetTrainingJobResponse>(
           this,
-          Invocation.method(
-            #getTrainingJob,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#getTrainingJob, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i27.GetTrainingJobResponse>(
-          this,
-          Invocation.method(
-            #getTrainingJob,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i27.GetTrainingJobResponse>);
+  ) as _i4.ResponseFuture<_i28.GetTrainingJobResponse>);
 
   @override
-  _i4.ResponseFuture<_i27.ListTrainingJobsResponse> listTrainingJobs(
-    _i27.ListTrainingJobsRequest? request, {
+  _i4.ResponseFuture<_i28.ListTrainingJobsResponse> listTrainingJobs(
+    _i28.ListTrainingJobsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listTrainingJobs,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i27.ListTrainingJobsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listTrainingJobs, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i28.ListTrainingJobsResponse>(
+      this,
+      Invocation.method(#listTrainingJobs, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i28.ListTrainingJobsResponse>(
           this,
-          Invocation.method(
-            #listTrainingJobs,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listTrainingJobs, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i27.ListTrainingJobsResponse>(
-          this,
-          Invocation.method(
-            #listTrainingJobs,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i27.ListTrainingJobsResponse>);
+  ) as _i4.ResponseFuture<_i28.ListTrainingJobsResponse>);
 
   @override
-  _i4.ResponseFuture<_i27.CancelTrainingJobResponse> cancelTrainingJob(
-    _i27.CancelTrainingJobRequest? request, {
+  _i4.ResponseFuture<_i28.CancelTrainingJobResponse> cancelTrainingJob(
+    _i28.CancelTrainingJobRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #cancelTrainingJob,
-          [request],
-          {#options: options},
+  }) => (super.noSuchMethod(
+    Invocation.method(#cancelTrainingJob, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i28.CancelTrainingJobResponse>(
+      this,
+      Invocation.method(#cancelTrainingJob, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i28.CancelTrainingJobResponse>(
+          this,
+          Invocation.method(#cancelTrainingJob, [request], {#options: options}),
         ),
-        returnValue: _FakeResponseFuture_2<_i27.CancelTrainingJobResponse>(
+  ) as _i4.ResponseFuture<_i28.CancelTrainingJobResponse>);
+
+  @override
+  _i4.ResponseFuture<_i28.DeleteCompletedTrainingJobResponse>
+  deleteCompletedTrainingJob(
+    _i28.DeleteCompletedTrainingJobRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #deleteCompletedTrainingJob,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i28.DeleteCompletedTrainingJobResponse>(
+      this,
+      Invocation.method(
+        #deleteCompletedTrainingJob,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i28.DeleteCompletedTrainingJobResponse>(
           this,
           Invocation.method(
-            #cancelTrainingJob,
+            #deleteCompletedTrainingJob,
             [request],
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i27.CancelTrainingJobResponse>(
-          this,
-          Invocation.method(
-            #cancelTrainingJob,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i27.CancelTrainingJobResponse>);
+  ) as _i4.ResponseFuture<_i28.DeleteCompletedTrainingJobResponse>);
 
   @override
-  _i4.ResponseFuture<_i27.DeleteCompletedTrainingJobResponse>
-      deleteCompletedTrainingJob(
-    _i27.DeleteCompletedTrainingJobRequest? request, {
+  _i4.ResponseFuture<_i28.GetTrainingJobLogsResponse> getTrainingJobLogs(
+    _i28.GetTrainingJobLogsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #deleteCompletedTrainingJob,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i27.DeleteCompletedTrainingJobResponse>(
-              this,
-              Invocation.method(
-                #deleteCompletedTrainingJob,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i27.DeleteCompletedTrainingJobResponse>(
-              this,
-              Invocation.method(
-                #deleteCompletedTrainingJob,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i27.DeleteCompletedTrainingJobResponse>);
-
-  @override
-  _i4.ResponseFuture<_i27.GetTrainingJobLogsResponse> getTrainingJobLogs(
-    _i27.GetTrainingJobLogsRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getTrainingJobLogs,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i27.GetTrainingJobLogsResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#getTrainingJobLogs, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i28.GetTrainingJobLogsResponse>(
+      this,
+      Invocation.method(#getTrainingJobLogs, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i28.GetTrainingJobLogsResponse>(
           this,
           Invocation.method(
             #getTrainingJobLogs,
@@ -9512,124 +6434,80 @@ class MockMLTrainingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i27.GetTrainingJobLogsResponse>(
-          this,
-          Invocation.method(
-            #getTrainingJobLogs,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i27.GetTrainingJobLogsResponse>);
+  ) as _i4.ResponseFuture<_i28.GetTrainingJobLogsResponse>);
 
   @override
-  _i4.ResponseFuture<_i27.ListSupportedContainersResponse>
-      listSupportedContainers(
-    _i27.ListSupportedContainersRequest? request, {
+  _i4.ResponseFuture<_i28.ListSupportedContainersResponse>
+  listSupportedContainers(
+    _i28.ListSupportedContainersRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #listSupportedContainers,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i27.ListSupportedContainersResponse>(
-              this,
-              Invocation.method(
-                #listSupportedContainers,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i27.ListSupportedContainersResponse>(
-              this,
-              Invocation.method(
-                #listSupportedContainers,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i27.ListSupportedContainersResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#listSupportedContainers, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i28.ListSupportedContainersResponse>(
+      this,
+      Invocation.method(
+        #listSupportedContainers,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i28.ListSupportedContainersResponse>(
+          this,
+          Invocation.method(
+            #listSupportedContainers,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i28.ListSupportedContainersResponse>);
 
   @override
-  _i4.ResponseFuture<_i27.ListContainersResponse> listContainers(
-    _i27.ListContainersRequest? request, {
+  _i4.ResponseFuture<_i28.ListContainersResponse> listContainers(
+    _i28.ListContainersRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listContainers,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i27.ListContainersResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#listContainers, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i28.ListContainersResponse>(
+      this,
+      Invocation.method(#listContainers, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i28.ListContainersResponse>(
           this,
-          Invocation.method(
-            #listContainers,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#listContainers, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i27.ListContainersResponse>(
-          this,
-          Invocation.method(
-            #listContainers,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i27.ListContainersResponse>);
+  ) as _i4.ResponseFuture<_i28.ListContainersResponse>);
 
   @override
-  _i4.ResponseFuture<_i27.GetContainerResponse> getContainer(
-    _i27.GetContainerRequest? request, {
+  _i4.ResponseFuture<_i28.GetContainerResponse> getContainer(
+    _i28.GetContainerRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getContainer,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i27.GetContainerResponse>(
-          this,
-          Invocation.method(
-            #getContainer,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i27.GetContainerResponse>(
-          this,
-          Invocation.method(
-            #getContainer,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i27.GetContainerResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getContainer, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i28.GetContainerResponse>(
+      this,
+      Invocation.method(#getContainer, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i28.GetContainerResponse>(
+      this,
+      Invocation.method(#getContainer, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i28.GetContainerResponse>);
 
   @override
-  _i4.ResponseFuture<
-      _i27
-      .RegisterCustomTrainingContainerResponse> registerCustomTrainingContainer(
-    _i27.RegisterCustomTrainingContainerRequest? request, {
+  _i4.ResponseFuture<_i28.RegisterCustomTrainingContainerResponse>
+  registerCustomTrainingContainer(
+    _i28.RegisterCustomTrainingContainerRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #registerCustomTrainingContainer,
-          [request],
-          {#options: options},
-        ),
-        returnValue:
-            _FakeResponseFuture_2<_i27.RegisterCustomTrainingContainerResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #registerCustomTrainingContainer,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i28.RegisterCustomTrainingContainerResponse>(
           this,
           Invocation.method(
             #registerCustomTrainingContainer,
@@ -9637,8 +6515,8 @@ class MockMLTrainingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i27.RegisterCustomTrainingContainerResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i28.RegisterCustomTrainingContainerResponse>(
           this,
           Invocation.method(
             #registerCustomTrainingContainer,
@@ -9646,22 +6524,21 @@ class MockMLTrainingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i27.RegisterCustomTrainingContainerResponse>);
+  ) as _i4.ResponseFuture<_i28.RegisterCustomTrainingContainerResponse>);
 
   @override
-  _i4.ResponseFuture<
-      _i27.DeleteCustomTrainingContainerResponse> deleteCustomTrainingContainer(
-    _i27.DeleteCustomTrainingContainerRequest? request, {
+  _i4.ResponseFuture<_i28.DeleteCustomTrainingContainerResponse>
+  deleteCustomTrainingContainer(
+    _i28.DeleteCustomTrainingContainerRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteCustomTrainingContainer,
-          [request],
-          {#options: options},
-        ),
-        returnValue:
-            _FakeResponseFuture_2<_i27.DeleteCustomTrainingContainerResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #deleteCustomTrainingContainer,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i28.DeleteCustomTrainingContainerResponse>(
           this,
           Invocation.method(
             #deleteCustomTrainingContainer,
@@ -9669,8 +6546,8 @@ class MockMLTrainingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i27.DeleteCustomTrainingContainerResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i28.DeleteCustomTrainingContainerResponse>(
           this,
           Invocation.method(
             #deleteCustomTrainingContainer,
@@ -9678,235 +6555,153 @@ class MockMLTrainingServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i27.DeleteCustomTrainingContainerResponse>);
+  ) as _i4.ResponseFuture<_i28.DeleteCustomTrainingContainerResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [DatasetServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockDatasetServiceClient extends _i1.Mock
-    implements _i28.DatasetServiceClient {
+    implements _i29.DatasetServiceClient {
   @override
-  _i4.ResponseFuture<_i29.CreateDatasetResponse> createDataset(
-    _i29.CreateDatasetRequest? request, {
+  _i4.ResponseFuture<_i30.CreateDatasetResponse> createDataset(
+    _i30.CreateDatasetRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #createDataset,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i29.CreateDatasetResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#createDataset, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i30.CreateDatasetResponse>(
+      this,
+      Invocation.method(#createDataset, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i30.CreateDatasetResponse>(
           this,
-          Invocation.method(
-            #createDataset,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#createDataset, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i29.CreateDatasetResponse>(
-          this,
-          Invocation.method(
-            #createDataset,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i29.CreateDatasetResponse>);
+  ) as _i4.ResponseFuture<_i30.CreateDatasetResponse>);
 
   @override
-  _i4.ResponseFuture<_i29.DeleteDatasetResponse> deleteDataset(
-    _i29.DeleteDatasetRequest? request, {
+  _i4.ResponseFuture<_i30.DeleteDatasetResponse> deleteDataset(
+    _i30.DeleteDatasetRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #deleteDataset,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i29.DeleteDatasetResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#deleteDataset, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i30.DeleteDatasetResponse>(
+      this,
+      Invocation.method(#deleteDataset, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i30.DeleteDatasetResponse>(
           this,
-          Invocation.method(
-            #deleteDataset,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#deleteDataset, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i29.DeleteDatasetResponse>(
-          this,
-          Invocation.method(
-            #deleteDataset,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i29.DeleteDatasetResponse>);
+  ) as _i4.ResponseFuture<_i30.DeleteDatasetResponse>);
 
   @override
-  _i4.ResponseFuture<_i29.RenameDatasetResponse> renameDataset(
-    _i29.RenameDatasetRequest? request, {
+  _i4.ResponseFuture<_i30.RenameDatasetResponse> renameDataset(
+    _i30.RenameDatasetRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #renameDataset,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i29.RenameDatasetResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#renameDataset, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i30.RenameDatasetResponse>(
+      this,
+      Invocation.method(#renameDataset, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i30.RenameDatasetResponse>(
           this,
-          Invocation.method(
-            #renameDataset,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#renameDataset, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i29.RenameDatasetResponse>(
-          this,
-          Invocation.method(
-            #renameDataset,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i29.RenameDatasetResponse>);
+  ) as _i4.ResponseFuture<_i30.RenameDatasetResponse>);
 
   @override
-  _i4.ResponseFuture<
-      _i29.ListDatasetsByOrganizationIDResponse> listDatasetsByOrganizationID(
-    _i29.ListDatasetsByOrganizationIDRequest? request, {
+  _i4.ResponseFuture<_i30.ListDatasetsByOrganizationIDResponse>
+  listDatasetsByOrganizationID(
+    _i30.ListDatasetsByOrganizationIDRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listDatasetsByOrganizationID,
-          [request],
-          {#options: options},
-        ),
-        returnValue:
-            _FakeResponseFuture_2<_i29.ListDatasetsByOrganizationIDResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #listDatasetsByOrganizationID,
+      [request],
+      {#options: options},
+    ),
+    returnValue:
+        _FakeResponseFuture_2<_i30.ListDatasetsByOrganizationIDResponse>(
           this,
           Invocation.method(
             #listDatasetsByOrganizationID,
@@ -9914,8 +6709,8 @@ class MockDatasetServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i29.ListDatasetsByOrganizationIDResponse>(
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i30.ListDatasetsByOrganizationIDResponse>(
           this,
           Invocation.method(
             #listDatasetsByOrganizationID,
@@ -9923,1098 +6718,705 @@ class MockDatasetServiceClient extends _i1.Mock
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i29.ListDatasetsByOrganizationIDResponse>);
+  ) as _i4.ResponseFuture<_i30.ListDatasetsByOrganizationIDResponse>);
 
   @override
-  _i4.ResponseFuture<_i29.ListDatasetsByIDsResponse> listDatasetsByIDs(
-    _i29.ListDatasetsByIDsRequest? request, {
+  _i4.ResponseFuture<_i30.ListDatasetsByIDsResponse> listDatasetsByIDs(
+    _i30.ListDatasetsByIDsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #listDatasetsByIDs,
-          [request],
-          {#options: options},
+  }) => (super.noSuchMethod(
+    Invocation.method(#listDatasetsByIDs, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i30.ListDatasetsByIDsResponse>(
+      this,
+      Invocation.method(#listDatasetsByIDs, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i30.ListDatasetsByIDsResponse>(
+          this,
+          Invocation.method(#listDatasetsByIDs, [request], {#options: options}),
         ),
-        returnValue: _FakeResponseFuture_2<_i29.ListDatasetsByIDsResponse>(
+  ) as _i4.ResponseFuture<_i30.ListDatasetsByIDsResponse>);
+
+  @override
+  _i4.ResponseFuture<_i30.MergeDatasetsResponse> mergeDatasets(
+    _i30.MergeDatasetsRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(#mergeDatasets, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i30.MergeDatasetsResponse>(
+      this,
+      Invocation.method(#mergeDatasets, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i30.MergeDatasetsResponse>(
+          this,
+          Invocation.method(#mergeDatasets, [request], {#options: options}),
+        ),
+  ) as _i4.ResponseFuture<_i30.MergeDatasetsResponse>);
+
+  @override
+  _i4.ResponseFuture<_i30.StartSequenceDatasetExportResponse>
+  startSequenceDatasetExport(
+    _i30.StartSequenceDatasetExportRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #startSequenceDatasetExport,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i30.StartSequenceDatasetExportResponse>(
+      this,
+      Invocation.method(
+        #startSequenceDatasetExport,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i30.StartSequenceDatasetExportResponse>(
           this,
           Invocation.method(
-            #listDatasetsByIDs,
+            #startSequenceDatasetExport,
             [request],
             {#options: options},
           ),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i29.ListDatasetsByIDsResponse>(
+  ) as _i4.ResponseFuture<_i30.StartSequenceDatasetExportResponse>);
+
+  @override
+  _i4.ResponseFuture<_i30.GetSequenceDatasetExportResponse>
+  getSequenceDatasetExport(
+    _i30.GetSequenceDatasetExportRequest? request, {
+    _i4.CallOptions? options,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #getSequenceDatasetExport,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i30.GetSequenceDatasetExportResponse>(
+      this,
+      Invocation.method(
+        #getSequenceDatasetExport,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i30.GetSequenceDatasetExportResponse>(
           this,
           Invocation.method(
-            #listDatasetsByIDs,
+            #getSequenceDatasetExport,
             [request],
             {#options: options},
           ),
         ),
-      ) as _i4.ResponseFuture<_i29.ListDatasetsByIDsResponse>);
-
-  @override
-  _i4.ResponseFuture<_i29.MergeDatasetsResponse> mergeDatasets(
-    _i29.MergeDatasetsRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #mergeDatasets,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i29.MergeDatasetsResponse>(
-          this,
-          Invocation.method(
-            #mergeDatasets,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i29.MergeDatasetsResponse>(
-          this,
-          Invocation.method(
-            #mergeDatasets,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i29.MergeDatasetsResponse>);
-
-  @override
-  _i4.ResponseFuture<_i29.StartSequenceDatasetExportResponse>
-      startSequenceDatasetExport(
-    _i29.StartSequenceDatasetExportRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #startSequenceDatasetExport,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i29.StartSequenceDatasetExportResponse>(
-              this,
-              Invocation.method(
-                #startSequenceDatasetExport,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i29.StartSequenceDatasetExportResponse>(
-              this,
-              Invocation.method(
-                #startSequenceDatasetExport,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i29.StartSequenceDatasetExportResponse>);
-
-  @override
-  _i4.ResponseFuture<_i29.GetSequenceDatasetExportResponse>
-      getSequenceDatasetExport(
-    _i29.GetSequenceDatasetExportRequest? request, {
-    _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #getSequenceDatasetExport,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i29.GetSequenceDatasetExportResponse>(
-              this,
-              Invocation.method(
-                #getSequenceDatasetExport,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i29.GetSequenceDatasetExportResponse>(
-              this,
-              Invocation.method(
-                #getSequenceDatasetExport,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i29.GetSequenceDatasetExportResponse>);
+  ) as _i4.ResponseFuture<_i30.GetSequenceDatasetExportResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [DataManagerServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockDataManagerServiceClient extends _i1.Mock
-    implements _i30.DataManagerServiceClient {
+    implements _i31.DataManagerServiceClient {
   @override
-  _i4.ResponseFuture<_i31.SyncResponse> sync(
-    _i31.SyncRequest? request, {
+  _i4.ResponseFuture<_i32.SyncResponse> sync(
+    _i32.SyncRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #sync,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i31.SyncResponse>(
-          this,
-          Invocation.method(
-            #sync,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<_i31.SyncResponse>(
-          this,
-          Invocation.method(
-            #sync,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i31.SyncResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#sync, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i32.SyncResponse>(
+      this,
+      Invocation.method(#sync, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i32.SyncResponse>(
+      this,
+      Invocation.method(#sync, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i32.SyncResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.DoCommandResponse> doCommand(
-    _i19.DoCommandRequest? request, {
+  _i4.ResponseFuture<_i20.DoCommandResponse> doCommand(
+    _i20.DoCommandRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #doCommand,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.DoCommandResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#doCommand, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.DoCommandResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.GetStatusResponse> getStatus(
-    _i19.GetStatusRequest? request, {
+  _i4.ResponseFuture<_i20.GetStatusResponse> getStatus(
+    _i20.GetStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.GetStatusResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getStatus, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.GetStatusResponse>);
 
   @override
-  _i4.ResponseFuture<_i31.UploadBinaryDataToDatasetsResponse>
-      uploadBinaryDataToDatasets(
-    _i31.UploadBinaryDataToDatasetsRequest? request, {
+  _i4.ResponseFuture<_i32.UploadBinaryDataToDatasetsResponse>
+  uploadBinaryDataToDatasets(
+    _i32.UploadBinaryDataToDatasetsRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-          (super.noSuchMethod(
-            Invocation.method(
-              #uploadBinaryDataToDatasets,
-              [request],
-              {#options: options},
-            ),
-            returnValue:
-                _FakeResponseFuture_2<_i31.UploadBinaryDataToDatasetsResponse>(
-              this,
-              Invocation.method(
-                #uploadBinaryDataToDatasets,
-                [request],
-                {#options: options},
-              ),
-            ),
-            returnValueForMissingStub:
-                _FakeResponseFuture_2<_i31.UploadBinaryDataToDatasetsResponse>(
-              this,
-              Invocation.method(
-                #uploadBinaryDataToDatasets,
-                [request],
-                {#options: options},
-              ),
-            ),
-          ) as _i4.ResponseFuture<_i31.UploadBinaryDataToDatasetsResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #uploadBinaryDataToDatasets,
+      [request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<_i32.UploadBinaryDataToDatasetsResponse>(
+      this,
+      Invocation.method(
+        #uploadBinaryDataToDatasets,
+        [request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i32.UploadBinaryDataToDatasetsResponse>(
+          this,
+          Invocation.method(
+            #uploadBinaryDataToDatasets,
+            [request],
+            {#options: options},
+          ),
+        ),
+  ) as _i4.ResponseFuture<_i32.UploadBinaryDataToDatasetsResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [DiscoveryServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockDiscoveryServiceClient extends _i1.Mock
-    implements _i32.DiscoveryServiceClient {
+    implements _i33.DiscoveryServiceClient {
   @override
-  _i4.ResponseFuture<_i33.DiscoverResourcesResponse> discoverResources(
-    _i33.DiscoverResourcesRequest? request, {
+  _i4.ResponseFuture<_i34.DiscoverResourcesResponse> discoverResources(
+    _i34.DiscoverResourcesRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #discoverResources,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i33.DiscoverResourcesResponse>(
+  }) => (super.noSuchMethod(
+    Invocation.method(#discoverResources, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i34.DiscoverResourcesResponse>(
+      this,
+      Invocation.method(#discoverResources, [request], {#options: options}),
+    ),
+    returnValueForMissingStub:
+        _FakeResponseFuture_2<_i34.DiscoverResourcesResponse>(
           this,
-          Invocation.method(
-            #discoverResources,
-            [request],
-            {#options: options},
-          ),
+          Invocation.method(#discoverResources, [request], {#options: options}),
         ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i33.DiscoverResourcesResponse>(
-          this,
-          Invocation.method(
-            #discoverResources,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i33.DiscoverResourcesResponse>);
+  ) as _i4.ResponseFuture<_i34.DiscoverResourcesResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.DoCommandResponse> doCommand(
-    _i19.DoCommandRequest? request, {
+  _i4.ResponseFuture<_i20.DoCommandResponse> doCommand(
+    _i20.DoCommandRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #doCommand,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.DoCommandResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#doCommand, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.DoCommandResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.GetStatusResponse> getStatus(
-    _i19.GetStatusRequest? request, {
+  _i4.ResponseFuture<_i20.GetStatusResponse> getStatus(
+    _i20.GetStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.GetStatusResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getStatus, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.GetStatusResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [GenericServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockGenericServiceClient extends _i1.Mock
-    implements _i34.GenericServiceClient {
+    implements _i35.GenericServiceClient {
   @override
-  _i4.ResponseFuture<_i19.DoCommandResponse> doCommand(
-    _i19.DoCommandRequest? request, {
+  _i4.ResponseFuture<_i20.DoCommandResponse> doCommand(
+    _i20.DoCommandRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #doCommand,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.DoCommandResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#doCommand, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.DoCommandResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.GetStatusResponse> getStatus(
-    _i19.GetStatusRequest? request, {
+  _i4.ResponseFuture<_i20.GetStatusResponse> getStatus(
+    _i20.GetStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.GetStatusResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getStatus, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.GetStatusResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
 
 /// A class which mocks [VideoServiceClient].
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockVideoServiceClient extends _i1.Mock
-    implements _i35.VideoServiceClient {
+    implements _i36.VideoServiceClient {
   @override
-  _i4.ResponseStream<_i36.GetVideoResponse> getVideo(
-    _i36.GetVideoRequest? request, {
+  _i4.ResponseStream<_i37.GetVideoResponse> getVideo(
+    _i37.GetVideoRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getVideo,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<_i36.GetVideoResponse>(
-          this,
-          Invocation.method(
-            #getVideo,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<_i36.GetVideoResponse>(
-          this,
-          Invocation.method(
-            #getVideo,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<_i36.GetVideoResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getVideo, [request], {#options: options}),
+    returnValue: _FakeResponseStream_3<_i37.GetVideoResponse>(
+      this,
+      Invocation.method(#getVideo, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<_i37.GetVideoResponse>(
+      this,
+      Invocation.method(#getVideo, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseStream<_i37.GetVideoResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.DoCommandResponse> doCommand(
-    _i19.DoCommandRequest? request, {
+  _i4.ResponseFuture<_i20.DoCommandResponse> doCommand(
+    _i20.DoCommandRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #doCommand,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.DoCommandResponse>(
-          this,
-          Invocation.method(
-            #doCommand,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.DoCommandResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#doCommand, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.DoCommandResponse>(
+      this,
+      Invocation.method(#doCommand, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.DoCommandResponse>);
 
   @override
-  _i4.ResponseFuture<_i19.GetStatusResponse> getStatus(
-    _i19.GetStatusRequest? request, {
+  _i4.ResponseFuture<_i20.GetStatusResponse> getStatus(
+    _i20.GetStatusRequest? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #getStatus,
-          [request],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub:
-            _FakeResponseFuture_2<_i19.GetStatusResponse>(
-          this,
-          Invocation.method(
-            #getStatus,
-            [request],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<_i19.GetStatusResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#getStatus, [request], {#options: options}),
+    returnValue: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<_i20.GetStatusResponse>(
+      this,
+      Invocation.method(#getStatus, [request], {#options: options}),
+    ),
+  ) as _i4.ResponseFuture<_i20.GetStatusResponse>);
 
   @override
   _i3.ClientCall<Q, R> $createCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeClientCall_1<Q, R>(
-          this,
-          Invocation.method(
-            #$createCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i3.ClientCall<Q, R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#$createCall, [method, requests], {#options: options}),
+    returnValue: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+    returnValueForMissingStub: _FakeClientCall_1<Q, R>(
+      this,
+      Invocation.method(#$createCall, [method, requests], {#options: options}),
+    ),
+  ) as _i3.ClientCall<Q, R>);
 
   @override
   _i4.ResponseFuture<R> $createUnaryCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     Q? request, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createUnaryCall,
-          [
-            method,
-            request,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseFuture_2<R>(
-          this,
-          Invocation.method(
-            #$createUnaryCall,
-            [
-              method,
-              request,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseFuture<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createUnaryCall,
+      [method, request],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseFuture_2<R>(
+      this,
+      Invocation.method(
+        #$createUnaryCall,
+        [method, request],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseFuture<R>);
 
   @override
   _i4.ResponseStream<R> $createStreamingCall<Q, R>(
     _i4.ClientMethod<Q, R>? method,
     _i6.Stream<Q>? requests, {
     _i4.CallOptions? options,
-  }) =>
-      (super.noSuchMethod(
-        Invocation.method(
-          #$createStreamingCall,
-          [
-            method,
-            requests,
-          ],
-          {#options: options},
-        ),
-        returnValue: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-        returnValueForMissingStub: _FakeResponseStream_3<R>(
-          this,
-          Invocation.method(
-            #$createStreamingCall,
-            [
-              method,
-              requests,
-            ],
-            {#options: options},
-          ),
-        ),
-      ) as _i4.ResponseStream<R>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #$createStreamingCall,
+      [method, requests],
+      {#options: options},
+    ),
+    returnValue: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+    returnValueForMissingStub: _FakeResponseStream_3<R>(
+      this,
+      Invocation.method(
+        #$createStreamingCall,
+        [method, requests],
+        {#options: options},
+      ),
+    ),
+  ) as _i4.ResponseStream<R>);
 }
