@@ -1,11 +1,13 @@
 # Changelog
 
-## [v0.25.0](https://github.com/viamrobotics/viam-flutter-sdk/tree/v0.25.0) (2026-11-25)
+## [v0.25.1](https://github.com/viamrobotics/viam-flutter-sdk/tree/v0.25.1) (2026-12-07)
 
-[Full Changelog](https://github.com/viamrobotics/viam-flutter-sdk/compare/v0.24.0...v0.25.0)
+[Full Changelog](https://github.com/viamrobotics/viam-flutter-sdk/compare/v0.25.0...v0.25.1)
 
 **Merged pull requests:**
 
+- v0.25.0 [\#594](https://github.com/viamrobotics/viam-flutter-sdk/pull/594) ([github-actions[bot]](https://github.com/apps/github-actions))
+- Automated Protos Update [\#592](https://github.com/viamrobotics/viam-flutter-sdk/pull/592) ([github-actions[bot]](https://github.com/apps/github-actions))
 - Route WebRTC responses by stream id and reassemble large messages without per-byte copies [\#591](https://github.com/viamrobotics/viam-flutter-sdk/pull/591) ([clintpurser](https://github.com/clintpurser))
 - Add frameSystemConfig and getPose to RobotClient [\#590](https://github.com/viamrobotics/viam-flutter-sdk/pull/590) ([clintpurser](https://github.com/clintpurser))
 - Fix WebRTC client streaming: end of stream and cancel [\#588](https://github.com/viamrobotics/viam-flutter-sdk/pull/588) ([clintpurser](https://github.com/clintpurser))
@@ -265,6 +267,10 @@
 - \[RSDK-7568\] Add get properties to vision [\#285](https://github.com/viamrobotics/viam-flutter-sdk/pull/285) ([njooma](https://github.com/njooma))
 - Improved error handling in sessions [\#284](https://github.com/viamrobotics/viam-flutter-sdk/pull/284) ([njooma](https://github.com/njooma))
 - Automated Protos Update [\#282](https://github.com/viamrobotics/viam-flutter-sdk/pull/282) ([github-actions[bot]](https://github.com/apps/github-actions))
+
+## [v0.25.0](https://github.com/viamrobotics/viam-flutter-sdk/tree/v0.25.0) (2026-11-25)
+
+[Full Changelog](https://github.com/viamrobotics/viam-flutter-sdk/compare/v0.24.0...v0.25.0)
 
 ## [v0.24.0](https://github.com/viamrobotics/viam-flutter-sdk/tree/v0.24.0) (2026-11-04)
 
