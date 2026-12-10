@@ -75,6 +75,14 @@ class FakeAudioIn extends AudioIn {
     this.extra = extra;
     return geometries;
   }
+
+  Map<String, Mesh> models = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return models;
+  }
 }
 
 void main() {
@@ -145,6 +153,11 @@ void main() {
     test('getGeometries', () async {
       final result = await audioIn.getGeometries();
       expect(result, audioIn.geometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await audioIn.get3DModels();
+      expect(result, audioIn.models);
     });
   });
 
@@ -256,6 +269,12 @@ void main() {
         final response = await client.getGeometries(GetGeometriesRequest()..name = name);
         expect(response.geometries, audioIn.geometries);
       });
+
+      test('get3DModels', () async {
+        final client = AudioInServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, audioIn.models);
+      });
     });
 
     group('AudioIn Client Tests', () {
@@ -325,6 +344,12 @@ void main() {
         final client = AudioInClient(name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, audioIn.geometries);
+      });
+
+      test('get3DModels', () async {
+        final client = AudioInClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, audioIn.models);
       });
     });
   });

@@ -53,6 +53,13 @@ class CameraService extends CameraServiceBase {
   }
 
   @override
+  Future<proto.Get3DModelsResponse> get3DModels(ServiceCall call, proto.Get3DModelsRequest request) async {
+    final camera = _fromManager(request.name);
+    final models = await camera.get3DModels(extra: request.extra.toMap());
+    return proto.Get3DModelsResponse()..models.addAll(models);
+  }
+
+  @override
   Future<GetImagesResponse> getImages(ServiceCall call, GetImagesRequest request) async {
     final camera = _fromManager(request.name);
     final result = await camera.getImages(filterSourceNames: request.filterSourceNames, extra: request.extra.toMap());

@@ -36,6 +36,13 @@ class GripperService extends GripperServiceBase {
   }
 
   @override
+  Future<Get3DModelsResponse> get3DModels(ServiceCall call, Get3DModelsRequest request) async {
+    final gripper = _fromManager(request.name);
+    final models = await gripper.get3DModels(extra: request.extra.toMap());
+    return Get3DModelsResponse()..models.addAll(models);
+  }
+
+  @override
   Future<GetCurrentInputsResponse> getCurrentInputs(ServiceCall call, GetCurrentInputsRequest request) async {
     final gripper = _fromManager(request.name);
     final values = await gripper.getCurrentInputs(extra: request.extra.toMap());

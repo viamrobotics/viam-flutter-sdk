@@ -64,6 +64,14 @@ class FakeEncoder extends Encoder {
     this.extra = extra;
     return gantryGeometries;
   }
+
+  Map<String, common_pb.Mesh> encoderModels = {'model1': common_pb.Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, common_pb.Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return encoderModels;
+  }
 }
 
 void main() {
@@ -114,6 +122,11 @@ void main() {
     test('getGeometries', () async {
       final result = await encoder.getGeometries();
       expect(result, encoder.gantryGeometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await encoder.get3DModels();
+      expect(result, encoder.encoderModels);
     });
 
     test('extra', () async {
@@ -214,6 +227,12 @@ void main() {
         final response = await client.getGeometries(common_pb.GetGeometriesRequest()..name = name);
         expect(response.geometries, encoder.gantryGeometries);
       });
+
+      test('get3DModels', () async {
+        final client = EncoderServiceClient(channel);
+        final response = await client.get3DModels(common_pb.Get3DModelsRequest()..name = name);
+        expect(response.models, encoder.encoderModels);
+      });
     });
     group('Encoder Client Tests', () {
       test('resetPosition', () async {
@@ -268,6 +287,12 @@ void main() {
         final client = EncoderClient(name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, encoder.gantryGeometries);
+      });
+
+      test('get3DModels', () async {
+        final client = EncoderClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, encoder.encoderModels);
       });
     });
   });

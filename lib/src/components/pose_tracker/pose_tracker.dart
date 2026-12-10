@@ -30,6 +30,13 @@ abstract class PoseTracker extends Resource {
   /// ```
   Future<List<common_pb.Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [PoseTracker]
+  ///
+  /// ```
+  /// final models = await myPoseTracker.get3DModels();
+  /// ```
+  Future<Map<String, common_pb.Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [common_pb.ResourceName] for this [PoseTracker] with the given [name]
   ///
   /// ```

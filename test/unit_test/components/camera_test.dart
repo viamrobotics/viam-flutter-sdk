@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:grpc/grpc.dart';
 import 'package:viam_sdk/src/components/camera/service.dart';
-import 'package:viam_sdk/src/gen/common/v1/common.pb.dart' show Geometry, GetGeometriesRequest, GetStatusRequest;
+import 'package:viam_sdk/src/gen/common/v1/common.pb.dart' show Geometry, Get3DModelsRequest, GetGeometriesRequest, GetStatusRequest, Mesh;
 import 'package:viam_sdk/src/gen/component/camera/v1/camera.pbgrpc.dart';
 import 'package:viam_sdk/src/resource/manager.dart';
 import 'package:viam_sdk/src/utils.dart';
@@ -70,6 +70,14 @@ class FakeCamera extends Camera {
     this.extra = extra;
     return geometries;
   }
+
+  Map<String, Mesh> models = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return models;
+  }
 }
 
 void main() {
@@ -108,6 +116,11 @@ void main() {
     test('getGeometries', () async {
       final result = await camera.getGeometries();
       expect(result, camera.geometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await camera.get3DModels();
+      expect(result, camera.models);
     });
 
     test('getImages', () async {
@@ -200,6 +213,12 @@ void main() {
         expect(response.geometries, camera.geometries);
       });
 
+      test('get3DModels', () async {
+        final client = CameraServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, camera.models);
+      });
+
       test('getImages', () async {
         final client = CameraServiceClient(channel);
 
@@ -278,6 +297,12 @@ void main() {
         final client = CameraClient(name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, camera.geometries);
+      });
+
+      test('get3DModels', () async {
+        final client = CameraClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, camera.models);
       });
 
       test('getImages', () async {

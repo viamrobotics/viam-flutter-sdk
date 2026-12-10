@@ -31,6 +31,13 @@ class FakeGeneric extends Generic {
   Future<List<Geometry>> getGeometries({Map<String, dynamic>? extra}) async {
     return geometries;
   }
+
+  Map<String, Mesh> models = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    return models;
+  }
 }
 
 void main() {
@@ -56,6 +63,11 @@ void main() {
     test('getGeometries', () async {
       final result = await generic.getGeometries();
       expect(result, generic.geometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await generic.get3DModels();
+      expect(result, generic.models);
     });
   });
 
@@ -110,6 +122,12 @@ void main() {
         final response = await client.getGeometries(GetGeometriesRequest()..name = name);
         expect(response.geometries, generic.geometries);
       });
+
+      test('get3DModels', () async {
+        final client = generic_pb.GenericServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, generic.models);
+      });
     });
 
     group('Generic Client Tests', () {
@@ -130,6 +148,12 @@ void main() {
         final client = GenericClient(name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, generic.geometries);
+      });
+
+      test('get3DModels', () async {
+        final client = GenericClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, generic.models);
       });
     });
   });

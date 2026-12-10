@@ -82,6 +82,15 @@ abstract class Gantry extends Resource {
   /// For more information, see [Gantry component](https://docs.viam.com/reference/apis/components/gantry/#getgeometries).
   Future<List<Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [Gantry]
+  ///
+  /// ```
+  /// final models = await myGantry.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [Gantry component](https://docs.viam.com/reference/apis/components/gantry/#get3dmodels).
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [ResourceName] for this [Gantry] with the given [name]
   ///
   /// ```

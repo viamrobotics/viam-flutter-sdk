@@ -154,6 +154,15 @@ abstract class Board extends Resource {
   /// For more information, see [Board component](https://docs.viam.com/reference/apis/components/board/#getgeometries).
   Future<List<common.Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [Board]
+  ///
+  /// ```
+  /// final models = await myBoard.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [Board component](https://docs.viam.com/reference/apis/components/board/#get3dmodels).
+  Future<Map<String, common.Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [ResourceName] for this [Board] with the given [name]
   ///
   /// ```

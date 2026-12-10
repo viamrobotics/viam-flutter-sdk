@@ -122,6 +122,15 @@ abstract class MovementSensor extends Resource {
   /// For more information, see [Movement Sensor component](https://docs.viam.com/reference/apis/components/movement-sensor/#getgeometries).
   Future<List<common_pb.Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [MovementSensor]
+  ///
+  /// ```
+  /// final models = await myMovementSensor.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [Movement Sensor component](https://docs.viam.com/reference/apis/components/movement-sensor/#get3dmodels).
+  Future<Map<String, common_pb.Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [common_pb.ResourceName] for this [MovementSensor] with the given [name]
   ///
   /// ```

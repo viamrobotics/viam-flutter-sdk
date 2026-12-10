@@ -62,6 +62,15 @@ abstract class Encoder extends Resource {
   /// For more information, see [Encoder component](https://docs.viam.com/reference/apis/components/encoder/#getgeometries).
   Future<List<common_pb.Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [Encoder]
+  ///
+  /// ```
+  /// final models = await myEncoder.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [Encoder component](https://docs.viam.com/reference/apis/components/encoder/#get3dmodels).
+  Future<Map<String, common_pb.Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [common_pb.ResourceName] for this [Encoder] with the given [name].
   ///
   /// ```

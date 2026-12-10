@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:grpc/grpc.dart';
 import 'package:viam_sdk/src/components/pose_tracker/service.dart';
-import 'package:viam_sdk/src/gen/common/v1/common.pb.dart' show Geometry, GetGeometriesRequest, GetStatusRequest;
+import 'package:viam_sdk/src/gen/common/v1/common.pb.dart' show Geometry, Get3DModelsRequest, GetGeometriesRequest, GetStatusRequest, Mesh;
 import 'package:viam_sdk/src/gen/component/posetracker/v1/pose_tracker.pbgrpc.dart';
 import 'package:viam_sdk/src/resource/manager.dart';
 import 'package:viam_sdk/src/utils.dart';
@@ -55,6 +55,14 @@ class FakePoseTracker extends PoseTracker {
     return geometries;
   }
 
+  Map<String, Mesh> models = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return models;
+  }
+
   @override
   Future<Map<String, dynamic>> doCommand(Map<String, dynamic>? command) async {
     return {'command': command};
@@ -92,6 +100,11 @@ void main() {
     test('getGeometries', () async {
       final result = await poseTracker.getGeometries();
       expect(result, poseTracker.geometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await poseTracker.get3DModels();
+      expect(result, poseTracker.models);
     });
 
     test('doCommand', () async {
@@ -165,6 +178,12 @@ void main() {
         expect(response.geometries, poseTracker.geometries);
       });
 
+      test('get3DModels', () async {
+        final client = PoseTrackerServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, poseTracker.models);
+      });
+
       test('doCommand', () async {
         final cmd = {'foo': 'bar'};
 
@@ -215,6 +234,12 @@ void main() {
         final client = PoseTrackerClient(name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, poseTracker.geometries);
+      });
+
+      test('get3DModels', () async {
+        final client = PoseTrackerClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, poseTracker.models);
       });
 
       test('doCommand', () async {

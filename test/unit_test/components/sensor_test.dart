@@ -45,6 +45,14 @@ class FakeSensor extends Sensor {
     this.extra = extra;
     return geometries;
   }
+
+  Map<String, Mesh> models = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return models;
+  }
 }
 
 void main() {
@@ -75,6 +83,11 @@ void main() {
     test('getGeometries', () async {
       final result = await sensor.getGeometries();
       expect(result, sensor.geometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await sensor.get3DModels();
+      expect(result, sensor.models);
     });
 
     test('extra', () async {
@@ -143,6 +156,12 @@ void main() {
         expect(response.geometries, sensor.geometries);
       });
 
+      test('get3DModels', () async {
+        final client = SensorServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, sensor.models);
+      });
+
       test('extra', () async {
         expect(sensor.extra, null);
 
@@ -179,6 +198,12 @@ void main() {
         final client = SensorClient(name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, sensor.geometries);
+      });
+
+      test('get3DModels', () async {
+        final client = SensorClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, sensor.models);
       });
 
       test('extra', () async {

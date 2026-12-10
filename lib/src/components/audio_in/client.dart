@@ -32,6 +32,15 @@ class AudioInClient extends AudioIn implements ResourceRPCClient {
   }
 
   @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    final request = Get3DModelsRequest()
+      ..name = name
+      ..extra = extra?.toStruct() ?? Struct();
+    final response = await client.get3DModels(request);
+    return response.models;
+  }
+
+  @override
   Stream<GetAudioResponse> getAudio({
     required String codec,
     double? durationSeconds,

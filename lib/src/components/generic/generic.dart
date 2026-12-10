@@ -18,6 +18,15 @@ abstract class Generic extends Resource {
   /// For more information, see [Generic component](https://docs.viam.com/reference/apis/components/generic/#getgeometries).
   Future<List<Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [Generic]
+  ///
+  /// ```
+  /// final models = await myGeneric.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [Generic component](https://docs.viam.com/reference/apis/components/generic/#get3dmodels).
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [ResourceName] for this [Generic] with the given [name]
   ///
   /// ```

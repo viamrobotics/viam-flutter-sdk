@@ -70,6 +70,14 @@ class FakeAudioOut extends AudioOut {
     this.extra = extra;
     return geometries;
   }
+
+  Map<String, Mesh> models = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return models;
+  }
 }
 
 void main() {
@@ -162,6 +170,11 @@ void main() {
     test('getGeometries', () async {
       final result = await audioOut.getGeometries();
       expect(result, audioOut.geometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await audioOut.get3DModels();
+      expect(result, audioOut.models);
     });
   });
 
@@ -287,6 +300,12 @@ void main() {
         final response = await client.getGeometries(GetGeometriesRequest()..name = name);
         expect(response.geometries, audioOut.geometries);
       });
+
+      test('get3DModels', () async {
+        final client = AudioOutServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, audioOut.models);
+      });
     });
 
     group('AudioOut Client Tests', () {
@@ -362,6 +381,12 @@ void main() {
         final client = AudioOutClient(name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, audioOut.geometries);
+      });
+
+      test('get3DModels', () async {
+        final client = AudioOutClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, audioOut.models);
       });
     });
   });

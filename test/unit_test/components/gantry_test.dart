@@ -93,6 +93,14 @@ class FakeGantry extends Gantry {
     this.extra = extra;
     return gantryGeometries;
   }
+
+  Map<String, Mesh> gantryModels = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return gantryModels;
+  }
 }
 
 void main() {
@@ -180,6 +188,11 @@ void main() {
       expect(geometries[0].box.dimsMm.x, 1);
       expect(geometries[0].box.dimsMm.y, 2);
       expect(geometries[0].box.dimsMm.z, 3);
+    });
+
+    test('get3DModels', () async {
+      final models = await gantry.get3DModels();
+      expect(models, gantry.gantryModels);
     });
   });
 
@@ -325,6 +338,12 @@ void main() {
         expect(response.geometries[0].box.dimsMm.y, 2);
         expect(response.geometries[0].box.dimsMm.z, 3);
       });
+
+      test('get3DModels', () async {
+        final client = GantryServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, gantry.gantryModels);
+      });
     });
     group('Gantry Client Tests', () {
       test('position', () async {
@@ -407,6 +426,12 @@ void main() {
         expect(geometries[0].box.dimsMm.x, 1);
         expect(geometries[0].box.dimsMm.y, 2);
         expect(geometries[0].box.dimsMm.z, 3);
+      });
+
+      test('get3DModels', () async {
+        final client = GantryClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, gantry.gantryModels);
       });
     });
   });

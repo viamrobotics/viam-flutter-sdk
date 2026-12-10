@@ -78,6 +78,13 @@ class BaseService extends BaseServiceBase {
   }
 
   @override
+  Future<common_pb.Get3DModelsResponse> get3DModels(ServiceCall call, common_pb.Get3DModelsRequest request) async {
+    final base = _fromManager(request.name);
+    final models = await base.get3DModels(extra: request.extra.toMap());
+    return common_pb.Get3DModelsResponse()..models.addAll(models);
+  }
+
+  @override
   Future<GetPropertiesResponse> getProperties(ServiceCall call, GetPropertiesRequest request) async {
     final base = _fromManager(request.name);
     final properties = await base.properties(extra: request.extra.toMap());

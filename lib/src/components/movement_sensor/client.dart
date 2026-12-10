@@ -31,6 +31,15 @@ class MovementSensorClient extends MovementSensor with RPCDebugLoggerMixin imple
   }
 
   @override
+  Future<Map<String, common_pb.Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    final request = common_pb.Get3DModelsRequest()
+      ..name = name
+      ..extra = extra?.toStruct() ?? Struct();
+    final response = await client.get3DModels(request, options: callOptions);
+    return response.models;
+  }
+
+  @override
   Future<Map<String, dynamic>> readings({Map<String, dynamic>? extra}) async {
     final request = common_pb.GetReadingsRequest()
       ..name = name

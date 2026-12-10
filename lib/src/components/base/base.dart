@@ -106,6 +106,15 @@ abstract class Base extends Resource {
   /// For more information, see [Base component](https://docs.viam.com/reference/apis/components/base/#getgeometries).
   Future<List<common_pb.Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [Base]
+  ///
+  /// ```
+  /// final models = await myBase.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [Base component](https://docs.viam.com/reference/apis/components/base/#get3dmodels).
+  Future<Map<String, common_pb.Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [common_pb.ResourceName] for this [Base] with the given [name]
   ///
   /// For more information, see [Base component](https://docs.viam.com/reference/apis/components/base/#getresourcename).

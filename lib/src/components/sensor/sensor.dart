@@ -27,6 +27,15 @@ abstract class Sensor extends Resource {
   /// For more information, see [Sensor component](https://docs.viam.com/reference/apis/components/sensor/#getgeometries).
   Future<List<Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [Sensor]
+  ///
+  /// ```
+  /// final models = await mySensor.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [Sensor component](https://docs.viam.com/reference/apis/components/sensor/#get3dmodels).
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [ResourceName] for this [Sensor] with the given [name].
   ///
   /// ```

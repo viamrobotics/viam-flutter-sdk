@@ -54,6 +54,15 @@ abstract class Servo extends Resource {
   /// For more information, see [Servo component](https://docs.viam.com/reference/apis/components/servo/#getgeometries).
   Future<List<Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [Servo]
+  ///
+  /// ```
+  /// final models = await myServo.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [Servo component](https://docs.viam.com/reference/apis/components/servo/#get3dmodels).
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [ResourceName] for this [Servo] with the given [name].
   ///
   /// ```

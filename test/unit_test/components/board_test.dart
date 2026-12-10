@@ -131,6 +131,14 @@ class FakeBoard extends Board {
     this.extra = extra;
     return geometries;
   }
+
+  Map<String, Mesh> models = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return models;
+  }
 }
 
 void main() {
@@ -216,6 +224,11 @@ void main() {
     test('getGeometries', () async {
       final result = await board.getGeometries();
       expect(result, board.geometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await board.get3DModels();
+      expect(result, board.models);
     });
 
     test('extra', () async {
@@ -416,6 +429,12 @@ void main() {
         expect(response.geometries, board.geometries);
       });
 
+      test('get3DModels', () async {
+        final client = BoardServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, board.models);
+      });
+
       test('extra', () async {
         final client = BoardServiceClient(channel);
         expect(board.extra, null);
@@ -531,6 +550,12 @@ void main() {
         final client = BoardClient(name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, board.geometries);
+      });
+
+      test('get3DModels', () async {
+        final client = BoardClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, board.models);
       });
 
       test('extra', () async {

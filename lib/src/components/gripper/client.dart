@@ -31,6 +31,15 @@ class GripperClient extends Gripper with RPCDebugLoggerMixin implements Resource
   }
 
   @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    final request = Get3DModelsRequest()
+      ..name = name
+      ..extra = extra?.toStruct() ?? Struct();
+    final response = await client.get3DModels(request, options: callOptions);
+    return response.models;
+  }
+
+  @override
   Future<void> grab({Map<String, dynamic>? extra}) async {
     final request = GrabRequest()
       ..name = name

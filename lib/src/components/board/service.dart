@@ -102,6 +102,13 @@ class BoardService extends BoardServiceBase {
   }
 
   @override
+  Future<common.Get3DModelsResponse> get3DModels(ServiceCall call, common.Get3DModelsRequest request) async {
+    final board = _fromManager(request.name);
+    final models = await board.get3DModels(extra: request.extra.toMap());
+    return common.Get3DModelsResponse()..models.addAll(models);
+  }
+
+  @override
   Future<WriteAnalogResponse> writeAnalog(ServiceCall call, WriteAnalogRequest request) async {
     final board = _fromManager(request.name);
     await board.writeAnalog(request.pin, request.value, extra: request.extra.toMap());

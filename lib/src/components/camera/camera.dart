@@ -96,6 +96,15 @@ abstract class Camera extends Resource {
   /// For more information, see [Camera component](https://docs.viam.com/reference/apis/components/camera/#getgeometries).
   Future<List<common_pb.Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [Camera]
+  ///
+  /// ```
+  /// final models = await myCamera.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [Camera component](https://docs.viam.com/reference/apis/components/camera/#get3dmodels).
+  Future<Map<String, common_pb.Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [common_pb.ResourceName] for this [Camera] with the given [name]
   ///
   /// ```
