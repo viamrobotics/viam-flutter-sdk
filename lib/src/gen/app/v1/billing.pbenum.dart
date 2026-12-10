@@ -61,6 +61,12 @@ class UsageCostType extends $pb.ProtobufEnum {
   static const UsageCostType USAGE_COST_TYPE_PREMIUM_MODULE = UsageCostType._(27, _omitEnumNames ? '' : 'USAGE_COST_TYPE_PREMIUM_MODULE');
   static const UsageCostType USAGE_COST_TYPE_SIMULATION_COMPUTE = UsageCostType._(28, _omitEnumNames ? '' : 'USAGE_COST_TYPE_SIMULATION_COMPUTE');
   static const UsageCostType USAGE_COST_TYPE_AI_USAGE = UsageCostType._(29, _omitEnumNames ? '' : 'USAGE_COST_TYPE_AI_USAGE');
+  static const UsageCostType USAGE_COST_TYPE_ML_TRAINING_COMPUTE = UsageCostType._(30, _omitEnumNames ? '' : 'USAGE_COST_TYPE_ML_TRAINING_COMPUTE');
+  static const UsageCostType USAGE_COST_TYPE_CUSTOM_ML_TRAINING_COMPUTE = UsageCostType._(31, _omitEnumNames ? '' : 'USAGE_COST_TYPE_CUSTOM_ML_TRAINING_COMPUTE');
+  static const UsageCostType USAGE_COST_TYPE_ML_INFERENCE_COMPUTE = UsageCostType._(32, _omitEnumNames ? '' : 'USAGE_COST_TYPE_ML_INFERENCE_COMPUTE');
+  static const UsageCostType USAGE_COST_TYPE_TABULAR_DATA_QUERY_COMPUTE = UsageCostType._(33, _omitEnumNames ? '' : 'USAGE_COST_TYPE_TABULAR_DATA_QUERY_COMPUTE');
+  static const UsageCostType USAGE_COST_TYPE_VISION_TRAINING_COMPUTE = UsageCostType._(34, _omitEnumNames ? '' : 'USAGE_COST_TYPE_VISION_TRAINING_COMPUTE');
+  static const UsageCostType USAGE_COST_TYPE_POLICY_TRAINING_COMPUTE = UsageCostType._(35, _omitEnumNames ? '' : 'USAGE_COST_TYPE_POLICY_TRAINING_COMPUTE');
 
   static const $core.List<UsageCostType> values = <UsageCostType> [
     USAGE_COST_TYPE_UNSPECIFIED,
@@ -93,6 +99,12 @@ class UsageCostType extends $pb.ProtobufEnum {
     USAGE_COST_TYPE_PREMIUM_MODULE,
     USAGE_COST_TYPE_SIMULATION_COMPUTE,
     USAGE_COST_TYPE_AI_USAGE,
+    USAGE_COST_TYPE_ML_TRAINING_COMPUTE,
+    USAGE_COST_TYPE_CUSTOM_ML_TRAINING_COMPUTE,
+    USAGE_COST_TYPE_ML_INFERENCE_COMPUTE,
+    USAGE_COST_TYPE_TABULAR_DATA_QUERY_COMPUTE,
+    USAGE_COST_TYPE_VISION_TRAINING_COMPUTE,
+    USAGE_COST_TYPE_POLICY_TRAINING_COMPUTE,
   ];
 
   static final $core.Map<$core.int, UsageCostType> _byValue = $pb.ProtobufEnum.initByValue(values);

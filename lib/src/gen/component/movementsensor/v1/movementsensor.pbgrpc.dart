@@ -66,6 +66,10 @@ class MovementSensorServiceClient extends $grpc.Client {
       '/viam.component.movementsensor.v1.MovementSensorService/GetGeometries',
       ($9.GetGeometriesRequest value) => value.writeToBuffer(),
       ($core.List<$core.int> value) => $9.GetGeometriesResponse.fromBuffer(value));
+  static final _$get3DModels = $grpc.ClientMethod<$9.Get3DModelsRequest, $9.Get3DModelsResponse>(
+      '/viam.component.movementsensor.v1.MovementSensorService/Get3DModels',
+      ($9.Get3DModelsRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $9.Get3DModelsResponse.fromBuffer(value));
   static final _$getReadings = $grpc.ClientMethod<$9.GetReadingsRequest, $9.GetReadingsResponse>(
       '/viam.component.movementsensor.v1.MovementSensorService/GetReadings',
       ($9.GetReadingsRequest value) => value.writeToBuffer(),
@@ -119,6 +123,10 @@ class MovementSensorServiceClient extends $grpc.Client {
 
   $grpc.ResponseFuture<$9.GetGeometriesResponse> getGeometries($9.GetGeometriesRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getGeometries, request, options: options);
+  }
+
+  $grpc.ResponseFuture<$9.Get3DModelsResponse> get3DModels($9.Get3DModelsRequest request, {$grpc.CallOptions? options}) {
+    return $createUnaryCall(_$get3DModels, request, options: options);
   }
 
   $grpc.ResponseFuture<$9.GetReadingsResponse> getReadings($9.GetReadingsRequest request, {$grpc.CallOptions? options}) {
@@ -208,6 +216,13 @@ abstract class MovementSensorServiceBase extends $grpc.Service {
         false,
         ($core.List<$core.int> value) => $9.GetGeometriesRequest.fromBuffer(value),
         ($9.GetGeometriesResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$9.Get3DModelsRequest, $9.Get3DModelsResponse>(
+        'Get3DModels',
+        get3DModels_Pre,
+        false,
+        false,
+        ($core.List<$core.int> value) => $9.Get3DModelsRequest.fromBuffer(value),
+        ($9.Get3DModelsResponse value) => value.writeToBuffer()));
     $addMethod($grpc.ServiceMethod<$9.GetReadingsRequest, $9.GetReadingsResponse>(
         'GetReadings',
         getReadings_Pre,
@@ -261,6 +276,10 @@ abstract class MovementSensorServiceBase extends $grpc.Service {
     return getGeometries(call, await request);
   }
 
+  $async.Future<$9.Get3DModelsResponse> get3DModels_Pre($grpc.ServiceCall call, $async.Future<$9.Get3DModelsRequest> request) async {
+    return get3DModels(call, await request);
+  }
+
   $async.Future<$9.GetReadingsResponse> getReadings_Pre($grpc.ServiceCall call, $async.Future<$9.GetReadingsRequest> request) async {
     return getReadings(call, await request);
   }
@@ -276,5 +295,6 @@ abstract class MovementSensorServiceBase extends $grpc.Service {
   $async.Future<$9.DoCommandResponse> doCommand($grpc.ServiceCall call, $9.DoCommandRequest request);
   $async.Future<$9.GetStatusResponse> getStatus($grpc.ServiceCall call, $9.GetStatusRequest request);
   $async.Future<$9.GetGeometriesResponse> getGeometries($grpc.ServiceCall call, $9.GetGeometriesRequest request);
+  $async.Future<$9.Get3DModelsResponse> get3DModels($grpc.ServiceCall call, $9.Get3DModelsRequest request);
   $async.Future<$9.GetReadingsResponse> getReadings($grpc.ServiceCall call, $9.GetReadingsRequest request);
 }

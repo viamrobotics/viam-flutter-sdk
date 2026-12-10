@@ -14,8 +14,8 @@ import 'dart:core' as $core;
 import 'package:protobuf/protobuf.dart' as $pb;
 
 import '../../../common/v1/common.pb.dart' as $9;
-import '../../../google/protobuf/struct.pb.dart' as $50;
-import '../../../google/protobuf/timestamp.pb.dart' as $51;
+import '../../../google/protobuf/struct.pb.dart' as $52;
+import '../../../google/protobuf/timestamp.pb.dart' as $53;
 import 'navigation.pbenum.dart';
 
 export 'navigation.pbenum.dart';
@@ -326,7 +326,7 @@ class Zone extends $pb.GeneratedMessage {
   factory Zone({
     $core.String? name,
     $core.String? type,
-    $50.Struct? geometry,
+    $52.Struct? geometry,
     $core.double? maxSpeed,
   }) {
     final $result = create();
@@ -351,7 +351,7 @@ class Zone extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'Zone', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'type')
-    ..aOM<$50.Struct>(3, _omitFieldNames ? '' : 'geometry', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(3, _omitFieldNames ? '' : 'geometry', subBuilder: $52.Struct.create)
     ..a<$core.double>(4, _omitFieldNames ? '' : 'maxSpeed', $pb.PbFieldType.OD)
     ..hasRequiredFields = false
   ;
@@ -397,15 +397,15 @@ class Zone extends $pb.GeneratedMessage {
   void clearType() => clearField(2);
 
   @$pb.TagNumber(3)
-  $50.Struct get geometry => $_getN(2);
+  $52.Struct get geometry => $_getN(2);
   @$pb.TagNumber(3)
-  set geometry($50.Struct v) { setField(3, v); }
+  set geometry($52.Struct v) { setField(3, v); }
   @$pb.TagNumber(3)
   $core.bool hasGeometry() => $_has(2);
   @$pb.TagNumber(3)
   void clearGeometry() => clearField(3);
   @$pb.TagNumber(3)
-  $50.Struct ensureGeometry() => $_ensure(2);
+  $52.Struct ensureGeometry() => $_ensure(2);
 
   /// Max speed in meters/sec; required when type is "speed_limit"
   @$pb.TagNumber(4)
@@ -812,8 +812,8 @@ class GoalStatus extends $pb.GeneratedMessage {
     RouteProgress? route,
     $core.String? suspendReason,
     NavError? error,
-    $51.Timestamp? startedAt,
-    $51.Timestamp? finishedAt,
+    $53.Timestamp? startedAt,
+    $53.Timestamp? finishedAt,
   }) {
     final $result = create();
     if (state != null) {
@@ -861,8 +861,8 @@ class GoalStatus extends $pb.GeneratedMessage {
     ..aOM<RouteProgress>(6, _omitFieldNames ? '' : 'route', subBuilder: RouteProgress.create)
     ..aOS(7, _omitFieldNames ? '' : 'suspendReason')
     ..aOM<NavError>(8, _omitFieldNames ? '' : 'error', subBuilder: NavError.create)
-    ..aOM<$51.Timestamp>(9, _omitFieldNames ? '' : 'startedAt', subBuilder: $51.Timestamp.create)
-    ..aOM<$51.Timestamp>(10, _omitFieldNames ? '' : 'finishedAt', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(9, _omitFieldNames ? '' : 'startedAt', subBuilder: $53.Timestamp.create)
+    ..aOM<$53.Timestamp>(10, _omitFieldNames ? '' : 'finishedAt', subBuilder: $53.Timestamp.create)
     ..hasRequiredFields = false
   ;
 
@@ -974,27 +974,27 @@ class GoalStatus extends $pb.GeneratedMessage {
   NavError ensureError() => $_ensure(7);
 
   @$pb.TagNumber(9)
-  $51.Timestamp get startedAt => $_getN(8);
+  $53.Timestamp get startedAt => $_getN(8);
   @$pb.TagNumber(9)
-  set startedAt($51.Timestamp v) { setField(9, v); }
+  set startedAt($53.Timestamp v) { setField(9, v); }
   @$pb.TagNumber(9)
   $core.bool hasStartedAt() => $_has(8);
   @$pb.TagNumber(9)
   void clearStartedAt() => clearField(9);
   @$pb.TagNumber(9)
-  $51.Timestamp ensureStartedAt() => $_ensure(8);
+  $53.Timestamp ensureStartedAt() => $_ensure(8);
 
   /// Set once terminal
   @$pb.TagNumber(10)
-  $51.Timestamp get finishedAt => $_getN(9);
+  $53.Timestamp get finishedAt => $_getN(9);
   @$pb.TagNumber(10)
-  set finishedAt($51.Timestamp v) { setField(10, v); }
+  set finishedAt($53.Timestamp v) { setField(10, v); }
   @$pb.TagNumber(10)
   $core.bool hasFinishedAt() => $_has(9);
   @$pb.TagNumber(10)
   void clearFinishedAt() => clearField(10);
   @$pb.TagNumber(10)
-  $51.Timestamp ensureFinishedAt() => $_ensure(9);
+  $53.Timestamp ensureFinishedAt() => $_ensure(9);
 }
 
 /// Status is the robot navigation state returned by GetNavigationStatus and by methods that
@@ -1007,8 +1007,8 @@ class Status extends $pb.GeneratedMessage {
     $core.bool? localized,
     Velocity? velocity,
     GoalStatus? goal,
-    $51.Timestamp? updatedAt,
-    $50.Struct? extra,
+    $53.Timestamp? updatedAt,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (position != null) {
@@ -1040,8 +1040,8 @@ class Status extends $pb.GeneratedMessage {
     ..aOB(2, _omitFieldNames ? '' : 'localized')
     ..aOM<Velocity>(3, _omitFieldNames ? '' : 'velocity', subBuilder: Velocity.create)
     ..aOM<GoalStatus>(4, _omitFieldNames ? '' : 'goal', subBuilder: GoalStatus.create)
-    ..aOM<$51.Timestamp>(5, _omitFieldNames ? '' : 'updatedAt', subBuilder: $51.Timestamp.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$53.Timestamp>(5, _omitFieldNames ? '' : 'updatedAt', subBuilder: $53.Timestamp.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1113,27 +1113,27 @@ class Status extends $pb.GeneratedMessage {
   GoalStatus ensureGoal() => $_ensure(3);
 
   @$pb.TagNumber(5)
-  $51.Timestamp get updatedAt => $_getN(4);
+  $53.Timestamp get updatedAt => $_getN(4);
   @$pb.TagNumber(5)
-  set updatedAt($51.Timestamp v) { setField(5, v); }
+  set updatedAt($53.Timestamp v) { setField(5, v); }
   @$pb.TagNumber(5)
   $core.bool hasUpdatedAt() => $_has(4);
   @$pb.TagNumber(5)
   void clearUpdatedAt() => clearField(5);
   @$pb.TagNumber(5)
-  $51.Timestamp ensureUpdatedAt() => $_ensure(4);
+  $53.Timestamp ensureUpdatedAt() => $_ensure(4);
 
   /// Backend-specific diagnostics
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(5);
+  $52.Struct get extra => $_getN(5);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(5);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(5);
+  $52.Struct ensureExtra() => $_ensure(5);
 }
 
 /// Properties are returned by GetProperties and do not change while the service
@@ -1295,7 +1295,7 @@ class AddLocationRequest extends $pb.GeneratedMessage {
     $core.String? name,
     $core.String? locationName,
     Position? position,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1320,7 +1320,7 @@ class AddLocationRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'locationName')
     ..aOM<Position>(3, _omitFieldNames ? '' : 'position', subBuilder: Position.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1378,15 +1378,15 @@ class AddLocationRequest extends $pb.GeneratedMessage {
   Position ensurePosition() => $_ensure(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(3);
+  $52.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(3);
+  $52.Struct ensureExtra() => $_ensure(3);
 }
 
 class AddLocationResponse extends $pb.GeneratedMessage {
@@ -1445,7 +1445,7 @@ class GetLocationRequest extends $pb.GeneratedMessage {
   factory GetLocationRequest({
     $core.String? name,
     $core.String? locationName,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1466,7 +1466,7 @@ class GetLocationRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetLocationRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'locationName')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1511,15 +1511,15 @@ class GetLocationRequest extends $pb.GeneratedMessage {
   void clearLocationName() => clearField(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class GetLocationResponse extends $pb.GeneratedMessage {
@@ -1577,7 +1577,7 @@ class GetLocationResponse extends $pb.GeneratedMessage {
 class ListLocationsRequest extends $pb.GeneratedMessage {
   factory ListLocationsRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1594,7 +1594,7 @@ class ListLocationsRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ListLocationsRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1630,15 +1630,15 @@ class ListLocationsRequest extends $pb.GeneratedMessage {
   void clearName() => clearField(1);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class ListLocationsResponse extends $pb.GeneratedMessage {
@@ -1691,7 +1691,7 @@ class UpdateLocationRequest extends $pb.GeneratedMessage {
     $core.String? locationName,
     Position? position,
     $core.String? newName,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1720,7 +1720,7 @@ class UpdateLocationRequest extends $pb.GeneratedMessage {
     ..aOS(2, _omitFieldNames ? '' : 'locationName')
     ..aOM<Position>(3, _omitFieldNames ? '' : 'position', subBuilder: Position.create)
     ..aOS(4, _omitFieldNames ? '' : 'newName')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1787,15 +1787,15 @@ class UpdateLocationRequest extends $pb.GeneratedMessage {
   void clearNewName() => clearField(4);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(4);
+  $52.Struct get extra => $_getN(4);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(4);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(4);
+  $52.Struct ensureExtra() => $_ensure(4);
 }
 
 class UpdateLocationResponse extends $pb.GeneratedMessage {
@@ -1854,7 +1854,7 @@ class DeleteLocationRequest extends $pb.GeneratedMessage {
   factory DeleteLocationRequest({
     $core.String? name,
     $core.String? locationName,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1875,7 +1875,7 @@ class DeleteLocationRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'DeleteLocationRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'locationName')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1920,15 +1920,15 @@ class DeleteLocationRequest extends $pb.GeneratedMessage {
   void clearLocationName() => clearField(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class DeleteLocationResponse extends $pb.GeneratedMessage {
@@ -1968,7 +1968,7 @@ class AddRouteRequest extends $pb.GeneratedMessage {
     $core.String? name,
     $core.String? routeName,
     $core.Iterable<Waypoint>? waypoints,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1993,7 +1993,7 @@ class AddRouteRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'routeName')
     ..pc<Waypoint>(3, _omitFieldNames ? '' : 'waypoints', $pb.PbFieldType.PM, subBuilder: Waypoint.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -2041,15 +2041,15 @@ class AddRouteRequest extends $pb.GeneratedMessage {
   $core.List<Waypoint> get waypoints => $_getList(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(3);
+  $52.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(3);
+  $52.Struct ensureExtra() => $_ensure(3);
 }
 
 class AddRouteResponse extends $pb.GeneratedMessage {
@@ -2108,7 +2108,7 @@ class GetRouteRequest extends $pb.GeneratedMessage {
   factory GetRouteRequest({
     $core.String? name,
     $core.String? routeName,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -2129,7 +2129,7 @@ class GetRouteRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetRouteRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'routeName')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -2174,15 +2174,15 @@ class GetRouteRequest extends $pb.GeneratedMessage {
   void clearRouteName() => clearField(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class GetRouteResponse extends $pb.GeneratedMessage {
@@ -2240,7 +2240,7 @@ class GetRouteResponse extends $pb.GeneratedMessage {
 class ListRoutesRequest extends $pb.GeneratedMessage {
   factory ListRoutesRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -2257,7 +2257,7 @@ class ListRoutesRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ListRoutesRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -2293,15 +2293,15 @@ class ListRoutesRequest extends $pb.GeneratedMessage {
   void clearName() => clearField(1);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class ListRoutesResponse extends $pb.GeneratedMessage {
@@ -2400,7 +2400,7 @@ class UpdateRouteRequest extends $pb.GeneratedMessage {
     $core.String? routeName,
     $core.String? newName,
     WaypointList? waypoints,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -2429,7 +2429,7 @@ class UpdateRouteRequest extends $pb.GeneratedMessage {
     ..aOS(2, _omitFieldNames ? '' : 'routeName')
     ..aOS(3, _omitFieldNames ? '' : 'newName')
     ..aOM<WaypointList>(4, _omitFieldNames ? '' : 'waypoints', subBuilder: WaypointList.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -2496,15 +2496,15 @@ class UpdateRouteRequest extends $pb.GeneratedMessage {
   WaypointList ensureWaypoints() => $_ensure(3);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(4);
+  $52.Struct get extra => $_getN(4);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(4);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(4);
+  $52.Struct ensureExtra() => $_ensure(4);
 }
 
 class UpdateRouteResponse extends $pb.GeneratedMessage {
@@ -2563,7 +2563,7 @@ class DeleteRouteRequest extends $pb.GeneratedMessage {
   factory DeleteRouteRequest({
     $core.String? name,
     $core.String? routeName,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -2584,7 +2584,7 @@ class DeleteRouteRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'DeleteRouteRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'routeName')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -2629,15 +2629,15 @@ class DeleteRouteRequest extends $pb.GeneratedMessage {
   void clearRouteName() => clearField(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class DeleteRouteResponse extends $pb.GeneratedMessage {
@@ -2677,9 +2677,9 @@ class AddZoneRequest extends $pb.GeneratedMessage {
     $core.String? name,
     $core.String? zoneName,
     $core.String? type,
-    $50.Struct? geometry,
+    $52.Struct? geometry,
     $core.double? maxSpeed,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -2710,9 +2710,9 @@ class AddZoneRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'zoneName')
     ..aOS(3, _omitFieldNames ? '' : 'type')
-    ..aOM<$50.Struct>(4, _omitFieldNames ? '' : 'geometry', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(4, _omitFieldNames ? '' : 'geometry', subBuilder: $52.Struct.create)
     ..a<$core.double>(5, _omitFieldNames ? '' : 'maxSpeed', $pb.PbFieldType.OD)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -2768,15 +2768,15 @@ class AddZoneRequest extends $pb.GeneratedMessage {
 
   /// See Zone geometry shapes
   @$pb.TagNumber(4)
-  $50.Struct get geometry => $_getN(3);
+  $52.Struct get geometry => $_getN(3);
   @$pb.TagNumber(4)
-  set geometry($50.Struct v) { setField(4, v); }
+  set geometry($52.Struct v) { setField(4, v); }
   @$pb.TagNumber(4)
   $core.bool hasGeometry() => $_has(3);
   @$pb.TagNumber(4)
   void clearGeometry() => clearField(4);
   @$pb.TagNumber(4)
-  $50.Struct ensureGeometry() => $_ensure(3);
+  $52.Struct ensureGeometry() => $_ensure(3);
 
   /// Max speed in meters/sec; required when type is "speed_limit"
   @$pb.TagNumber(5)
@@ -2789,15 +2789,15 @@ class AddZoneRequest extends $pb.GeneratedMessage {
   void clearMaxSpeed() => clearField(5);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(5);
+  $52.Struct get extra => $_getN(5);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(5);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(5);
+  $52.Struct ensureExtra() => $_ensure(5);
 }
 
 class AddZoneResponse extends $pb.GeneratedMessage {
@@ -2856,7 +2856,7 @@ class GetZoneRequest extends $pb.GeneratedMessage {
   factory GetZoneRequest({
     $core.String? name,
     $core.String? zoneName,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -2877,7 +2877,7 @@ class GetZoneRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetZoneRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'zoneName')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -2922,15 +2922,15 @@ class GetZoneRequest extends $pb.GeneratedMessage {
   void clearZoneName() => clearField(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class GetZoneResponse extends $pb.GeneratedMessage {
@@ -2989,7 +2989,7 @@ class ListZonesRequest extends $pb.GeneratedMessage {
   factory ListZonesRequest({
     $core.String? name,
     $core.String? type,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -3010,7 +3010,7 @@ class ListZonesRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ListZonesRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'type')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3056,15 +3056,15 @@ class ListZonesRequest extends $pb.GeneratedMessage {
   void clearType() => clearField(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class ListZonesResponse extends $pb.GeneratedMessage {
@@ -3116,10 +3116,10 @@ class UpdateZoneRequest extends $pb.GeneratedMessage {
     $core.String? name,
     $core.String? zoneName,
     $core.String? type,
-    $50.Struct? geometry,
+    $52.Struct? geometry,
     $core.double? maxSpeed,
     $core.String? newName,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -3153,10 +3153,10 @@ class UpdateZoneRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'zoneName')
     ..aOS(3, _omitFieldNames ? '' : 'type')
-    ..aOM<$50.Struct>(4, _omitFieldNames ? '' : 'geometry', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(4, _omitFieldNames ? '' : 'geometry', subBuilder: $52.Struct.create)
     ..a<$core.double>(5, _omitFieldNames ? '' : 'maxSpeed', $pb.PbFieldType.OD)
     ..aOS(6, _omitFieldNames ? '' : 'newName')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3212,15 +3212,15 @@ class UpdateZoneRequest extends $pb.GeneratedMessage {
 
   /// Optional; see Zone geometry shapes
   @$pb.TagNumber(4)
-  $50.Struct get geometry => $_getN(3);
+  $52.Struct get geometry => $_getN(3);
   @$pb.TagNumber(4)
-  set geometry($50.Struct v) { setField(4, v); }
+  set geometry($52.Struct v) { setField(4, v); }
   @$pb.TagNumber(4)
   $core.bool hasGeometry() => $_has(3);
   @$pb.TagNumber(4)
   void clearGeometry() => clearField(4);
   @$pb.TagNumber(4)
-  $50.Struct ensureGeometry() => $_ensure(3);
+  $52.Struct ensureGeometry() => $_ensure(3);
 
   /// Max speed in meters/sec
   @$pb.TagNumber(5)
@@ -3242,15 +3242,15 @@ class UpdateZoneRequest extends $pb.GeneratedMessage {
   void clearNewName() => clearField(6);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(6);
+  $52.Struct get extra => $_getN(6);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(6);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(6);
+  $52.Struct ensureExtra() => $_ensure(6);
 }
 
 class UpdateZoneResponse extends $pb.GeneratedMessage {
@@ -3309,7 +3309,7 @@ class DeleteZoneRequest extends $pb.GeneratedMessage {
   factory DeleteZoneRequest({
     $core.String? name,
     $core.String? zoneName,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -3330,7 +3330,7 @@ class DeleteZoneRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'DeleteZoneRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'zoneName')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3375,15 +3375,15 @@ class DeleteZoneRequest extends $pb.GeneratedMessage {
   void clearZoneName() => clearField(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class DeleteZoneResponse extends $pb.GeneratedMessage {
@@ -3422,7 +3422,7 @@ class NavigateToLocationRequest extends $pb.GeneratedMessage {
   factory NavigateToLocationRequest({
     $core.String? name,
     $core.String? locationName,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -3443,7 +3443,7 @@ class NavigateToLocationRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'NavigateToLocationRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'locationName')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3488,15 +3488,15 @@ class NavigateToLocationRequest extends $pb.GeneratedMessage {
   void clearLocationName() => clearField(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class NavigateToLocationResponse extends $pb.GeneratedMessage {
@@ -3555,7 +3555,7 @@ class NavigateToPointRequest extends $pb.GeneratedMessage {
   factory NavigateToPointRequest({
     $core.String? name,
     Position? destination,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -3576,7 +3576,7 @@ class NavigateToPointRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'NavigateToPointRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOM<Position>(2, _omitFieldNames ? '' : 'destination', subBuilder: Position.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3623,15 +3623,15 @@ class NavigateToPointRequest extends $pb.GeneratedMessage {
   Position ensureDestination() => $_ensure(1);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class NavigateToPointResponse extends $pb.GeneratedMessage {
@@ -3695,7 +3695,7 @@ class NavigateRouteRequest extends $pb.GeneratedMessage {
     $core.bool? startNearest,
     $core.bool? loop,
     $core.bool? wait,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -3736,7 +3736,7 @@ class NavigateRouteRequest extends $pb.GeneratedMessage {
     ..aOB(5, _omitFieldNames ? '' : 'startNearest')
     ..aOB(6, _omitFieldNames ? '' : 'loop')
     ..aOB(7, _omitFieldNames ? '' : 'wait')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3826,15 +3826,15 @@ class NavigateRouteRequest extends $pb.GeneratedMessage {
   void clearWait() => clearField(7);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(7);
+  $52.Struct get extra => $_getN(7);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(7);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(7);
+  $52.Struct ensureExtra() => $_ensure(7);
 }
 
 class NavigateRouteResponse extends $pb.GeneratedMessage {
@@ -3894,7 +3894,7 @@ class PlanToPointRequest extends $pb.GeneratedMessage {
     $core.String? name,
     Position? destination,
     Position? start,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -3919,7 +3919,7 @@ class PlanToPointRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOM<Position>(2, _omitFieldNames ? '' : 'destination', subBuilder: Position.create)
     ..aOM<Position>(3, _omitFieldNames ? '' : 'start', subBuilder: Position.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3978,15 +3978,15 @@ class PlanToPointRequest extends $pb.GeneratedMessage {
   Position ensureStart() => $_ensure(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(3);
+  $52.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(3);
+  $52.Struct ensureExtra() => $_ensure(3);
 }
 
 class PlanToPointResponse extends $pb.GeneratedMessage {
@@ -4046,7 +4046,7 @@ class PlanToLocationRequest extends $pb.GeneratedMessage {
     $core.String? name,
     $core.String? locationName,
     Position? start,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -4071,7 +4071,7 @@ class PlanToLocationRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'locationName')
     ..aOM<Position>(3, _omitFieldNames ? '' : 'start', subBuilder: Position.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -4128,15 +4128,15 @@ class PlanToLocationRequest extends $pb.GeneratedMessage {
   Position ensureStart() => $_ensure(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(3);
+  $52.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(3);
+  $52.Struct ensureExtra() => $_ensure(3);
 }
 
 class PlanToLocationResponse extends $pb.GeneratedMessage {
@@ -4195,7 +4195,7 @@ class ExecutePlanRequest extends $pb.GeneratedMessage {
   factory ExecutePlanRequest({
     $core.String? name,
     Plan? plan,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -4216,7 +4216,7 @@ class ExecutePlanRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ExecutePlanRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOM<Plan>(2, _omitFieldNames ? '' : 'plan', subBuilder: Plan.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -4263,15 +4263,15 @@ class ExecutePlanRequest extends $pb.GeneratedMessage {
   Plan ensurePlan() => $_ensure(1);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class ExecutePlanResponse extends $pb.GeneratedMessage {
@@ -4332,7 +4332,7 @@ class GoToLocationRequest extends $pb.GeneratedMessage {
     $core.String? locationName,
     $core.bool? wait,
     $core.double? linearMPerSec,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -4361,7 +4361,7 @@ class GoToLocationRequest extends $pb.GeneratedMessage {
     ..aOS(2, _omitFieldNames ? '' : 'locationName')
     ..aOB(3, _omitFieldNames ? '' : 'wait')
     ..a<$core.double>(4, _omitFieldNames ? '' : 'linearMPerSec', $pb.PbFieldType.OD)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -4425,15 +4425,15 @@ class GoToLocationRequest extends $pb.GeneratedMessage {
   void clearLinearMPerSec() => clearField(4);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(4);
+  $52.Struct get extra => $_getN(4);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(4);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(4);
+  $52.Struct ensureExtra() => $_ensure(4);
 }
 
 class GoToLocationResponse extends $pb.GeneratedMessage {
@@ -4494,7 +4494,7 @@ class GoToPointRequest extends $pb.GeneratedMessage {
     Position? destination,
     $core.bool? wait,
     $core.double? linearMPerSec,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -4523,7 +4523,7 @@ class GoToPointRequest extends $pb.GeneratedMessage {
     ..aOM<Position>(2, _omitFieldNames ? '' : 'destination', subBuilder: Position.create)
     ..aOB(3, _omitFieldNames ? '' : 'wait')
     ..a<$core.double>(4, _omitFieldNames ? '' : 'linearMPerSec', $pb.PbFieldType.OD)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -4589,15 +4589,15 @@ class GoToPointRequest extends $pb.GeneratedMessage {
   void clearLinearMPerSec() => clearField(4);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(4);
+  $52.Struct get extra => $_getN(4);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(4);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(4);
+  $52.Struct ensureExtra() => $_ensure(4);
 }
 
 class GoToPointResponse extends $pb.GeneratedMessage {
@@ -4656,7 +4656,7 @@ class SuspendRequest extends $pb.GeneratedMessage {
   factory SuspendRequest({
     $core.String? name,
     $core.String? reason,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -4677,7 +4677,7 @@ class SuspendRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'SuspendRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'reason')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -4723,15 +4723,15 @@ class SuspendRequest extends $pb.GeneratedMessage {
   void clearReason() => clearField(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class SuspendResponse extends $pb.GeneratedMessage {
@@ -4789,7 +4789,7 @@ class SuspendResponse extends $pb.GeneratedMessage {
 class ResumeRequest extends $pb.GeneratedMessage {
   factory ResumeRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -4806,7 +4806,7 @@ class ResumeRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ResumeRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -4842,15 +4842,15 @@ class ResumeRequest extends $pb.GeneratedMessage {
   void clearName() => clearField(1);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class ResumeResponse extends $pb.GeneratedMessage {
@@ -4908,7 +4908,7 @@ class ResumeResponse extends $pb.GeneratedMessage {
 class CancelRequest extends $pb.GeneratedMessage {
   factory CancelRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -4925,7 +4925,7 @@ class CancelRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'CancelRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -4961,15 +4961,15 @@ class CancelRequest extends $pb.GeneratedMessage {
   void clearName() => clearField(1);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class CancelResponse extends $pb.GeneratedMessage {
@@ -5027,7 +5027,7 @@ class CancelResponse extends $pb.GeneratedMessage {
 class GetPositionRequest extends $pb.GeneratedMessage {
   factory GetPositionRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -5044,7 +5044,7 @@ class GetPositionRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetPositionRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -5080,15 +5080,15 @@ class GetPositionRequest extends $pb.GeneratedMessage {
   void clearName() => clearField(1);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetPositionResponse extends $pb.GeneratedMessage {
@@ -5146,7 +5146,7 @@ class GetPositionResponse extends $pb.GeneratedMessage {
 class GetNavigationStatusRequest extends $pb.GeneratedMessage {
   factory GetNavigationStatusRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -5163,7 +5163,7 @@ class GetNavigationStatusRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetNavigationStatusRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.navigation.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -5199,15 +5199,15 @@ class GetNavigationStatusRequest extends $pb.GeneratedMessage {
   void clearName() => clearField(1);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetNavigationStatusResponse extends $pb.GeneratedMessage {
@@ -5370,7 +5370,7 @@ class GetCostmapRequest extends $pb.GeneratedMessage {
     $core.String? name,
     $core.String? layer,
     $core.int? stride,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -5395,7 +5395,7 @@ class GetCostmapRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'layer')
     ..a<$core.int>(3, _omitFieldNames ? '' : 'stride', $pb.PbFieldType.OU3)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -5451,15 +5451,15 @@ class GetCostmapRequest extends $pb.GeneratedMessage {
   void clearStride() => clearField(3);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(3);
+  $52.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(3);
+  $52.Struct ensureExtra() => $_ensure(3);
 }
 
 class GetCostmapResponse extends $pb.GeneratedMessage {

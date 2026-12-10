@@ -16,16 +16,16 @@ import 'package:grpc/service_api.dart' as $grpc;
 import 'package:protobuf/protobuf.dart' as $pb;
 
 import '../../../common/v1/common.pb.dart' as $9;
-import 'video.pb.dart' as $45;
+import 'video.pb.dart' as $47;
 
 export 'video.pb.dart';
 
 @$pb.GrpcServiceName('viam.service.video.v1.VideoService')
 class VideoServiceClient extends $grpc.Client {
-  static final _$getVideo = $grpc.ClientMethod<$45.GetVideoRequest, $45.GetVideoResponse>(
+  static final _$getVideo = $grpc.ClientMethod<$47.GetVideoRequest, $47.GetVideoResponse>(
       '/viam.service.video.v1.VideoService/GetVideo',
-      ($45.GetVideoRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $45.GetVideoResponse.fromBuffer(value));
+      ($47.GetVideoRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $47.GetVideoResponse.fromBuffer(value));
   static final _$doCommand = $grpc.ClientMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
       '/viam.service.video.v1.VideoService/DoCommand',
       ($9.DoCommandRequest value) => value.writeToBuffer(),
@@ -41,7 +41,7 @@ class VideoServiceClient extends $grpc.Client {
       : super(channel, options: options,
         interceptors: interceptors);
 
-  $grpc.ResponseStream<$45.GetVideoResponse> getVideo($45.GetVideoRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseStream<$47.GetVideoResponse> getVideo($47.GetVideoRequest request, {$grpc.CallOptions? options}) {
     return $createStreamingCall(_$getVideo, $async.Stream.fromIterable([request]), options: options);
   }
 
@@ -59,13 +59,13 @@ abstract class VideoServiceBase extends $grpc.Service {
   $core.String get $name => 'viam.service.video.v1.VideoService';
 
   VideoServiceBase() {
-    $addMethod($grpc.ServiceMethod<$45.GetVideoRequest, $45.GetVideoResponse>(
+    $addMethod($grpc.ServiceMethod<$47.GetVideoRequest, $47.GetVideoResponse>(
         'GetVideo',
         getVideo_Pre,
         false,
         true,
-        ($core.List<$core.int> value) => $45.GetVideoRequest.fromBuffer(value),
-        ($45.GetVideoResponse value) => value.writeToBuffer()));
+        ($core.List<$core.int> value) => $47.GetVideoRequest.fromBuffer(value),
+        ($47.GetVideoResponse value) => value.writeToBuffer()));
     $addMethod($grpc.ServiceMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
         'DoCommand',
         doCommand_Pre,
@@ -82,7 +82,7 @@ abstract class VideoServiceBase extends $grpc.Service {
         ($9.GetStatusResponse value) => value.writeToBuffer()));
   }
 
-  $async.Stream<$45.GetVideoResponse> getVideo_Pre($grpc.ServiceCall call, $async.Future<$45.GetVideoRequest> request) async* {
+  $async.Stream<$47.GetVideoResponse> getVideo_Pre($grpc.ServiceCall call, $async.Future<$47.GetVideoRequest> request) async* {
     yield* getVideo(call, await request);
   }
 
@@ -94,7 +94,7 @@ abstract class VideoServiceBase extends $grpc.Service {
     return getStatus(call, await request);
   }
 
-  $async.Stream<$45.GetVideoResponse> getVideo($grpc.ServiceCall call, $45.GetVideoRequest request);
+  $async.Stream<$47.GetVideoResponse> getVideo($grpc.ServiceCall call, $47.GetVideoRequest request);
   $async.Future<$9.DoCommandResponse> doCommand($grpc.ServiceCall call, $9.DoCommandRequest request);
   $async.Future<$9.GetStatusResponse> getStatus($grpc.ServiceCall call, $9.GetStatusRequest request);
 }

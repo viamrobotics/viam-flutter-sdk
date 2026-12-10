@@ -16,7 +16,7 @@ import 'package:protobuf/protobuf.dart' as $pb;
 
 import '../../../common/v1/common.pb.dart' as $9;
 import '../../../component/camera/v1/camera.pb.dart' as $24;
-import '../../../google/protobuf/struct.pb.dart' as $50;
+import '../../../google/protobuf/struct.pb.dart' as $52;
 
 class GetDetectionsRequest extends $pb.GeneratedMessage {
   factory GetDetectionsRequest({
@@ -25,7 +25,7 @@ class GetDetectionsRequest extends $pb.GeneratedMessage {
     $fixnum.Int64? width,
     $fixnum.Int64? height,
     $core.String? mimeType,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -58,7 +58,7 @@ class GetDetectionsRequest extends $pb.GeneratedMessage {
     ..aInt64(3, _omitFieldNames ? '' : 'width')
     ..aInt64(4, _omitFieldNames ? '' : 'height')
     ..aOS(5, _omitFieldNames ? '' : 'mimeType')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -135,15 +135,15 @@ class GetDetectionsRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(5);
+  $52.Struct get extra => $_getN(5);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(5);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(5);
+  $52.Struct ensureExtra() => $_ensure(5);
 }
 
 class GetDetectionsResponse extends $pb.GeneratedMessage {
@@ -195,7 +195,7 @@ class GetDetectionsFromCameraRequest extends $pb.GeneratedMessage {
   factory GetDetectionsFromCameraRequest({
     $core.String? name,
     $core.String? cameraName,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -216,7 +216,7 @@ class GetDetectionsFromCameraRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetDetectionsFromCameraRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.vision.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'cameraName')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -262,15 +262,15 @@ class GetDetectionsFromCameraRequest extends $pb.GeneratedMessage {
   void clearCameraName() => clearField(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class GetDetectionsFromCameraResponse extends $pb.GeneratedMessage {
@@ -507,7 +507,7 @@ class GetClassificationsRequest extends $pb.GeneratedMessage {
     $core.int? height,
     $core.String? mimeType,
     $core.int? n,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -544,7 +544,7 @@ class GetClassificationsRequest extends $pb.GeneratedMessage {
     ..a<$core.int>(4, _omitFieldNames ? '' : 'height', $pb.PbFieldType.O3)
     ..aOS(5, _omitFieldNames ? '' : 'mimeType')
     ..a<$core.int>(6, _omitFieldNames ? '' : 'n', $pb.PbFieldType.O3)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -631,15 +631,15 @@ class GetClassificationsRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(6);
+  $52.Struct get extra => $_getN(6);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(6);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(6);
+  $52.Struct ensureExtra() => $_ensure(6);
 }
 
 class GetClassificationsResponse extends $pb.GeneratedMessage {
@@ -691,7 +691,7 @@ class GetClassificationsFromCameraRequest extends $pb.GeneratedMessage {
     $core.String? name,
     $core.String? cameraName,
     $core.int? n,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -716,7 +716,7 @@ class GetClassificationsFromCameraRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'cameraName')
     ..a<$core.int>(3, _omitFieldNames ? '' : 'n', $pb.PbFieldType.O3)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -773,15 +773,15 @@ class GetClassificationsFromCameraRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(3);
+  $52.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(3);
+  $52.Struct ensureExtra() => $_ensure(3);
 }
 
 class GetClassificationsFromCameraResponse extends $pb.GeneratedMessage {
@@ -899,7 +899,7 @@ class GetDetections3DRequest extends $pb.GeneratedMessage {
   factory GetDetections3DRequest({
     $core.String? name,
     $core.String? cameraName,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -920,7 +920,7 @@ class GetDetections3DRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetDetections3DRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.vision.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'cameraName')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -967,15 +967,15 @@ class GetDetections3DRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class GetDetections3DResponse extends $pb.GeneratedMessage {
@@ -1031,7 +1031,7 @@ class Detection3D extends $pb.GeneratedMessage {
   factory Detection3D({
     $core.Iterable<$9.Transform>? transforms,
     $core.Iterable<Classification>? classifications,
-    $50.Struct? metadata,
+    $52.Struct? metadata,
   }) {
     final $result = create();
     if (transforms != null) {
@@ -1052,7 +1052,7 @@ class Detection3D extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'Detection3D', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.vision.v1'), createEmptyInstance: create)
     ..pc<$9.Transform>(1, _omitFieldNames ? '' : 'transforms', $pb.PbFieldType.PM, subBuilder: $9.Transform.create)
     ..pc<Classification>(2, _omitFieldNames ? '' : 'classifications', $pb.PbFieldType.PM, subBuilder: Classification.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'metadata', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'metadata', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1087,15 +1087,15 @@ class Detection3D extends $pb.GeneratedMessage {
 
   /// implementation-specific data, e.g. source camera or model name
   @$pb.TagNumber(99)
-  $50.Struct get metadata => $_getN(2);
+  $52.Struct get metadata => $_getN(2);
   @$pb.TagNumber(99)
-  set metadata($50.Struct v) { setField(99, v); }
+  set metadata($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasMetadata() => $_has(2);
   @$pb.TagNumber(99)
   void clearMetadata() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureMetadata() => $_ensure(2);
+  $52.Struct ensureMetadata() => $_ensure(2);
 }
 
 class GetObjectPointCloudsRequest extends $pb.GeneratedMessage {
@@ -1103,7 +1103,7 @@ class GetObjectPointCloudsRequest extends $pb.GeneratedMessage {
     $core.String? name,
     $core.String? cameraName,
     $core.String? mimeType,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1128,7 +1128,7 @@ class GetObjectPointCloudsRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'cameraName')
     ..aOS(3, _omitFieldNames ? '' : 'mimeType')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1184,15 +1184,15 @@ class GetObjectPointCloudsRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(3);
+  $52.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(3);
+  $52.Struct ensureExtra() => $_ensure(3);
 }
 
 class GetObjectPointCloudsResponse extends $pb.GeneratedMessage {
@@ -1258,7 +1258,7 @@ class GetObjectPointCloudsResponse extends $pb.GeneratedMessage {
 class GetPropertiesRequest extends $pb.GeneratedMessage {
   factory GetPropertiesRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1275,7 +1275,7 @@ class GetPropertiesRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetPropertiesRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.service.vision.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1312,15 +1312,15 @@ class GetPropertiesRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class CaptureAllFromCameraRequest extends $pb.GeneratedMessage {
@@ -1332,7 +1332,7 @@ class CaptureAllFromCameraRequest extends $pb.GeneratedMessage {
     $core.bool? returnDetections,
     $core.bool? returnObjectPointClouds,
     $core.bool? returnDetections3d,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1373,7 +1373,7 @@ class CaptureAllFromCameraRequest extends $pb.GeneratedMessage {
     ..aOB(5, _omitFieldNames ? '' : 'returnDetections')
     ..aOB(6, _omitFieldNames ? '' : 'returnObjectPointClouds')
     ..aOB(7, _omitFieldNames ? '' : 'returnDetections3d', protoName: 'return_detections_3d')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1469,15 +1469,15 @@ class CaptureAllFromCameraRequest extends $pb.GeneratedMessage {
   void clearReturnDetections3d() => clearField(7);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(7);
+  $52.Struct get extra => $_getN(7);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(7);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(7);
+  $52.Struct ensureExtra() => $_ensure(7);
 }
 
 class CaptureAllFromCameraResponse extends $pb.GeneratedMessage {
@@ -1487,7 +1487,7 @@ class CaptureAllFromCameraResponse extends $pb.GeneratedMessage {
     $core.Iterable<Classification>? classifications,
     $core.Iterable<$9.PointCloudObject>? objects,
     $core.Iterable<Detection3D>? detections3d,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (image != null) {
@@ -1520,7 +1520,7 @@ class CaptureAllFromCameraResponse extends $pb.GeneratedMessage {
     ..pc<Classification>(3, _omitFieldNames ? '' : 'classifications', $pb.PbFieldType.PM, subBuilder: Classification.create)
     ..pc<$9.PointCloudObject>(4, _omitFieldNames ? '' : 'objects', $pb.PbFieldType.PM, subBuilder: $9.PointCloudObject.create)
     ..pc<Detection3D>(5, _omitFieldNames ? '' : 'detections3d', $pb.PbFieldType.PM, protoName: 'detections_3d', subBuilder: Detection3D.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1569,15 +1569,15 @@ class CaptureAllFromCameraResponse extends $pb.GeneratedMessage {
   $core.List<Detection3D> get detections3d => $_getList(4);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(5);
+  $52.Struct get extra => $_getN(5);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(5);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(5);
+  $52.Struct ensureExtra() => $_ensure(5);
 }
 
 class GetPropertiesResponse extends $pb.GeneratedMessage {
