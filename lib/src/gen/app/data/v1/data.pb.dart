@@ -14,10 +14,10 @@ import 'dart:core' as $core;
 import 'package:fixnum/fixnum.dart' as $fixnum;
 import 'package:protobuf/protobuf.dart' as $pb;
 
-import '../../../google/protobuf/any.pb.dart' as $52;
-import '../../../google/protobuf/field_mask.pb.dart' as $53;
-import '../../../google/protobuf/struct.pb.dart' as $50;
-import '../../../google/protobuf/timestamp.pb.dart' as $51;
+import '../../../google/protobuf/any.pb.dart' as $54;
+import '../../../google/protobuf/field_mask.pb.dart' as $55;
+import '../../../google/protobuf/struct.pb.dart' as $52;
+import '../../../google/protobuf/timestamp.pb.dart' as $53;
 import 'data.pbenum.dart';
 
 export 'data.pbenum.dart';
@@ -412,7 +412,7 @@ class CaptureMetadata extends $pb.GeneratedMessage {
     $core.String? componentType,
     $core.String? componentName,
     $core.String? methodName,
-    $core.Map<$core.String, $52.Any>? methodParameters,
+    $core.Map<$core.String, $54.Any>? methodParameters,
     $core.Iterable<$core.String>? tags,
     $core.String? mimeType,
   }) {
@@ -469,7 +469,7 @@ class CaptureMetadata extends $pb.GeneratedMessage {
     ..aOS(7, _omitFieldNames ? '' : 'componentType')
     ..aOS(9, _omitFieldNames ? '' : 'componentName')
     ..aOS(10, _omitFieldNames ? '' : 'methodName')
-    ..m<$core.String, $52.Any>(11, _omitFieldNames ? '' : 'methodParameters', entryClassName: 'CaptureMetadata.MethodParametersEntry', keyFieldType: $pb.PbFieldType.OS, valueFieldType: $pb.PbFieldType.OM, valueCreator: $52.Any.create, valueDefaultOrMaker: $52.Any.getDefault, packageName: const $pb.PackageName('viam.app.data.v1'))
+    ..m<$core.String, $54.Any>(11, _omitFieldNames ? '' : 'methodParameters', entryClassName: 'CaptureMetadata.MethodParametersEntry', keyFieldType: $pb.PbFieldType.OS, valueFieldType: $pb.PbFieldType.OM, valueCreator: $54.Any.create, valueDefaultOrMaker: $54.Any.getDefault, packageName: const $pb.PackageName('viam.app.data.v1'))
     ..pPS(12, _omitFieldNames ? '' : 'tags')
     ..aOS(13, _omitFieldNames ? '' : 'mimeType')
     ..hasRequiredFields = false
@@ -578,7 +578,7 @@ class CaptureMetadata extends $pb.GeneratedMessage {
   void clearMethodName() => clearField(10);
 
   @$pb.TagNumber(11)
-  $core.Map<$core.String, $52.Any> get methodParameters => $_getMap(9);
+  $core.Map<$core.String, $54.Any> get methodParameters => $_getMap(9);
 
   @$pb.TagNumber(12)
   $core.List<$core.String> get tags => $_getList(10);
@@ -596,8 +596,8 @@ class CaptureMetadata extends $pb.GeneratedMessage {
 /// CaptureInterval describes the start and end time of the capture in this file.
 class CaptureInterval extends $pb.GeneratedMessage {
   factory CaptureInterval({
-    $51.Timestamp? start,
-    $51.Timestamp? end,
+    $53.Timestamp? start,
+    $53.Timestamp? end,
   }) {
     final $result = create();
     if (start != null) {
@@ -613,8 +613,8 @@ class CaptureInterval extends $pb.GeneratedMessage {
   factory CaptureInterval.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'CaptureInterval', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.app.data.v1'), createEmptyInstance: create)
-    ..aOM<$51.Timestamp>(1, _omitFieldNames ? '' : 'start', subBuilder: $51.Timestamp.create)
-    ..aOM<$51.Timestamp>(2, _omitFieldNames ? '' : 'end', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(1, _omitFieldNames ? '' : 'start', subBuilder: $53.Timestamp.create)
+    ..aOM<$53.Timestamp>(2, _omitFieldNames ? '' : 'end', subBuilder: $53.Timestamp.create)
     ..hasRequiredFields = false
   ;
 
@@ -640,26 +640,26 @@ class CaptureInterval extends $pb.GeneratedMessage {
   static CaptureInterval? _defaultInstance;
 
   @$pb.TagNumber(1)
-  $51.Timestamp get start => $_getN(0);
+  $53.Timestamp get start => $_getN(0);
   @$pb.TagNumber(1)
-  set start($51.Timestamp v) { setField(1, v); }
+  set start($53.Timestamp v) { setField(1, v); }
   @$pb.TagNumber(1)
   $core.bool hasStart() => $_has(0);
   @$pb.TagNumber(1)
   void clearStart() => clearField(1);
   @$pb.TagNumber(1)
-  $51.Timestamp ensureStart() => $_ensure(0);
+  $53.Timestamp ensureStart() => $_ensure(0);
 
   @$pb.TagNumber(2)
-  $51.Timestamp get end => $_getN(1);
+  $53.Timestamp get end => $_getN(1);
   @$pb.TagNumber(2)
-  set end($51.Timestamp v) { setField(2, v); }
+  set end($53.Timestamp v) { setField(2, v); }
   @$pb.TagNumber(2)
   $core.bool hasEnd() => $_has(1);
   @$pb.TagNumber(2)
   void clearEnd() => clearField(2);
   @$pb.TagNumber(2)
-  $51.Timestamp ensureEnd() => $_ensure(1);
+  $53.Timestamp ensureEnd() => $_ensure(1);
 }
 
 /// TabularDataByFilterRequest requests tabular data based on filter values.
@@ -841,10 +841,10 @@ class TabularDataByFilterResponse extends $pb.GeneratedMessage {
 /// TabularData contains data and metadata associated with tabular data.
 class TabularData extends $pb.GeneratedMessage {
   factory TabularData({
-    $50.Struct? data,
+    $52.Struct? data,
     $core.int? metadataIndex,
-    $51.Timestamp? timeRequested,
-    $51.Timestamp? timeReceived,
+    $53.Timestamp? timeRequested,
+    $53.Timestamp? timeReceived,
   }) {
     final $result = create();
     if (data != null) {
@@ -866,10 +866,10 @@ class TabularData extends $pb.GeneratedMessage {
   factory TabularData.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'TabularData', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.app.data.v1'), createEmptyInstance: create)
-    ..aOM<$50.Struct>(1, _omitFieldNames ? '' : 'data', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(1, _omitFieldNames ? '' : 'data', subBuilder: $52.Struct.create)
     ..a<$core.int>(2, _omitFieldNames ? '' : 'metadataIndex', $pb.PbFieldType.OU3)
-    ..aOM<$51.Timestamp>(3, _omitFieldNames ? '' : 'timeRequested', subBuilder: $51.Timestamp.create)
-    ..aOM<$51.Timestamp>(4, _omitFieldNames ? '' : 'timeReceived', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(3, _omitFieldNames ? '' : 'timeRequested', subBuilder: $53.Timestamp.create)
+    ..aOM<$53.Timestamp>(4, _omitFieldNames ? '' : 'timeReceived', subBuilder: $53.Timestamp.create)
     ..hasRequiredFields = false
   ;
 
@@ -895,15 +895,15 @@ class TabularData extends $pb.GeneratedMessage {
   static TabularData? _defaultInstance;
 
   @$pb.TagNumber(1)
-  $50.Struct get data => $_getN(0);
+  $52.Struct get data => $_getN(0);
   @$pb.TagNumber(1)
-  set data($50.Struct v) { setField(1, v); }
+  set data($52.Struct v) { setField(1, v); }
   @$pb.TagNumber(1)
   $core.bool hasData() => $_has(0);
   @$pb.TagNumber(1)
   void clearData() => clearField(1);
   @$pb.TagNumber(1)
-  $50.Struct ensureData() => $_ensure(0);
+  $52.Struct ensureData() => $_ensure(0);
 
   @$pb.TagNumber(2)
   $core.int get metadataIndex => $_getIZ(1);
@@ -915,26 +915,26 @@ class TabularData extends $pb.GeneratedMessage {
   void clearMetadataIndex() => clearField(2);
 
   @$pb.TagNumber(3)
-  $51.Timestamp get timeRequested => $_getN(2);
+  $53.Timestamp get timeRequested => $_getN(2);
   @$pb.TagNumber(3)
-  set timeRequested($51.Timestamp v) { setField(3, v); }
+  set timeRequested($53.Timestamp v) { setField(3, v); }
   @$pb.TagNumber(3)
   $core.bool hasTimeRequested() => $_has(2);
   @$pb.TagNumber(3)
   void clearTimeRequested() => clearField(3);
   @$pb.TagNumber(3)
-  $51.Timestamp ensureTimeRequested() => $_ensure(2);
+  $53.Timestamp ensureTimeRequested() => $_ensure(2);
 
   @$pb.TagNumber(4)
-  $51.Timestamp get timeReceived => $_getN(3);
+  $53.Timestamp get timeReceived => $_getN(3);
   @$pb.TagNumber(4)
-  set timeReceived($51.Timestamp v) { setField(4, v); }
+  set timeReceived($53.Timestamp v) { setField(4, v); }
   @$pb.TagNumber(4)
   $core.bool hasTimeReceived() => $_has(3);
   @$pb.TagNumber(4)
   void clearTimeReceived() => clearField(4);
   @$pb.TagNumber(4)
-  $51.Timestamp ensureTimeReceived() => $_ensure(3);
+  $53.Timestamp ensureTimeReceived() => $_ensure(3);
 }
 
 /// TabularDataBySQLRequest requests tabular data using a SQL query.
@@ -1280,7 +1280,7 @@ class ExportTabularDataRequest extends $pb.GeneratedMessage {
     $core.String? resourceSubtype,
     $core.String? methodName,
     CaptureInterval? interval,
-    $50.Struct? additionalParameters,
+    $52.Struct? additionalParameters,
   }) {
     final $result = create();
     if (partId != null) {
@@ -1313,7 +1313,7 @@ class ExportTabularDataRequest extends $pb.GeneratedMessage {
     ..aOS(3, _omitFieldNames ? '' : 'resourceSubtype')
     ..aOS(4, _omitFieldNames ? '' : 'methodName')
     ..aOM<CaptureInterval>(5, _omitFieldNames ? '' : 'interval', subBuilder: CaptureInterval.create)
-    ..aOM<$50.Struct>(6, _omitFieldNames ? '' : 'additionalParameters', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(6, _omitFieldNames ? '' : 'additionalParameters', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1386,15 +1386,15 @@ class ExportTabularDataRequest extends $pb.GeneratedMessage {
   CaptureInterval ensureInterval() => $_ensure(4);
 
   @$pb.TagNumber(6)
-  $50.Struct get additionalParameters => $_getN(5);
+  $52.Struct get additionalParameters => $_getN(5);
   @$pb.TagNumber(6)
-  set additionalParameters($50.Struct v) { setField(6, v); }
+  set additionalParameters($52.Struct v) { setField(6, v); }
   @$pb.TagNumber(6)
   $core.bool hasAdditionalParameters() => $_has(5);
   @$pb.TagNumber(6)
   void clearAdditionalParameters() => clearField(6);
   @$pb.TagNumber(6)
-  $50.Struct ensureAdditionalParameters() => $_ensure(5);
+  $52.Struct ensureAdditionalParameters() => $_ensure(5);
 }
 
 /// ExportTabularDataResponse provides unified tabular data and metadata for a single data point from the specified data source.
@@ -1404,15 +1404,15 @@ class ExportTabularDataResponse extends $pb.GeneratedMessage {
     $core.String? resourceName,
     $core.String? resourceSubtype,
     $core.String? methodName,
-    $51.Timestamp? timeCaptured,
+    $53.Timestamp? timeCaptured,
     $core.String? organizationId,
     $core.String? locationId,
     $core.String? robotName,
     $core.String? robotId,
     $core.String? partName,
-    $50.Struct? methodParameters,
+    $52.Struct? methodParameters,
     $core.Iterable<$core.String>? tags,
-    $50.Struct? payload,
+    $52.Struct? payload,
   }) {
     final $result = create();
     if (partId != null) {
@@ -1465,15 +1465,15 @@ class ExportTabularDataResponse extends $pb.GeneratedMessage {
     ..aOS(2, _omitFieldNames ? '' : 'resourceName')
     ..aOS(3, _omitFieldNames ? '' : 'resourceSubtype')
     ..aOS(4, _omitFieldNames ? '' : 'methodName')
-    ..aOM<$51.Timestamp>(5, _omitFieldNames ? '' : 'timeCaptured', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(5, _omitFieldNames ? '' : 'timeCaptured', subBuilder: $53.Timestamp.create)
     ..aOS(6, _omitFieldNames ? '' : 'organizationId')
     ..aOS(7, _omitFieldNames ? '' : 'locationId')
     ..aOS(8, _omitFieldNames ? '' : 'robotName')
     ..aOS(9, _omitFieldNames ? '' : 'robotId')
     ..aOS(10, _omitFieldNames ? '' : 'partName')
-    ..aOM<$50.Struct>(11, _omitFieldNames ? '' : 'methodParameters', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(11, _omitFieldNames ? '' : 'methodParameters', subBuilder: $52.Struct.create)
     ..pPS(12, _omitFieldNames ? '' : 'tags')
-    ..aOM<$50.Struct>(13, _omitFieldNames ? '' : 'payload', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(13, _omitFieldNames ? '' : 'payload', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1535,15 +1535,15 @@ class ExportTabularDataResponse extends $pb.GeneratedMessage {
   void clearMethodName() => clearField(4);
 
   @$pb.TagNumber(5)
-  $51.Timestamp get timeCaptured => $_getN(4);
+  $53.Timestamp get timeCaptured => $_getN(4);
   @$pb.TagNumber(5)
-  set timeCaptured($51.Timestamp v) { setField(5, v); }
+  set timeCaptured($53.Timestamp v) { setField(5, v); }
   @$pb.TagNumber(5)
   $core.bool hasTimeCaptured() => $_has(4);
   @$pb.TagNumber(5)
   void clearTimeCaptured() => clearField(5);
   @$pb.TagNumber(5)
-  $51.Timestamp ensureTimeCaptured() => $_ensure(4);
+  $53.Timestamp ensureTimeCaptured() => $_ensure(4);
 
   @$pb.TagNumber(6)
   $core.String get organizationId => $_getSZ(5);
@@ -1591,29 +1591,29 @@ class ExportTabularDataResponse extends $pb.GeneratedMessage {
   void clearPartName() => clearField(10);
 
   @$pb.TagNumber(11)
-  $50.Struct get methodParameters => $_getN(10);
+  $52.Struct get methodParameters => $_getN(10);
   @$pb.TagNumber(11)
-  set methodParameters($50.Struct v) { setField(11, v); }
+  set methodParameters($52.Struct v) { setField(11, v); }
   @$pb.TagNumber(11)
   $core.bool hasMethodParameters() => $_has(10);
   @$pb.TagNumber(11)
   void clearMethodParameters() => clearField(11);
   @$pb.TagNumber(11)
-  $50.Struct ensureMethodParameters() => $_ensure(10);
+  $52.Struct ensureMethodParameters() => $_ensure(10);
 
   @$pb.TagNumber(12)
   $core.List<$core.String> get tags => $_getList(11);
 
   @$pb.TagNumber(13)
-  $50.Struct get payload => $_getN(12);
+  $52.Struct get payload => $_getN(12);
   @$pb.TagNumber(13)
-  set payload($50.Struct v) { setField(13, v); }
+  set payload($52.Struct v) { setField(13, v); }
   @$pb.TagNumber(13)
   $core.bool hasPayload() => $_has(12);
   @$pb.TagNumber(13)
   void clearPayload() => clearField(13);
   @$pb.TagNumber(13)
-  $50.Struct ensurePayload() => $_ensure(12);
+  $52.Struct ensurePayload() => $_ensure(12);
 }
 
 /// GetLatestTabularDataRequest requests the most recent tabular data captured from the specified data source.
@@ -1623,7 +1623,7 @@ class GetLatestTabularDataRequest extends $pb.GeneratedMessage {
     $core.String? resourceName,
     $core.String? methodName,
     $core.String? resourceSubtype,
-    $50.Struct? additionalParameters,
+    $52.Struct? additionalParameters,
   }) {
     final $result = create();
     if (partId != null) {
@@ -1652,7 +1652,7 @@ class GetLatestTabularDataRequest extends $pb.GeneratedMessage {
     ..aOS(2, _omitFieldNames ? '' : 'resourceName')
     ..aOS(3, _omitFieldNames ? '' : 'methodName')
     ..aOS(4, _omitFieldNames ? '' : 'resourceSubtype')
-    ..aOM<$50.Struct>(5, _omitFieldNames ? '' : 'additionalParameters', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(5, _omitFieldNames ? '' : 'additionalParameters', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1714,24 +1714,24 @@ class GetLatestTabularDataRequest extends $pb.GeneratedMessage {
   void clearResourceSubtype() => clearField(4);
 
   @$pb.TagNumber(5)
-  $50.Struct get additionalParameters => $_getN(4);
+  $52.Struct get additionalParameters => $_getN(4);
   @$pb.TagNumber(5)
-  set additionalParameters($50.Struct v) { setField(5, v); }
+  set additionalParameters($52.Struct v) { setField(5, v); }
   @$pb.TagNumber(5)
   $core.bool hasAdditionalParameters() => $_has(4);
   @$pb.TagNumber(5)
   void clearAdditionalParameters() => clearField(5);
   @$pb.TagNumber(5)
-  $50.Struct ensureAdditionalParameters() => $_ensure(4);
+  $52.Struct ensureAdditionalParameters() => $_ensure(4);
 }
 
 /// GetLatestTabularDataResponse provides the data, time synced, and time captured of the most recent tabular data captured
 /// from the requested data source, as long as it was synced within the last year.
 class GetLatestTabularDataResponse extends $pb.GeneratedMessage {
   factory GetLatestTabularDataResponse({
-    $51.Timestamp? timeCaptured,
-    $51.Timestamp? timeSynced,
-    $50.Struct? payload,
+    $53.Timestamp? timeCaptured,
+    $53.Timestamp? timeSynced,
+    $52.Struct? payload,
   }) {
     final $result = create();
     if (timeCaptured != null) {
@@ -1750,9 +1750,9 @@ class GetLatestTabularDataResponse extends $pb.GeneratedMessage {
   factory GetLatestTabularDataResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetLatestTabularDataResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.app.data.v1'), createEmptyInstance: create)
-    ..aOM<$51.Timestamp>(1, _omitFieldNames ? '' : 'timeCaptured', subBuilder: $51.Timestamp.create)
-    ..aOM<$51.Timestamp>(2, _omitFieldNames ? '' : 'timeSynced', subBuilder: $51.Timestamp.create)
-    ..aOM<$50.Struct>(3, _omitFieldNames ? '' : 'payload', subBuilder: $50.Struct.create)
+    ..aOM<$53.Timestamp>(1, _omitFieldNames ? '' : 'timeCaptured', subBuilder: $53.Timestamp.create)
+    ..aOM<$53.Timestamp>(2, _omitFieldNames ? '' : 'timeSynced', subBuilder: $53.Timestamp.create)
+    ..aOM<$52.Struct>(3, _omitFieldNames ? '' : 'payload', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1778,37 +1778,37 @@ class GetLatestTabularDataResponse extends $pb.GeneratedMessage {
   static GetLatestTabularDataResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
-  $51.Timestamp get timeCaptured => $_getN(0);
+  $53.Timestamp get timeCaptured => $_getN(0);
   @$pb.TagNumber(1)
-  set timeCaptured($51.Timestamp v) { setField(1, v); }
+  set timeCaptured($53.Timestamp v) { setField(1, v); }
   @$pb.TagNumber(1)
   $core.bool hasTimeCaptured() => $_has(0);
   @$pb.TagNumber(1)
   void clearTimeCaptured() => clearField(1);
   @$pb.TagNumber(1)
-  $51.Timestamp ensureTimeCaptured() => $_ensure(0);
+  $53.Timestamp ensureTimeCaptured() => $_ensure(0);
 
   @$pb.TagNumber(2)
-  $51.Timestamp get timeSynced => $_getN(1);
+  $53.Timestamp get timeSynced => $_getN(1);
   @$pb.TagNumber(2)
-  set timeSynced($51.Timestamp v) { setField(2, v); }
+  set timeSynced($53.Timestamp v) { setField(2, v); }
   @$pb.TagNumber(2)
   $core.bool hasTimeSynced() => $_has(1);
   @$pb.TagNumber(2)
   void clearTimeSynced() => clearField(2);
   @$pb.TagNumber(2)
-  $51.Timestamp ensureTimeSynced() => $_ensure(1);
+  $53.Timestamp ensureTimeSynced() => $_ensure(1);
 
   @$pb.TagNumber(3)
-  $50.Struct get payload => $_getN(2);
+  $52.Struct get payload => $_getN(2);
   @$pb.TagNumber(3)
-  set payload($50.Struct v) { setField(3, v); }
+  set payload($52.Struct v) { setField(3, v); }
   @$pb.TagNumber(3)
   $core.bool hasPayload() => $_has(2);
   @$pb.TagNumber(3)
   void clearPayload() => clearField(3);
   @$pb.TagNumber(3)
-  $50.Struct ensurePayload() => $_ensure(2);
+  $52.Struct ensurePayload() => $_ensure(2);
 }
 
 /// BinaryData contains data and metadata associated with binary data.
@@ -2544,8 +2544,8 @@ class BinaryMetadata extends $pb.GeneratedMessage {
   @$core.Deprecated('This field is deprecated.')
     $core.String? id,
     CaptureMetadata? captureMetadata,
-    $51.Timestamp? timeRequested,
-    $51.Timestamp? timeReceived,
+    $53.Timestamp? timeRequested,
+    $53.Timestamp? timeReceived,
     $core.String? fileName,
     $core.String? fileExt,
     $core.String? uri,
@@ -2598,8 +2598,8 @@ class BinaryMetadata extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'BinaryMetadata', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.app.data.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOM<CaptureMetadata>(2, _omitFieldNames ? '' : 'captureMetadata', subBuilder: CaptureMetadata.create)
-    ..aOM<$51.Timestamp>(3, _omitFieldNames ? '' : 'timeRequested', subBuilder: $51.Timestamp.create)
-    ..aOM<$51.Timestamp>(4, _omitFieldNames ? '' : 'timeReceived', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(3, _omitFieldNames ? '' : 'timeRequested', subBuilder: $53.Timestamp.create)
+    ..aOM<$53.Timestamp>(4, _omitFieldNames ? '' : 'timeReceived', subBuilder: $53.Timestamp.create)
     ..aOS(5, _omitFieldNames ? '' : 'fileName')
     ..aOS(6, _omitFieldNames ? '' : 'fileExt')
     ..aOS(7, _omitFieldNames ? '' : 'uri')
@@ -2656,26 +2656,26 @@ class BinaryMetadata extends $pb.GeneratedMessage {
   CaptureMetadata ensureCaptureMetadata() => $_ensure(1);
 
   @$pb.TagNumber(3)
-  $51.Timestamp get timeRequested => $_getN(2);
+  $53.Timestamp get timeRequested => $_getN(2);
   @$pb.TagNumber(3)
-  set timeRequested($51.Timestamp v) { setField(3, v); }
+  set timeRequested($53.Timestamp v) { setField(3, v); }
   @$pb.TagNumber(3)
   $core.bool hasTimeRequested() => $_has(2);
   @$pb.TagNumber(3)
   void clearTimeRequested() => clearField(3);
   @$pb.TagNumber(3)
-  $51.Timestamp ensureTimeRequested() => $_ensure(2);
+  $53.Timestamp ensureTimeRequested() => $_ensure(2);
 
   @$pb.TagNumber(4)
-  $51.Timestamp get timeReceived => $_getN(3);
+  $53.Timestamp get timeReceived => $_getN(3);
   @$pb.TagNumber(4)
-  set timeReceived($51.Timestamp v) { setField(4, v); }
+  set timeReceived($53.Timestamp v) { setField(4, v); }
   @$pb.TagNumber(4)
   $core.bool hasTimeReceived() => $_has(3);
   @$pb.TagNumber(4)
   void clearTimeReceived() => clearField(4);
   @$pb.TagNumber(4)
-  $51.Timestamp ensureTimeReceived() => $_ensure(3);
+  $53.Timestamp ensureTimeReceived() => $_ensure(3);
 
   @$pb.TagNumber(5)
   $core.String get fileName => $_getSZ(4);
@@ -5592,8 +5592,8 @@ class Query extends $pb.GeneratedMessage {
     $core.String? organizationId,
     $core.String? name,
     $core.Iterable<$core.List<$core.int>>? mqlBinary,
-    $51.Timestamp? createdOn,
-    $51.Timestamp? updatedAt,
+    $53.Timestamp? createdOn,
+    $53.Timestamp? updatedAt,
   }) {
     final $result = create();
     if (id != null) {
@@ -5625,8 +5625,8 @@ class Query extends $pb.GeneratedMessage {
     ..aOS(2, _omitFieldNames ? '' : 'organizationId')
     ..aOS(3, _omitFieldNames ? '' : 'name')
     ..p<$core.List<$core.int>>(4, _omitFieldNames ? '' : 'mqlBinary', $pb.PbFieldType.PY)
-    ..aOM<$51.Timestamp>(5, _omitFieldNames ? '' : 'createdOn', subBuilder: $51.Timestamp.create)
-    ..aOM<$51.Timestamp>(6, _omitFieldNames ? '' : 'updatedAt', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(5, _omitFieldNames ? '' : 'createdOn', subBuilder: $53.Timestamp.create)
+    ..aOM<$53.Timestamp>(6, _omitFieldNames ? '' : 'updatedAt', subBuilder: $53.Timestamp.create)
     ..hasRequiredFields = false
   ;
 
@@ -5682,26 +5682,26 @@ class Query extends $pb.GeneratedMessage {
   $core.List<$core.List<$core.int>> get mqlBinary => $_getList(3);
 
   @$pb.TagNumber(5)
-  $51.Timestamp get createdOn => $_getN(4);
+  $53.Timestamp get createdOn => $_getN(4);
   @$pb.TagNumber(5)
-  set createdOn($51.Timestamp v) { setField(5, v); }
+  set createdOn($53.Timestamp v) { setField(5, v); }
   @$pb.TagNumber(5)
   $core.bool hasCreatedOn() => $_has(4);
   @$pb.TagNumber(5)
   void clearCreatedOn() => clearField(5);
   @$pb.TagNumber(5)
-  $51.Timestamp ensureCreatedOn() => $_ensure(4);
+  $53.Timestamp ensureCreatedOn() => $_ensure(4);
 
   @$pb.TagNumber(6)
-  $51.Timestamp get updatedAt => $_getN(5);
+  $53.Timestamp get updatedAt => $_getN(5);
   @$pb.TagNumber(6)
-  set updatedAt($51.Timestamp v) { setField(6, v); }
+  set updatedAt($53.Timestamp v) { setField(6, v); }
   @$pb.TagNumber(6)
   $core.bool hasUpdatedAt() => $_has(5);
   @$pb.TagNumber(6)
   void clearUpdatedAt() => clearField(6);
   @$pb.TagNumber(6)
-  $51.Timestamp ensureUpdatedAt() => $_ensure(5);
+  $53.Timestamp ensureUpdatedAt() => $_ensure(5);
 }
 
 /// DeleteSavedQuery deletes a saved query based on the given id.
@@ -6174,7 +6174,7 @@ class CreateBinaryDataSignedURLRequest extends $pb.GeneratedMessage {
 class CreateBinaryDataSignedURLResponse extends $pb.GeneratedMessage {
   factory CreateBinaryDataSignedURLResponse({
     $core.String? signedUrl,
-    $51.Timestamp? expiresAt,
+    $53.Timestamp? expiresAt,
   }) {
     final $result = create();
     if (signedUrl != null) {
@@ -6191,7 +6191,7 @@ class CreateBinaryDataSignedURLResponse extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'CreateBinaryDataSignedURLResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.app.data.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'signedUrl')
-    ..aOM<$51.Timestamp>(2, _omitFieldNames ? '' : 'expiresAt', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(2, _omitFieldNames ? '' : 'expiresAt', subBuilder: $53.Timestamp.create)
     ..hasRequiredFields = false
   ;
 
@@ -6228,15 +6228,15 @@ class CreateBinaryDataSignedURLResponse extends $pb.GeneratedMessage {
 
   /// Expiration time of the signed URL token.
   @$pb.TagNumber(2)
-  $51.Timestamp get expiresAt => $_getN(1);
+  $53.Timestamp get expiresAt => $_getN(1);
   @$pb.TagNumber(2)
-  set expiresAt($51.Timestamp v) { setField(2, v); }
+  set expiresAt($53.Timestamp v) { setField(2, v); }
   @$pb.TagNumber(2)
   $core.bool hasExpiresAt() => $_has(1);
   @$pb.TagNumber(2)
   void clearExpiresAt() => clearField(2);
   @$pb.TagNumber(2)
-  $51.Timestamp ensureExpiresAt() => $_ensure(1);
+  $53.Timestamp ensureExpiresAt() => $_ensure(1);
 }
 
 /// SequenceResourceFilter filters binary and/or tabular data by source identifiers.
@@ -6308,10 +6308,10 @@ class Sequence extends $pb.GeneratedMessage {
   factory Sequence({
     $core.String? id,
     $core.Iterable<$core.String>? sequenceTags,
-    $51.Timestamp? createdAt,
-    $51.Timestamp? updatedAt,
-    $51.Timestamp? startTime,
-    $51.Timestamp? endTime,
+    $53.Timestamp? createdAt,
+    $53.Timestamp? updatedAt,
+    $53.Timestamp? startTime,
+    $53.Timestamp? endTime,
     $core.Iterable<SequenceResourceFilter>? resources,
     $core.String? partId,
     $core.Iterable<$core.String>? datasetIds,
@@ -6353,10 +6353,10 @@ class Sequence extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'Sequence', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.app.data.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..pPS(3, _omitFieldNames ? '' : 'sequenceTags')
-    ..aOM<$51.Timestamp>(4, _omitFieldNames ? '' : 'createdAt', subBuilder: $51.Timestamp.create)
-    ..aOM<$51.Timestamp>(5, _omitFieldNames ? '' : 'updatedAt', subBuilder: $51.Timestamp.create)
-    ..aOM<$51.Timestamp>(6, _omitFieldNames ? '' : 'startTime', subBuilder: $51.Timestamp.create)
-    ..aOM<$51.Timestamp>(7, _omitFieldNames ? '' : 'endTime', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(4, _omitFieldNames ? '' : 'createdAt', subBuilder: $53.Timestamp.create)
+    ..aOM<$53.Timestamp>(5, _omitFieldNames ? '' : 'updatedAt', subBuilder: $53.Timestamp.create)
+    ..aOM<$53.Timestamp>(6, _omitFieldNames ? '' : 'startTime', subBuilder: $53.Timestamp.create)
+    ..aOM<$53.Timestamp>(7, _omitFieldNames ? '' : 'endTime', subBuilder: $53.Timestamp.create)
     ..pc<SequenceResourceFilter>(8, _omitFieldNames ? '' : 'resources', $pb.PbFieldType.PM, subBuilder: SequenceResourceFilter.create)
     ..aOS(9, _omitFieldNames ? '' : 'partId')
     ..pPS(10, _omitFieldNames ? '' : 'datasetIds')
@@ -6398,49 +6398,49 @@ class Sequence extends $pb.GeneratedMessage {
   $core.List<$core.String> get sequenceTags => $_getList(1);
 
   @$pb.TagNumber(4)
-  $51.Timestamp get createdAt => $_getN(2);
+  $53.Timestamp get createdAt => $_getN(2);
   @$pb.TagNumber(4)
-  set createdAt($51.Timestamp v) { setField(4, v); }
+  set createdAt($53.Timestamp v) { setField(4, v); }
   @$pb.TagNumber(4)
   $core.bool hasCreatedAt() => $_has(2);
   @$pb.TagNumber(4)
   void clearCreatedAt() => clearField(4);
   @$pb.TagNumber(4)
-  $51.Timestamp ensureCreatedAt() => $_ensure(2);
+  $53.Timestamp ensureCreatedAt() => $_ensure(2);
 
   @$pb.TagNumber(5)
-  $51.Timestamp get updatedAt => $_getN(3);
+  $53.Timestamp get updatedAt => $_getN(3);
   @$pb.TagNumber(5)
-  set updatedAt($51.Timestamp v) { setField(5, v); }
+  set updatedAt($53.Timestamp v) { setField(5, v); }
   @$pb.TagNumber(5)
   $core.bool hasUpdatedAt() => $_has(3);
   @$pb.TagNumber(5)
   void clearUpdatedAt() => clearField(5);
   @$pb.TagNumber(5)
-  $51.Timestamp ensureUpdatedAt() => $_ensure(3);
+  $53.Timestamp ensureUpdatedAt() => $_ensure(3);
 
   /// The time range the sequence applies to.
   @$pb.TagNumber(6)
-  $51.Timestamp get startTime => $_getN(4);
+  $53.Timestamp get startTime => $_getN(4);
   @$pb.TagNumber(6)
-  set startTime($51.Timestamp v) { setField(6, v); }
+  set startTime($53.Timestamp v) { setField(6, v); }
   @$pb.TagNumber(6)
   $core.bool hasStartTime() => $_has(4);
   @$pb.TagNumber(6)
   void clearStartTime() => clearField(6);
   @$pb.TagNumber(6)
-  $51.Timestamp ensureStartTime() => $_ensure(4);
+  $53.Timestamp ensureStartTime() => $_ensure(4);
 
   @$pb.TagNumber(7)
-  $51.Timestamp get endTime => $_getN(5);
+  $53.Timestamp get endTime => $_getN(5);
   @$pb.TagNumber(7)
-  set endTime($51.Timestamp v) { setField(7, v); }
+  set endTime($53.Timestamp v) { setField(7, v); }
   @$pb.TagNumber(7)
   $core.bool hasEndTime() => $_has(5);
   @$pb.TagNumber(7)
   void clearEndTime() => clearField(7);
   @$pb.TagNumber(7)
-  $51.Timestamp ensureEndTime() => $_ensure(5);
+  $53.Timestamp ensureEndTime() => $_ensure(5);
 
   /// Resources whose data is associated with this sequence.
   @$pb.TagNumber(8)
@@ -6465,8 +6465,8 @@ class CreateSequenceRequest extends $pb.GeneratedMessage {
   factory CreateSequenceRequest({
     $core.Iterable<SequenceResourceFilter>? resources,
     $core.Iterable<$core.String>? sequenceTags,
-    $51.Timestamp? startTime,
-    $51.Timestamp? endTime,
+    $53.Timestamp? startTime,
+    $53.Timestamp? endTime,
     $core.String? partId,
   }) {
     final $result = create();
@@ -6494,8 +6494,8 @@ class CreateSequenceRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'CreateSequenceRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.app.data.v1'), createEmptyInstance: create)
     ..pc<SequenceResourceFilter>(2, _omitFieldNames ? '' : 'resources', $pb.PbFieldType.PM, subBuilder: SequenceResourceFilter.create)
     ..pPS(3, _omitFieldNames ? '' : 'sequenceTags')
-    ..aOM<$51.Timestamp>(4, _omitFieldNames ? '' : 'startTime', subBuilder: $51.Timestamp.create)
-    ..aOM<$51.Timestamp>(5, _omitFieldNames ? '' : 'endTime', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(4, _omitFieldNames ? '' : 'startTime', subBuilder: $53.Timestamp.create)
+    ..aOM<$53.Timestamp>(5, _omitFieldNames ? '' : 'endTime', subBuilder: $53.Timestamp.create)
     ..aOS(6, _omitFieldNames ? '' : 'partId')
     ..hasRequiredFields = false
   ;
@@ -6528,26 +6528,26 @@ class CreateSequenceRequest extends $pb.GeneratedMessage {
   $core.List<$core.String> get sequenceTags => $_getList(1);
 
   @$pb.TagNumber(4)
-  $51.Timestamp get startTime => $_getN(2);
+  $53.Timestamp get startTime => $_getN(2);
   @$pb.TagNumber(4)
-  set startTime($51.Timestamp v) { setField(4, v); }
+  set startTime($53.Timestamp v) { setField(4, v); }
   @$pb.TagNumber(4)
   $core.bool hasStartTime() => $_has(2);
   @$pb.TagNumber(4)
   void clearStartTime() => clearField(4);
   @$pb.TagNumber(4)
-  $51.Timestamp ensureStartTime() => $_ensure(2);
+  $53.Timestamp ensureStartTime() => $_ensure(2);
 
   @$pb.TagNumber(5)
-  $51.Timestamp get endTime => $_getN(3);
+  $53.Timestamp get endTime => $_getN(3);
   @$pb.TagNumber(5)
-  set endTime($51.Timestamp v) { setField(5, v); }
+  set endTime($53.Timestamp v) { setField(5, v); }
   @$pb.TagNumber(5)
   $core.bool hasEndTime() => $_has(3);
   @$pb.TagNumber(5)
   void clearEndTime() => clearField(5);
   @$pb.TagNumber(5)
-  $51.Timestamp ensureEndTime() => $_ensure(3);
+  $53.Timestamp ensureEndTime() => $_ensure(3);
 
   @$pb.TagNumber(6)
   $core.String get partId => $_getSZ(4);
@@ -6719,9 +6719,9 @@ class UpdateSequenceRequest extends $pb.GeneratedMessage {
     $core.String? id,
     $core.Iterable<SequenceResourceFilter>? resources,
     $core.Iterable<$core.String>? sequenceTags,
-    $51.Timestamp? startTime,
-    $51.Timestamp? endTime,
-    $53.FieldMask? fieldMask,
+    $53.Timestamp? startTime,
+    $53.Timestamp? endTime,
+    $55.FieldMask? fieldMask,
   }) {
     final $result = create();
     if (id != null) {
@@ -6752,9 +6752,9 @@ class UpdateSequenceRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..pc<SequenceResourceFilter>(2, _omitFieldNames ? '' : 'resources', $pb.PbFieldType.PM, subBuilder: SequenceResourceFilter.create)
     ..pPS(3, _omitFieldNames ? '' : 'sequenceTags')
-    ..aOM<$51.Timestamp>(4, _omitFieldNames ? '' : 'startTime', subBuilder: $51.Timestamp.create)
-    ..aOM<$51.Timestamp>(5, _omitFieldNames ? '' : 'endTime', subBuilder: $51.Timestamp.create)
-    ..aOM<$53.FieldMask>(6, _omitFieldNames ? '' : 'fieldMask', subBuilder: $53.FieldMask.create)
+    ..aOM<$53.Timestamp>(4, _omitFieldNames ? '' : 'startTime', subBuilder: $53.Timestamp.create)
+    ..aOM<$53.Timestamp>(5, _omitFieldNames ? '' : 'endTime', subBuilder: $53.Timestamp.create)
+    ..aOM<$55.FieldMask>(6, _omitFieldNames ? '' : 'fieldMask', subBuilder: $55.FieldMask.create)
     ..hasRequiredFields = false
   ;
 
@@ -6795,37 +6795,37 @@ class UpdateSequenceRequest extends $pb.GeneratedMessage {
   $core.List<$core.String> get sequenceTags => $_getList(2);
 
   @$pb.TagNumber(4)
-  $51.Timestamp get startTime => $_getN(3);
+  $53.Timestamp get startTime => $_getN(3);
   @$pb.TagNumber(4)
-  set startTime($51.Timestamp v) { setField(4, v); }
+  set startTime($53.Timestamp v) { setField(4, v); }
   @$pb.TagNumber(4)
   $core.bool hasStartTime() => $_has(3);
   @$pb.TagNumber(4)
   void clearStartTime() => clearField(4);
   @$pb.TagNumber(4)
-  $51.Timestamp ensureStartTime() => $_ensure(3);
+  $53.Timestamp ensureStartTime() => $_ensure(3);
 
   @$pb.TagNumber(5)
-  $51.Timestamp get endTime => $_getN(4);
+  $53.Timestamp get endTime => $_getN(4);
   @$pb.TagNumber(5)
-  set endTime($51.Timestamp v) { setField(5, v); }
+  set endTime($53.Timestamp v) { setField(5, v); }
   @$pb.TagNumber(5)
   $core.bool hasEndTime() => $_has(4);
   @$pb.TagNumber(5)
   void clearEndTime() => clearField(5);
   @$pb.TagNumber(5)
-  $51.Timestamp ensureEndTime() => $_ensure(4);
+  $53.Timestamp ensureEndTime() => $_ensure(4);
 
   @$pb.TagNumber(6)
-  $53.FieldMask get fieldMask => $_getN(5);
+  $55.FieldMask get fieldMask => $_getN(5);
   @$pb.TagNumber(6)
-  set fieldMask($53.FieldMask v) { setField(6, v); }
+  set fieldMask($55.FieldMask v) { setField(6, v); }
   @$pb.TagNumber(6)
   $core.bool hasFieldMask() => $_has(5);
   @$pb.TagNumber(6)
   void clearFieldMask() => clearField(6);
   @$pb.TagNumber(6)
-  $53.FieldMask ensureFieldMask() => $_ensure(5);
+  $55.FieldMask ensureFieldMask() => $_ensure(5);
 }
 
 class UpdateSequenceResponse extends $pb.GeneratedMessage {

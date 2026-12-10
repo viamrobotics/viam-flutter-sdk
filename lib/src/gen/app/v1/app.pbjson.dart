@@ -3456,6 +3456,33 @@ final $typed_data.Uint8List mLModelMetadataDescriptor = $convert.base64Decode(
     'xveW1lbnRfbW9kdWxhcl9yZXNvdXJjZXMYBSADKAlSGmRlcGxveW1lbnRNb2R1bGFyUmVzb3Vy'
     'Y2Vz');
 
+@$core.Deprecated('Use fileVersionDescriptor instead')
+const FileVersion$json = {
+  '1': 'FileVersion',
+  '2': [
+    {'1': 'version', '3': 1, '4': 1, '5': 9, '10': 'version'},
+    {'1': 'created_on', '3': 2, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'createdOn'},
+  ],
+};
+
+/// Descriptor for `FileVersion`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List fileVersionDescriptor = $convert.base64Decode(
+    'CgtGaWxlVmVyc2lvbhIYCgd2ZXJzaW9uGAEgASgJUgd2ZXJzaW9uEjkKCmNyZWF0ZWRfb24YAi'
+    'ABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wUgljcmVhdGVkT24=');
+
+@$core.Deprecated('Use fileMetadataDescriptor instead')
+const FileMetadata$json = {
+  '1': 'FileMetadata',
+  '2': [
+    {'1': 'versions', '3': 1, '4': 3, '5': 11, '6': '.viam.app.v1.FileVersion', '10': 'versions'},
+  ],
+};
+
+/// Descriptor for `FileMetadata`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List fileMetadataDescriptor = $convert.base64Decode(
+    'CgxGaWxlTWV0YWRhdGESNAoIdmVyc2lvbnMYASADKAsyGC52aWFtLmFwcC52MS5GaWxlVmVyc2'
+    'lvblIIdmVyc2lvbnM=');
+
 @$core.Deprecated('Use mLTrainingVersionDescriptor instead')
 const MLTrainingVersion$json = {
   '1': 'MLTrainingVersion',
@@ -3559,6 +3586,7 @@ const RegistryItem$json = {
     {'1': 'module_metadata', '3': 11, '4': 1, '5': 11, '6': '.viam.app.v1.ModuleMetadata', '9': 0, '10': 'moduleMetadata'},
     {'1': 'ml_model_metadata', '3': 12, '4': 1, '5': 11, '6': '.viam.app.v1.MLModelMetadata', '9': 0, '10': 'mlModelMetadata'},
     {'1': 'ml_training_metadata', '3': 18, '4': 1, '5': 11, '6': '.viam.app.v1.MLTrainingMetadata', '9': 0, '10': 'mlTrainingMetadata'},
+    {'1': 'file_metadata', '3': 20, '4': 1, '5': 11, '6': '.viam.app.v1.FileMetadata', '9': 0, '10': 'fileMetadata'},
     {'1': 'created_at', '3': 15, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'createdAt'},
     {'1': 'updated_at', '3': 16, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'updatedAt'},
     {'1': 'deprecated_status', '3': 17, '4': 1, '5': 11, '6': '.viam.app.v1.DeprecatedStatus', '9': 1, '10': 'deprecatedStatus', '17': true},
@@ -3587,12 +3615,13 @@ final $typed_data.Uint8List registryItemDescriptor = $convert.base64Decode(
     'V0YWRhdGESSgoRbWxfbW9kZWxfbWV0YWRhdGEYDCABKAsyHC52aWFtLmFwcC52MS5NTE1vZGVs'
     'TWV0YWRhdGFIAFIPbWxNb2RlbE1ldGFkYXRhElMKFG1sX3RyYWluaW5nX21ldGFkYXRhGBIgAS'
     'gLMh8udmlhbS5hcHAudjEuTUxUcmFpbmluZ01ldGFkYXRhSABSEm1sVHJhaW5pbmdNZXRhZGF0'
-    'YRI5CgpjcmVhdGVkX2F0GA8gASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcFIJY3JlYX'
-    'RlZEF0EjkKCnVwZGF0ZWRfYXQYECABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wUgl1'
-    'cGRhdGVkQXQSTwoRZGVwcmVjYXRlZF9zdGF0dXMYESABKAsyHS52aWFtLmFwcC52MS5EZXByZW'
-    'NhdGVkU3RhdHVzSAFSEGRlcHJlY2F0ZWRTdGF0dXOIAQESPwoHYmlsbGluZxgTIAEoCzIgLnZp'
-    'YW0uYXBwLnYxLlJlZ2lzdHJ5SXRlbUJpbGxpbmdIAlIHYmlsbGluZ4gBAUIKCghtZXRhZGF0YU'
-    'IUChJfZGVwcmVjYXRlZF9zdGF0dXNCCgoIX2JpbGxpbmc=');
+    'YRJACg1maWxlX21ldGFkYXRhGBQgASgLMhkudmlhbS5hcHAudjEuRmlsZU1ldGFkYXRhSABSDG'
+    'ZpbGVNZXRhZGF0YRI5CgpjcmVhdGVkX2F0GA8gASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz'
+    'dGFtcFIJY3JlYXRlZEF0EjkKCnVwZGF0ZWRfYXQYECABKAsyGi5nb29nbGUucHJvdG9idWYuVG'
+    'ltZXN0YW1wUgl1cGRhdGVkQXQSTwoRZGVwcmVjYXRlZF9zdGF0dXMYESABKAsyHS52aWFtLmFw'
+    'cC52MS5EZXByZWNhdGVkU3RhdHVzSAFSEGRlcHJlY2F0ZWRTdGF0dXOIAQESPwoHYmlsbGluZx'
+    'gTIAEoCzIgLnZpYW0uYXBwLnYxLlJlZ2lzdHJ5SXRlbUJpbGxpbmdIAlIHYmlsbGluZ4gBAUIK'
+    'CghtZXRhZGF0YUIUChJfZGVwcmVjYXRlZF9zdGF0dXNCCgoIX2JpbGxpbmc=');
 
 @$core.Deprecated('Use getRegistryItemRequestDescriptor instead')
 const GetRegistryItemRequest$json = {

@@ -17,17 +17,17 @@ import 'package:protobuf/protobuf.dart' as $pb;
 import '../../app/datasync/v1/data_sync.pb.dart' as $7;
 import '../../app/packages/v1/packages.pbenum.dart' as $1;
 import '../../common/v1/common.pb.dart' as $9;
-import '../../google/protobuf/duration.pb.dart' as $49;
-import '../../google/protobuf/struct.pb.dart' as $50;
-import '../../google/protobuf/timestamp.pb.dart' as $51;
-import '../../opentelemetry/proto/trace/v1/trace.pb.dart' as $57;
+import '../../google/protobuf/duration.pb.dart' as $51;
+import '../../google/protobuf/struct.pb.dart' as $52;
+import '../../google/protobuf/timestamp.pb.dart' as $53;
+import '../../opentelemetry/proto/trace/v1/trace.pb.dart' as $59;
 import 'robot.pbenum.dart';
 
 export 'robot.pbenum.dart';
 
 class SendTracesRequest extends $pb.GeneratedMessage {
   factory SendTracesRequest({
-    $core.Iterable<$57.ResourceSpans>? resourceSpans,
+    $core.Iterable<$59.ResourceSpans>? resourceSpans,
   }) {
     final $result = create();
     if (resourceSpans != null) {
@@ -40,7 +40,7 @@ class SendTracesRequest extends $pb.GeneratedMessage {
   factory SendTracesRequest.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'SendTracesRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
-    ..pc<$57.ResourceSpans>(1, _omitFieldNames ? '' : 'resourceSpans', $pb.PbFieldType.PM, subBuilder: $57.ResourceSpans.create)
+    ..pc<$59.ResourceSpans>(1, _omitFieldNames ? '' : 'resourceSpans', $pb.PbFieldType.PM, subBuilder: $59.ResourceSpans.create)
     ..hasRequiredFields = false
   ;
 
@@ -66,7 +66,7 @@ class SendTracesRequest extends $pb.GeneratedMessage {
   static SendTracesRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
-  $core.List<$57.ResourceSpans> get resourceSpans => $_getList(0);
+  $core.List<$59.ResourceSpans> get resourceSpans => $_getList(0);
 }
 
 class SendTracesResponse extends $pb.GeneratedMessage {
@@ -105,7 +105,7 @@ class UploadDataFromPathRequest extends $pb.GeneratedMessage {
   factory UploadDataFromPathRequest({
     $core.String? path,
     $7.UploadMetadata? uploadMetadata,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (path != null) {
@@ -126,7 +126,7 @@ class UploadDataFromPathRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'UploadDataFromPathRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'path')
     ..aOM<$7.UploadMetadata>(2, _omitFieldNames ? '' : 'uploadMetadata', subBuilder: $7.UploadMetadata.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -175,15 +175,15 @@ class UploadDataFromPathRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method.
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class UploadDataFromPathResponse extends $pb.GeneratedMessage {
@@ -484,7 +484,7 @@ class ListTunnelsResponse extends $pb.GeneratedMessage {
 class Tunnel extends $pb.GeneratedMessage {
   factory Tunnel({
     $core.int? port,
-    $49.Duration? connectionTimeout,
+    $51.Duration? connectionTimeout,
   }) {
     final $result = create();
     if (port != null) {
@@ -501,7 +501,7 @@ class Tunnel extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'Tunnel', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..a<$core.int>(1, _omitFieldNames ? '' : 'port', $pb.PbFieldType.OU3)
-    ..aOM<$49.Duration>(2, _omitFieldNames ? '' : 'connectionTimeout', subBuilder: $49.Duration.create)
+    ..aOM<$51.Duration>(2, _omitFieldNames ? '' : 'connectionTimeout', subBuilder: $51.Duration.create)
     ..hasRequiredFields = false
   ;
 
@@ -536,22 +536,22 @@ class Tunnel extends $pb.GeneratedMessage {
   void clearPort() => clearField(1);
 
   @$pb.TagNumber(2)
-  $49.Duration get connectionTimeout => $_getN(1);
+  $51.Duration get connectionTimeout => $_getN(1);
   @$pb.TagNumber(2)
-  set connectionTimeout($49.Duration v) { setField(2, v); }
+  set connectionTimeout($51.Duration v) { setField(2, v); }
   @$pb.TagNumber(2)
   $core.bool hasConnectionTimeout() => $_has(1);
   @$pb.TagNumber(2)
   void clearConnectionTimeout() => clearField(2);
   @$pb.TagNumber(2)
-  $49.Duration ensureConnectionTimeout() => $_ensure(1);
+  $51.Duration ensureConnectionTimeout() => $_ensure(1);
 }
 
 class FrameSystemConfig extends $pb.GeneratedMessage {
   factory FrameSystemConfig({
     $9.Transform? frame,
   @$core.Deprecated('This field is deprecated.')
-    $50.Struct? kinematics,
+    $52.Struct? kinematics,
     $9.KinematicModel? model,
   }) {
     final $result = create();
@@ -573,7 +573,7 @@ class FrameSystemConfig extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'FrameSystemConfig', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..aOM<$9.Transform>(1, _omitFieldNames ? '' : 'frame', subBuilder: $9.Transform.create)
-    ..aOM<$50.Struct>(2, _omitFieldNames ? '' : 'kinematics', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(2, _omitFieldNames ? '' : 'kinematics', subBuilder: $52.Struct.create)
     ..aOM<$9.KinematicModel>(3, _omitFieldNames ? '' : 'model', subBuilder: $9.KinematicModel.create)
     ..hasRequiredFields = false
   ;
@@ -614,10 +614,10 @@ class FrameSystemConfig extends $pb.GeneratedMessage {
   /// Deprecated: use model
   @$core.Deprecated('This field is deprecated.')
   @$pb.TagNumber(2)
-  $50.Struct get kinematics => $_getN(1);
+  $52.Struct get kinematics => $_getN(1);
   @$core.Deprecated('This field is deprecated.')
   @$pb.TagNumber(2)
-  set kinematics($50.Struct v) { setField(2, v); }
+  set kinematics($52.Struct v) { setField(2, v); }
   @$core.Deprecated('This field is deprecated.')
   @$pb.TagNumber(2)
   $core.bool hasKinematics() => $_has(1);
@@ -626,7 +626,7 @@ class FrameSystemConfig extends $pb.GeneratedMessage {
   void clearKinematics() => clearField(2);
   @$core.Deprecated('This field is deprecated.')
   @$pb.TagNumber(2)
-  $50.Struct ensureKinematics() => $_ensure(1);
+  $52.Struct ensureKinematics() => $_ensure(1);
 
   @$pb.TagNumber(3)
   $9.KinematicModel get model => $_getN(2);
@@ -1218,8 +1218,8 @@ class Operation extends $pb.GeneratedMessage {
   factory Operation({
     $core.String? id,
     $core.String? method,
-    $50.Struct? arguments,
-    $51.Timestamp? started,
+    $52.Struct? arguments,
+    $53.Timestamp? started,
     $core.String? sessionId,
   }) {
     final $result = create();
@@ -1247,8 +1247,8 @@ class Operation extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'Operation', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'method')
-    ..aOM<$50.Struct>(3, _omitFieldNames ? '' : 'arguments', subBuilder: $50.Struct.create)
-    ..aOM<$51.Timestamp>(4, _omitFieldNames ? '' : 'started', subBuilder: $51.Timestamp.create)
+    ..aOM<$52.Struct>(3, _omitFieldNames ? '' : 'arguments', subBuilder: $52.Struct.create)
+    ..aOM<$53.Timestamp>(4, _omitFieldNames ? '' : 'started', subBuilder: $53.Timestamp.create)
     ..aOS(5, _omitFieldNames ? '' : 'sessionId')
     ..hasRequiredFields = false
   ;
@@ -1293,26 +1293,26 @@ class Operation extends $pb.GeneratedMessage {
   void clearMethod() => clearField(2);
 
   @$pb.TagNumber(3)
-  $50.Struct get arguments => $_getN(2);
+  $52.Struct get arguments => $_getN(2);
   @$pb.TagNumber(3)
-  set arguments($50.Struct v) { setField(3, v); }
+  set arguments($52.Struct v) { setField(3, v); }
   @$pb.TagNumber(3)
   $core.bool hasArguments() => $_has(2);
   @$pb.TagNumber(3)
   void clearArguments() => clearField(3);
   @$pb.TagNumber(3)
-  $50.Struct ensureArguments() => $_ensure(2);
+  $52.Struct ensureArguments() => $_ensure(2);
 
   @$pb.TagNumber(4)
-  $51.Timestamp get started => $_getN(3);
+  $53.Timestamp get started => $_getN(3);
   @$pb.TagNumber(4)
-  set started($51.Timestamp v) { setField(4, v); }
+  set started($53.Timestamp v) { setField(4, v); }
   @$pb.TagNumber(4)
   $core.bool hasStarted() => $_has(3);
   @$pb.TagNumber(4)
   void clearStarted() => clearField(4);
   @$pb.TagNumber(4)
-  $51.Timestamp ensureStarted() => $_ensure(3);
+  $53.Timestamp ensureStarted() => $_ensure(3);
 
   @$pb.TagNumber(5)
   $core.String get sessionId => $_getSZ(4);
@@ -1955,8 +1955,8 @@ class GetModelsFromModulesResponse extends $pb.GeneratedMessage {
 class Status extends $pb.GeneratedMessage {
   factory Status({
     $9.ResourceName? name,
-    $50.Struct? status,
-    $51.Timestamp? lastReconfigured,
+    $52.Struct? status,
+    $53.Timestamp? lastReconfigured,
   }) {
     final $result = create();
     if (name != null) {
@@ -1976,8 +1976,8 @@ class Status extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'Status', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..aOM<$9.ResourceName>(1, _omitFieldNames ? '' : 'name', subBuilder: $9.ResourceName.create)
-    ..aOM<$50.Struct>(2, _omitFieldNames ? '' : 'status', subBuilder: $50.Struct.create)
-    ..aOM<$51.Timestamp>(3, _omitFieldNames ? '' : 'lastReconfigured', subBuilder: $51.Timestamp.create)
+    ..aOM<$52.Struct>(2, _omitFieldNames ? '' : 'status', subBuilder: $52.Struct.create)
+    ..aOM<$53.Timestamp>(3, _omitFieldNames ? '' : 'lastReconfigured', subBuilder: $53.Timestamp.create)
     ..hasRequiredFields = false
   ;
 
@@ -2014,26 +2014,26 @@ class Status extends $pb.GeneratedMessage {
   $9.ResourceName ensureName() => $_ensure(0);
 
   @$pb.TagNumber(2)
-  $50.Struct get status => $_getN(1);
+  $52.Struct get status => $_getN(1);
   @$pb.TagNumber(2)
-  set status($50.Struct v) { setField(2, v); }
+  set status($52.Struct v) { setField(2, v); }
   @$pb.TagNumber(2)
   $core.bool hasStatus() => $_has(1);
   @$pb.TagNumber(2)
   void clearStatus() => clearField(2);
   @$pb.TagNumber(2)
-  $50.Struct ensureStatus() => $_ensure(1);
+  $52.Struct ensureStatus() => $_ensure(1);
 
   @$pb.TagNumber(3)
-  $51.Timestamp get lastReconfigured => $_getN(2);
+  $53.Timestamp get lastReconfigured => $_getN(2);
   @$pb.TagNumber(3)
-  set lastReconfigured($51.Timestamp v) { setField(3, v); }
+  set lastReconfigured($53.Timestamp v) { setField(3, v); }
   @$pb.TagNumber(3)
   $core.bool hasLastReconfigured() => $_has(2);
   @$pb.TagNumber(3)
   void clearLastReconfigured() => clearField(3);
   @$pb.TagNumber(3)
-  $51.Timestamp ensureLastReconfigured() => $_ensure(2);
+  $53.Timestamp ensureLastReconfigured() => $_ensure(2);
 }
 
 class GetStatusRequest extends $pb.GeneratedMessage {
@@ -2127,7 +2127,7 @@ class GetStatusResponse extends $pb.GeneratedMessage {
 class StreamStatusRequest extends $pb.GeneratedMessage {
   factory StreamStatusRequest({
     $core.Iterable<$9.ResourceName>? resourceNames,
-    $49.Duration? every,
+    $51.Duration? every,
   }) {
     final $result = create();
     if (resourceNames != null) {
@@ -2144,7 +2144,7 @@ class StreamStatusRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'StreamStatusRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..pc<$9.ResourceName>(1, _omitFieldNames ? '' : 'resourceNames', $pb.PbFieldType.PM, subBuilder: $9.ResourceName.create)
-    ..aOM<$49.Duration>(2, _omitFieldNames ? '' : 'every', subBuilder: $49.Duration.create)
+    ..aOM<$51.Duration>(2, _omitFieldNames ? '' : 'every', subBuilder: $51.Duration.create)
     ..hasRequiredFields = false
   ;
 
@@ -2173,15 +2173,15 @@ class StreamStatusRequest extends $pb.GeneratedMessage {
   $core.List<$9.ResourceName> get resourceNames => $_getList(0);
 
   @$pb.TagNumber(2)
-  $49.Duration get every => $_getN(1);
+  $51.Duration get every => $_getN(1);
   @$pb.TagNumber(2)
-  set every($49.Duration v) { setField(2, v); }
+  set every($51.Duration v) { setField(2, v); }
   @$pb.TagNumber(2)
   $core.bool hasEvery() => $_has(1);
   @$pb.TagNumber(2)
   void clearEvery() => clearField(2);
   @$pb.TagNumber(2)
-  $49.Duration ensureEvery() => $_ensure(1);
+  $51.Duration ensureEvery() => $_ensure(1);
 }
 
 class StreamStatusResponse extends $pb.GeneratedMessage {
@@ -2231,7 +2231,7 @@ class StreamStatusResponse extends $pb.GeneratedMessage {
 class StopExtraParameters extends $pb.GeneratedMessage {
   factory StopExtraParameters({
     $9.ResourceName? name,
-    $50.Struct? params,
+    $52.Struct? params,
   }) {
     final $result = create();
     if (name != null) {
@@ -2248,7 +2248,7 @@ class StopExtraParameters extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'StopExtraParameters', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..aOM<$9.ResourceName>(1, _omitFieldNames ? '' : 'name', subBuilder: $9.ResourceName.create)
-    ..aOM<$50.Struct>(2, _omitFieldNames ? '' : 'params', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(2, _omitFieldNames ? '' : 'params', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -2285,15 +2285,15 @@ class StopExtraParameters extends $pb.GeneratedMessage {
   $9.ResourceName ensureName() => $_ensure(0);
 
   @$pb.TagNumber(2)
-  $50.Struct get params => $_getN(1);
+  $52.Struct get params => $_getN(1);
   @$pb.TagNumber(2)
-  set params($50.Struct v) { setField(2, v); }
+  set params($52.Struct v) { setField(2, v); }
   @$pb.TagNumber(2)
   $core.bool hasParams() => $_has(1);
   @$pb.TagNumber(2)
   void clearParams() => clearField(2);
   @$pb.TagNumber(2)
-  $50.Struct ensureParams() => $_ensure(1);
+  $52.Struct ensureParams() => $_ensure(1);
 }
 
 class StopAllRequest extends $pb.GeneratedMessage {
@@ -2427,7 +2427,7 @@ class StartSessionRequest extends $pb.GeneratedMessage {
 class StartSessionResponse extends $pb.GeneratedMessage {
   factory StartSessionResponse({
     $core.String? id,
-    $49.Duration? heartbeatWindow,
+    $51.Duration? heartbeatWindow,
   }) {
     final $result = create();
     if (id != null) {
@@ -2444,7 +2444,7 @@ class StartSessionResponse extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'StartSessionResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'id')
-    ..aOM<$49.Duration>(2, _omitFieldNames ? '' : 'heartbeatWindow', subBuilder: $49.Duration.create)
+    ..aOM<$51.Duration>(2, _omitFieldNames ? '' : 'heartbeatWindow', subBuilder: $51.Duration.create)
     ..hasRequiredFields = false
   ;
 
@@ -2479,15 +2479,15 @@ class StartSessionResponse extends $pb.GeneratedMessage {
   void clearId() => clearField(1);
 
   @$pb.TagNumber(2)
-  $49.Duration get heartbeatWindow => $_getN(1);
+  $51.Duration get heartbeatWindow => $_getN(1);
   @$pb.TagNumber(2)
-  set heartbeatWindow($49.Duration v) { setField(2, v); }
+  set heartbeatWindow($51.Duration v) { setField(2, v); }
   @$pb.TagNumber(2)
   $core.bool hasHeartbeatWindow() => $_has(1);
   @$pb.TagNumber(2)
   void clearHeartbeatWindow() => clearField(2);
   @$pb.TagNumber(2)
-  $49.Duration ensureHeartbeatWindow() => $_ensure(1);
+  $51.Duration ensureHeartbeatWindow() => $_ensure(1);
 }
 
 class SendSessionHeartbeatRequest extends $pb.GeneratedMessage {
@@ -3161,8 +3161,8 @@ class MaintenanceStatus extends $pb.GeneratedMessage {
 class JobStatus extends $pb.GeneratedMessage {
   factory JobStatus({
     $core.String? jobName,
-    $core.Iterable<$51.Timestamp>? recentSuccessfulRuns,
-    $core.Iterable<$51.Timestamp>? recentFailedRuns,
+    $core.Iterable<$53.Timestamp>? recentSuccessfulRuns,
+    $core.Iterable<$53.Timestamp>? recentFailedRuns,
   }) {
     final $result = create();
     if (jobName != null) {
@@ -3182,8 +3182,8 @@ class JobStatus extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'JobStatus', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'jobName')
-    ..pc<$51.Timestamp>(2, _omitFieldNames ? '' : 'recentSuccessfulRuns', $pb.PbFieldType.PM, subBuilder: $51.Timestamp.create)
-    ..pc<$51.Timestamp>(3, _omitFieldNames ? '' : 'recentFailedRuns', $pb.PbFieldType.PM, subBuilder: $51.Timestamp.create)
+    ..pc<$53.Timestamp>(2, _omitFieldNames ? '' : 'recentSuccessfulRuns', $pb.PbFieldType.PM, subBuilder: $53.Timestamp.create)
+    ..pc<$53.Timestamp>(3, _omitFieldNames ? '' : 'recentFailedRuns', $pb.PbFieldType.PM, subBuilder: $53.Timestamp.create)
     ..hasRequiredFields = false
   ;
 
@@ -3218,17 +3218,17 @@ class JobStatus extends $pb.GeneratedMessage {
   void clearJobName() => clearField(1);
 
   @$pb.TagNumber(2)
-  $core.List<$51.Timestamp> get recentSuccessfulRuns => $_getList(1);
+  $core.List<$53.Timestamp> get recentSuccessfulRuns => $_getList(1);
 
   @$pb.TagNumber(3)
-  $core.List<$51.Timestamp> get recentFailedRuns => $_getList(2);
+  $core.List<$53.Timestamp> get recentFailedRuns => $_getList(2);
 }
 
 class ResourceStatus extends $pb.GeneratedMessage {
   factory ResourceStatus({
     $9.ResourceName? name,
     ResourceStatus_State? state,
-    $51.Timestamp? lastUpdated,
+    $53.Timestamp? lastUpdated,
     $core.String? revision,
     $core.String? error,
     GetCloudMetadataResponse? cloudMetadata,
@@ -3269,7 +3269,7 @@ class ResourceStatus extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ResourceStatus', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..aOM<$9.ResourceName>(1, _omitFieldNames ? '' : 'name', subBuilder: $9.ResourceName.create)
     ..e<ResourceStatus_State>(2, _omitFieldNames ? '' : 'state', $pb.PbFieldType.OE, defaultOrMaker: ResourceStatus_State.STATE_UNSPECIFIED, valueOf: ResourceStatus_State.valueOf, enumValues: ResourceStatus_State.values)
-    ..aOM<$51.Timestamp>(3, _omitFieldNames ? '' : 'lastUpdated', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(3, _omitFieldNames ? '' : 'lastUpdated', subBuilder: $53.Timestamp.create)
     ..aOS(4, _omitFieldNames ? '' : 'revision')
     ..aOS(5, _omitFieldNames ? '' : 'error')
     ..aOM<GetCloudMetadataResponse>(6, _omitFieldNames ? '' : 'cloudMetadata', subBuilder: GetCloudMetadataResponse.create)
@@ -3323,15 +3323,15 @@ class ResourceStatus extends $pb.GeneratedMessage {
 
   /// state transition timestamp.
   @$pb.TagNumber(3)
-  $51.Timestamp get lastUpdated => $_getN(2);
+  $53.Timestamp get lastUpdated => $_getN(2);
   @$pb.TagNumber(3)
-  set lastUpdated($51.Timestamp v) { setField(3, v); }
+  set lastUpdated($53.Timestamp v) { setField(3, v); }
   @$pb.TagNumber(3)
   $core.bool hasLastUpdated() => $_has(2);
   @$pb.TagNumber(3)
   void clearLastUpdated() => clearField(3);
   @$pb.TagNumber(3)
-  $51.Timestamp ensureLastUpdated() => $_ensure(2);
+  $53.Timestamp ensureLastUpdated() => $_ensure(2);
 
   /// revision of the last config that successfully updated this resource.
   @$pb.TagNumber(4)
@@ -3392,7 +3392,7 @@ class ModuleStatus extends $pb.GeneratedMessage {
   factory ModuleStatus({
     $core.String? moduleName,
     ModuleStatus_State? state,
-    $51.Timestamp? lastUpdated,
+    $53.Timestamp? lastUpdated,
     $core.String? error,
     $core.int? consecutiveFailures,
   }) {
@@ -3421,7 +3421,7 @@ class ModuleStatus extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ModuleStatus', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'moduleName')
     ..e<ModuleStatus_State>(2, _omitFieldNames ? '' : 'state', $pb.PbFieldType.OE, defaultOrMaker: ModuleStatus_State.STATE_UNSPECIFIED, valueOf: ModuleStatus_State.valueOf, enumValues: ModuleStatus_State.values)
-    ..aOM<$51.Timestamp>(3, _omitFieldNames ? '' : 'lastUpdated', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(3, _omitFieldNames ? '' : 'lastUpdated', subBuilder: $53.Timestamp.create)
     ..aOS(4, _omitFieldNames ? '' : 'error')
     ..a<$core.int>(5, _omitFieldNames ? '' : 'consecutiveFailures', $pb.PbFieldType.OU3)
     ..hasRequiredFields = false
@@ -3468,15 +3468,15 @@ class ModuleStatus extends $pb.GeneratedMessage {
 
   /// updated on every state transition
   @$pb.TagNumber(3)
-  $51.Timestamp get lastUpdated => $_getN(2);
+  $53.Timestamp get lastUpdated => $_getN(2);
   @$pb.TagNumber(3)
-  set lastUpdated($51.Timestamp v) { setField(3, v); }
+  set lastUpdated($53.Timestamp v) { setField(3, v); }
   @$pb.TagNumber(3)
   $core.bool hasLastUpdated() => $_has(2);
   @$pb.TagNumber(3)
   void clearLastUpdated() => clearField(3);
   @$pb.TagNumber(3)
-  $51.Timestamp ensureLastUpdated() => $_ensure(2);
+  $53.Timestamp ensureLastUpdated() => $_ensure(2);
 
   /// when a module transitions to unhealthy, this field is populated with the error that caused the transition.
   /// the error persists until the module reenters the Ready state, guaranteed to be nil in the Ready state
@@ -3509,7 +3509,7 @@ class PackageStatus extends $pb.GeneratedMessage {
     $1.PackageType? type,
     PackageStatus_State? state,
     $core.String? error,
-    $51.Timestamp? lastUpdated,
+    $53.Timestamp? lastUpdated,
     $core.String? version,
     $fixnum.Int64? bytesDownloaded,
     $fixnum.Int64? totalBytes,
@@ -3550,7 +3550,7 @@ class PackageStatus extends $pb.GeneratedMessage {
     ..e<$1.PackageType>(2, _omitFieldNames ? '' : 'type', $pb.PbFieldType.OE, defaultOrMaker: $1.PackageType.PACKAGE_TYPE_UNSPECIFIED, valueOf: $1.PackageType.valueOf, enumValues: $1.PackageType.values)
     ..e<PackageStatus_State>(3, _omitFieldNames ? '' : 'state', $pb.PbFieldType.OE, defaultOrMaker: PackageStatus_State.STATE_UNSPECIFIED, valueOf: PackageStatus_State.valueOf, enumValues: PackageStatus_State.values)
     ..aOS(4, _omitFieldNames ? '' : 'error')
-    ..aOM<$51.Timestamp>(5, _omitFieldNames ? '' : 'lastUpdated', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(5, _omitFieldNames ? '' : 'lastUpdated', subBuilder: $53.Timestamp.create)
     ..aOS(6, _omitFieldNames ? '' : 'version')
     ..a<$fixnum.Int64>(7, _omitFieldNames ? '' : 'bytesDownloaded', $pb.PbFieldType.OU6, defaultOrMaker: $fixnum.Int64.ZERO)
     ..a<$fixnum.Int64>(8, _omitFieldNames ? '' : 'totalBytes', $pb.PbFieldType.OU6, defaultOrMaker: $fixnum.Int64.ZERO)
@@ -3620,15 +3620,15 @@ class PackageStatus extends $pb.GeneratedMessage {
 
   /// when this status was last updated
   @$pb.TagNumber(5)
-  $51.Timestamp get lastUpdated => $_getN(4);
+  $53.Timestamp get lastUpdated => $_getN(4);
   @$pb.TagNumber(5)
-  set lastUpdated($51.Timestamp v) { setField(5, v); }
+  set lastUpdated($53.Timestamp v) { setField(5, v); }
   @$pb.TagNumber(5)
   $core.bool hasLastUpdated() => $_has(4);
   @$pb.TagNumber(5)
   void clearLastUpdated() => clearField(5);
   @$pb.TagNumber(5)
-  $51.Timestamp ensureLastUpdated() => $_ensure(4);
+  $53.Timestamp ensureLastUpdated() => $_ensure(4);
 
   /// the version string from PackageConfig
   @$pb.TagNumber(6)
@@ -3665,7 +3665,7 @@ class PackageStatus extends $pb.GeneratedMessage {
 class ConfigStatus extends $pb.GeneratedMessage {
   factory ConfigStatus({
     $core.String? revision,
-    $51.Timestamp? lastUpdated,
+    $53.Timestamp? lastUpdated,
   }) {
     final $result = create();
     if (revision != null) {
@@ -3682,7 +3682,7 @@ class ConfigStatus extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ConfigStatus', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.robot.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'revision')
-    ..aOM<$51.Timestamp>(2, _omitFieldNames ? '' : 'lastUpdated', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(2, _omitFieldNames ? '' : 'lastUpdated', subBuilder: $53.Timestamp.create)
     ..hasRequiredFields = false
   ;
 
@@ -3719,15 +3719,15 @@ class ConfigStatus extends $pb.GeneratedMessage {
 
   /// config ingestion timestamp.
   @$pb.TagNumber(2)
-  $51.Timestamp get lastUpdated => $_getN(1);
+  $53.Timestamp get lastUpdated => $_getN(1);
   @$pb.TagNumber(2)
-  set lastUpdated($51.Timestamp v) { setField(2, v); }
+  set lastUpdated($53.Timestamp v) { setField(2, v); }
   @$pb.TagNumber(2)
   $core.bool hasLastUpdated() => $_has(1);
   @$pb.TagNumber(2)
   void clearLastUpdated() => clearField(2);
   @$pb.TagNumber(2)
-  $51.Timestamp ensureLastUpdated() => $_ensure(1);
+  $53.Timestamp ensureLastUpdated() => $_ensure(1);
 }
 
 class GetVersionRequest extends $pb.GeneratedMessage {
@@ -3847,7 +3847,7 @@ class GetPoseRequest extends $pb.GeneratedMessage {
     $core.String? componentName,
     $core.String? destinationFrame,
     $core.Iterable<$9.Transform>? supplementalTransforms,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (componentName != null) {
@@ -3872,7 +3872,7 @@ class GetPoseRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'componentName')
     ..aOS(2, _omitFieldNames ? '' : 'destinationFrame')
     ..pc<$9.Transform>(3, _omitFieldNames ? '' : 'supplementalTransforms', $pb.PbFieldType.PM, subBuilder: $9.Transform.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -3926,15 +3926,15 @@ class GetPoseRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(3);
+  $52.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(3);
+  $52.Struct ensureExtra() => $_ensure(3);
 }
 
 class GetPoseResponse extends $pb.GeneratedMessage {

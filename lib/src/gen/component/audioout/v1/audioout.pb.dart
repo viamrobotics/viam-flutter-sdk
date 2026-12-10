@@ -14,14 +14,14 @@ import 'dart:core' as $core;
 import 'package:protobuf/protobuf.dart' as $pb;
 
 import '../../../common/v1/common.pb.dart' as $9;
-import '../../../google/protobuf/struct.pb.dart' as $50;
+import '../../../google/protobuf/struct.pb.dart' as $52;
 
 class PlayRequest extends $pb.GeneratedMessage {
   factory PlayRequest({
     $core.String? name,
     $core.List<$core.int>? audioData,
     $9.AudioInfo? audioInfo,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -46,7 +46,7 @@ class PlayRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..a<$core.List<$core.int>>(2, _omitFieldNames ? '' : 'audioData', $pb.PbFieldType.OY)
     ..aOM<$9.AudioInfo>(3, _omitFieldNames ? '' : 'audioInfo', subBuilder: $9.AudioInfo.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -102,15 +102,15 @@ class PlayRequest extends $pb.GeneratedMessage {
   $9.AudioInfo ensureAudioInfo() => $_ensure(2);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(3);
+  $52.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(3);
+  $52.Struct ensureExtra() => $_ensure(3);
 }
 
 enum PlayStreamRequest_Payload {
@@ -250,7 +250,7 @@ class PlayStreamInit extends $pb.GeneratedMessage {
   factory PlayStreamInit({
     $core.String? name,
     $9.AudioInfo? audioInfo,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -271,7 +271,7 @@ class PlayStreamInit extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'PlayStreamInit', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.audioout.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOM<$9.AudioInfo>(2, _omitFieldNames ? '' : 'audioInfo', subBuilder: $9.AudioInfo.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -317,15 +317,15 @@ class PlayStreamInit extends $pb.GeneratedMessage {
   $9.AudioInfo ensureAudioInfo() => $_ensure(1);
 
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class PlayResponse extends $pb.GeneratedMessage {

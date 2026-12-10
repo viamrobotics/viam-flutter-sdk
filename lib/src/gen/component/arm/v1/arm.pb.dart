@@ -14,13 +14,13 @@ import 'dart:core' as $core;
 import 'package:protobuf/protobuf.dart' as $pb;
 
 import '../../../common/v1/common.pb.dart' as $9;
-import '../../../google/protobuf/duration.pb.dart' as $49;
-import '../../../google/protobuf/struct.pb.dart' as $50;
+import '../../../google/protobuf/duration.pb.dart' as $51;
+import '../../../google/protobuf/struct.pb.dart' as $52;
 
 class GetEndPositionRequest extends $pb.GeneratedMessage {
   factory GetEndPositionRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -37,7 +37,7 @@ class GetEndPositionRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetEndPositionRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.arm.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -74,15 +74,15 @@ class GetEndPositionRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetEndPositionResponse extends $pb.GeneratedMessage {
@@ -280,7 +280,7 @@ class JointAccelerations extends $pb.GeneratedMessage {
 class GetJointPositionsRequest extends $pb.GeneratedMessage {
   factory GetJointPositionsRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -297,7 +297,7 @@ class GetJointPositionsRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetJointPositionsRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.arm.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -334,15 +334,15 @@ class GetJointPositionsRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetJointPositionsResponse extends $pb.GeneratedMessage {
@@ -405,7 +405,7 @@ class MoveToPositionRequest extends $pb.GeneratedMessage {
   factory MoveToPositionRequest({
     $core.String? name,
     $9.Pose? to,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -426,7 +426,7 @@ class MoveToPositionRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'MoveToPositionRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.arm.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOM<$9.Pose>(2, _omitFieldNames ? '' : 'to', subBuilder: $9.Pose.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -475,15 +475,15 @@ class MoveToPositionRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class MoveToPositionResponse extends $pb.GeneratedMessage {
@@ -522,7 +522,7 @@ class MoveToJointPositionsRequest extends $pb.GeneratedMessage {
   factory MoveToJointPositionsRequest({
     $core.String? name,
     JointPositions? positions,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -543,7 +543,7 @@ class MoveToJointPositionsRequest extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'MoveToJointPositionsRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.arm.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOM<JointPositions>(2, _omitFieldNames ? '' : 'positions', subBuilder: JointPositions.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -593,15 +593,15 @@ class MoveToJointPositionsRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(2);
+  $52.Struct get extra => $_getN(2);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(2);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(2);
+  $52.Struct ensureExtra() => $_ensure(2);
 }
 
 class MoveToJointPositionsResponse extends $pb.GeneratedMessage {
@@ -641,7 +641,7 @@ class MoveThroughJointPositionsRequest extends $pb.GeneratedMessage {
     $core.String? name,
     $core.Iterable<JointPositions>? positions,
     MoveOptions? options,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -666,7 +666,7 @@ class MoveThroughJointPositionsRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..pc<JointPositions>(2, _omitFieldNames ? '' : 'positions', $pb.PbFieldType.PM, subBuilder: JointPositions.create)
     ..aOM<MoveOptions>(3, _omitFieldNames ? '' : 'options', subBuilder: MoveOptions.create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -719,15 +719,15 @@ class MoveThroughJointPositionsRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(3);
+  $52.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(3);
+  $52.Struct ensureExtra() => $_ensure(3);
 }
 
 class MoveThroughJointPositionsResponse extends $pb.GeneratedMessage {
@@ -836,7 +836,7 @@ class TrajectoryPoint_KinematicConstraints extends $pb.GeneratedMessage {
 /// One waypoint in a streamed joint-space trajectory.
 class TrajectoryPoint extends $pb.GeneratedMessage {
   factory TrajectoryPoint({
-    $49.Duration? time,
+    $51.Duration? time,
     JointPositions? positions,
     TrajectoryPoint_KinematicConstraints? constraints,
   }) {
@@ -857,7 +857,7 @@ class TrajectoryPoint extends $pb.GeneratedMessage {
   factory TrajectoryPoint.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'TrajectoryPoint', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.arm.v1'), createEmptyInstance: create)
-    ..aOM<$49.Duration>(1, _omitFieldNames ? '' : 'time', subBuilder: $49.Duration.create)
+    ..aOM<$51.Duration>(1, _omitFieldNames ? '' : 'time', subBuilder: $51.Duration.create)
     ..aOM<JointPositions>(2, _omitFieldNames ? '' : 'positions', subBuilder: JointPositions.create)
     ..aOM<TrajectoryPoint_KinematicConstraints>(3, _omitFieldNames ? '' : 'constraints', subBuilder: TrajectoryPoint_KinematicConstraints.create)
     ..hasRequiredFields = false
@@ -888,15 +888,15 @@ class TrajectoryPoint extends $pb.GeneratedMessage {
   /// for the first point of the stream and strictly increasing thereafter. Server implementations
   /// should validate these constraints.
   @$pb.TagNumber(1)
-  $49.Duration get time => $_getN(0);
+  $51.Duration get time => $_getN(0);
   @$pb.TagNumber(1)
-  set time($49.Duration v) { setField(1, v); }
+  set time($51.Duration v) { setField(1, v); }
   @$pb.TagNumber(1)
   $core.bool hasTime() => $_has(0);
   @$pb.TagNumber(1)
   void clearTime() => clearField(1);
   @$pb.TagNumber(1)
-  $49.Duration ensureTime() => $_ensure(0);
+  $51.Duration ensureTime() => $_ensure(0);
 
   /// Joint positions at this waypoint.
   @$pb.TagNumber(2)
@@ -925,7 +925,7 @@ class TrajectoryPoint extends $pb.GeneratedMessage {
 
 class MoveThroughJointPositionsStreamedRequest_Init extends $pb.GeneratedMessage {
   factory MoveThroughJointPositionsStreamedRequest_Init({
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (extra != null) {
@@ -938,7 +938,7 @@ class MoveThroughJointPositionsStreamedRequest_Init extends $pb.GeneratedMessage
   factory MoveThroughJointPositionsStreamedRequest_Init.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'MoveThroughJointPositionsStreamedRequest.Init', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.arm.v1'), createEmptyInstance: create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -965,15 +965,15 @@ class MoveThroughJointPositionsStreamedRequest_Init extends $pb.GeneratedMessage
 
   /// Additional sticky arguments to the method.
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(0);
+  $52.Struct get extra => $_getN(0);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(0);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(0);
+  $52.Struct ensureExtra() => $_ensure(0);
 }
 
 class MoveThroughJointPositionsStreamedRequest_TrajectoryBatch extends $pb.GeneratedMessage {
@@ -1134,7 +1134,7 @@ class MoveThroughJointPositionsStreamedRequest extends $pb.GeneratedMessage {
 /// successfully issued/enqueued to the arm.
 class MoveThroughJointPositionsStreamedResponse_BatchAck extends $pb.GeneratedMessage {
   factory MoveThroughJointPositionsStreamedResponse_BatchAck({
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (extra != null) {
@@ -1147,7 +1147,7 @@ class MoveThroughJointPositionsStreamedResponse_BatchAck extends $pb.GeneratedMe
   factory MoveThroughJointPositionsStreamedResponse_BatchAck.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'MoveThroughJointPositionsStreamedResponse.BatchAck', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.arm.v1'), createEmptyInstance: create)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1174,15 +1174,15 @@ class MoveThroughJointPositionsStreamedResponse_BatchAck extends $pb.GeneratedMe
 
   /// Additional reply data
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(0);
+  $52.Struct get extra => $_getN(0);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(0);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(0);
+  $52.Struct ensureExtra() => $_ensure(0);
 }
 
 enum MoveThroughJointPositionsStreamedResponse_Message {
@@ -1254,7 +1254,7 @@ class MoveThroughJointPositionsStreamedResponse extends $pb.GeneratedMessage {
 class StopRequest extends $pb.GeneratedMessage {
   factory StopRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1271,7 +1271,7 @@ class StopRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'StopRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.arm.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1308,15 +1308,15 @@ class StopRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class StopResponse extends $pb.GeneratedMessage {
@@ -1648,7 +1648,7 @@ class SetManualModeRequest extends $pb.GeneratedMessage {
     $core.String? name,
     $core.bool? manualMode,
     $core.int? enabledFor,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1673,7 +1673,7 @@ class SetManualModeRequest extends $pb.GeneratedMessage {
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOB(2, _omitFieldNames ? '' : 'manualMode')
     ..a<$core.int>(3, _omitFieldNames ? '' : 'enabledFor', $pb.PbFieldType.O3)
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1730,15 +1730,15 @@ class SetManualModeRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(3);
+  $52.Struct get extra => $_getN(3);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(3);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(3);
+  $52.Struct ensureExtra() => $_ensure(3);
 }
 
 class SetManualModeResponse extends $pb.GeneratedMessage {
@@ -1776,7 +1776,7 @@ class SetManualModeResponse extends $pb.GeneratedMessage {
 class GetManualModeRequest extends $pb.GeneratedMessage {
   factory GetManualModeRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1793,7 +1793,7 @@ class GetManualModeRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetManualModeRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.arm.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1830,15 +1830,15 @@ class GetManualModeRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetManualModeResponse extends $pb.GeneratedMessage {
@@ -1895,7 +1895,7 @@ class GetManualModeResponse extends $pb.GeneratedMessage {
 class GetPropertiesRequest extends $pb.GeneratedMessage {
   factory GetPropertiesRequest({
     $core.String? name,
-    $50.Struct? extra,
+    $52.Struct? extra,
   }) {
     final $result = create();
     if (name != null) {
@@ -1912,7 +1912,7 @@ class GetPropertiesRequest extends $pb.GeneratedMessage {
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetPropertiesRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.component.arm.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..aOM<$50.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $50.Struct.create)
+    ..aOM<$52.Struct>(99, _omitFieldNames ? '' : 'extra', subBuilder: $52.Struct.create)
     ..hasRequiredFields = false
   ;
 
@@ -1949,15 +1949,15 @@ class GetPropertiesRequest extends $pb.GeneratedMessage {
 
   /// Additional arguments to the method
   @$pb.TagNumber(99)
-  $50.Struct get extra => $_getN(1);
+  $52.Struct get extra => $_getN(1);
   @$pb.TagNumber(99)
-  set extra($50.Struct v) { setField(99, v); }
+  set extra($52.Struct v) { setField(99, v); }
   @$pb.TagNumber(99)
   $core.bool hasExtra() => $_has(1);
   @$pb.TagNumber(99)
   void clearExtra() => clearField(99);
   @$pb.TagNumber(99)
-  $50.Struct ensureExtra() => $_ensure(1);
+  $52.Struct ensureExtra() => $_ensure(1);
 }
 
 class GetPropertiesResponse extends $pb.GeneratedMessage {

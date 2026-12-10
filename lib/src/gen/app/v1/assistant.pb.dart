@@ -13,8 +13,8 @@ import 'dart:core' as $core;
 
 import 'package:protobuf/protobuf.dart' as $pb;
 
-import '../../google/protobuf/duration.pb.dart' as $49;
-import '../../google/protobuf/timestamp.pb.dart' as $51;
+import '../../google/protobuf/duration.pb.dart' as $51;
+import '../../google/protobuf/timestamp.pb.dart' as $53;
 import 'assistant.pbenum.dart';
 
 export 'assistant.pbenum.dart';
@@ -1336,7 +1336,7 @@ class AssistantConversationListItem extends $pb.GeneratedMessage {
   factory AssistantConversationListItem({
     $core.String? conversationId,
     $core.String? title,
-    $51.Timestamp? updatedAt,
+    $53.Timestamp? updatedAt,
     $core.bool? running,
   }) {
     final $result = create();
@@ -1361,7 +1361,7 @@ class AssistantConversationListItem extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'AssistantConversationListItem', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.app.v1'), createEmptyInstance: create)
     ..aOS(1, _omitFieldNames ? '' : 'conversationId')
     ..aOS(2, _omitFieldNames ? '' : 'title')
-    ..aOM<$51.Timestamp>(3, _omitFieldNames ? '' : 'updatedAt', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(3, _omitFieldNames ? '' : 'updatedAt', subBuilder: $53.Timestamp.create)
     ..aOB(4, _omitFieldNames ? '' : 'running')
     ..hasRequiredFields = false
   ;
@@ -1406,15 +1406,15 @@ class AssistantConversationListItem extends $pb.GeneratedMessage {
   void clearTitle() => clearField(2);
 
   @$pb.TagNumber(3)
-  $51.Timestamp get updatedAt => $_getN(2);
+  $53.Timestamp get updatedAt => $_getN(2);
   @$pb.TagNumber(3)
-  set updatedAt($51.Timestamp v) { setField(3, v); }
+  set updatedAt($53.Timestamp v) { setField(3, v); }
   @$pb.TagNumber(3)
   $core.bool hasUpdatedAt() => $_has(2);
   @$pb.TagNumber(3)
   void clearUpdatedAt() => clearField(3);
   @$pb.TagNumber(3)
-  $51.Timestamp ensureUpdatedAt() => $_ensure(2);
+  $53.Timestamp ensureUpdatedAt() => $_ensure(2);
 
   /// A turn is running in this conversation.
   @$pb.TagNumber(4)
@@ -1624,9 +1624,9 @@ class AssistantTranscriptMessage extends $pb.GeneratedMessage {
   factory AssistantTranscriptMessage({
     AssistantMessageRole? role,
     $core.String? text,
-    $51.Timestamp? createdAt,
+    $53.Timestamp? createdAt,
     $core.Iterable<AssistantTranscriptStep>? steps,
-    $49.Duration? workedFor,
+    $51.Duration? workedFor,
   }) {
     final $result = create();
     if (role != null) {
@@ -1653,9 +1653,9 @@ class AssistantTranscriptMessage extends $pb.GeneratedMessage {
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'AssistantTranscriptMessage', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.app.v1'), createEmptyInstance: create)
     ..e<AssistantMessageRole>(1, _omitFieldNames ? '' : 'role', $pb.PbFieldType.OE, defaultOrMaker: AssistantMessageRole.ASSISTANT_MESSAGE_ROLE_UNSPECIFIED, valueOf: AssistantMessageRole.valueOf, enumValues: AssistantMessageRole.values)
     ..aOS(2, _omitFieldNames ? '' : 'text')
-    ..aOM<$51.Timestamp>(3, _omitFieldNames ? '' : 'createdAt', subBuilder: $51.Timestamp.create)
+    ..aOM<$53.Timestamp>(3, _omitFieldNames ? '' : 'createdAt', subBuilder: $53.Timestamp.create)
     ..pc<AssistantTranscriptStep>(4, _omitFieldNames ? '' : 'steps', $pb.PbFieldType.PM, subBuilder: AssistantTranscriptStep.create)
-    ..aOM<$49.Duration>(5, _omitFieldNames ? '' : 'workedFor', subBuilder: $49.Duration.create)
+    ..aOM<$51.Duration>(5, _omitFieldNames ? '' : 'workedFor', subBuilder: $51.Duration.create)
     ..hasRequiredFields = false
   ;
 
@@ -1701,15 +1701,15 @@ class AssistantTranscriptMessage extends $pb.GeneratedMessage {
 
   /// When the message was sent. For a reply, when its last step was stored.
   @$pb.TagNumber(3)
-  $51.Timestamp get createdAt => $_getN(2);
+  $53.Timestamp get createdAt => $_getN(2);
   @$pb.TagNumber(3)
-  set createdAt($51.Timestamp v) { setField(3, v); }
+  set createdAt($53.Timestamp v) { setField(3, v); }
   @$pb.TagNumber(3)
   $core.bool hasCreatedAt() => $_has(2);
   @$pb.TagNumber(3)
   void clearCreatedAt() => clearField(3);
   @$pb.TagNumber(3)
-  $51.Timestamp ensureCreatedAt() => $_ensure(2);
+  $53.Timestamp ensureCreatedAt() => $_ensure(2);
 
   /// A reply's narration and tool calls, in order, before its answer.
   @$pb.TagNumber(4)
@@ -1718,15 +1718,15 @@ class AssistantTranscriptMessage extends $pb.GeneratedMessage {
   /// How long the reply took, from the user's message to the answer. Unset while the reply is
   /// unfinished, and for a reply stored without times.
   @$pb.TagNumber(5)
-  $49.Duration get workedFor => $_getN(4);
+  $51.Duration get workedFor => $_getN(4);
   @$pb.TagNumber(5)
-  set workedFor($49.Duration v) { setField(5, v); }
+  set workedFor($51.Duration v) { setField(5, v); }
   @$pb.TagNumber(5)
   $core.bool hasWorkedFor() => $_has(4);
   @$pb.TagNumber(5)
   void clearWorkedFor() => clearField(5);
   @$pb.TagNumber(5)
-  $49.Duration ensureWorkedFor() => $_ensure(4);
+  $51.Duration ensureWorkedFor() => $_ensure(4);
 }
 
 enum AssistantTranscriptStep_Step {

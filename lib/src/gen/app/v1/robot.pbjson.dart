@@ -299,6 +299,7 @@ const ServiceConfig$json = {
     {'1': 'api', '3': 9, '4': 1, '5': 9, '10': 'api'},
     {'1': 'service_configs', '3': 10, '4': 3, '5': 11, '6': '.viam.app.v1.ResourceLevelServiceConfig', '8': {}, '10': 'serviceConfigs'},
     {'1': 'log_configuration', '3': 11, '4': 1, '5': 11, '6': '.viam.app.v1.LogConfiguration', '10': 'logConfiguration'},
+    {'1': 'frame', '3': 12, '4': 1, '5': 11, '6': '.viam.app.v1.Frame', '10': 'frame'},
   ],
 };
 
@@ -311,7 +312,7 @@ final $typed_data.Uint8List serviceConfigDescriptor = $convert.base64Decode(
     'Y2VfY29uZmlncxgKIAMoCzInLnZpYW0uYXBwLnYxLlJlc291cmNlTGV2ZWxTZXJ2aWNlQ29uZm'
     'lnQhqahJ4DFWpzb246InNlcnZpY2VfY29uZmlnIlIOc2VydmljZUNvbmZpZ3MSSgoRbG9nX2Nv'
     'bmZpZ3VyYXRpb24YCyABKAsyHS52aWFtLmFwcC52MS5Mb2dDb25maWd1cmF0aW9uUhBsb2dDb2'
-    '5maWd1cmF0aW9u');
+    '5maWd1cmF0aW9uEigKBWZyYW1lGAwgASgLMhIudmlhbS5hcHAudjEuRnJhbWVSBWZyYW1l');
 
 @$core.Deprecated('Use networkConfigDescriptor instead')
 const NetworkConfig$json = {
