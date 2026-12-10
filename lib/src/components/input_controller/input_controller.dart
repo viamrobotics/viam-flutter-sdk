@@ -75,6 +75,15 @@ abstract class InputController extends Resource {
   /// For more information, see [InputController component](https://docs.viam.com/reference/apis/components/input-controller/#getgeometries).
   Future<List<Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [InputController]
+  ///
+  /// ```
+  /// final models = await myInputController.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [InputController component](https://docs.viam.com/reference/apis/components/input-controller/#get3dmodels).
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [ResourceName] for this [InputController] with the given [name]
   ///
   /// ```

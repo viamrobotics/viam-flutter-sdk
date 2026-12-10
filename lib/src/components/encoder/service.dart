@@ -65,6 +65,13 @@ class EncoderService extends EncoderServiceBase {
   }
 
   @override
+  Future<common_pb.Get3DModelsResponse> get3DModels(ServiceCall call, common_pb.Get3DModelsRequest request) async {
+    final encoder = _fromManager(request.name);
+    final models = await encoder.get3DModels(extra: request.extra.toMap());
+    return common_pb.Get3DModelsResponse()..models.addAll(models);
+  }
+
+  @override
   Future<common_pb.GetStatusResponse> getStatus(ServiceCall call, common_pb.GetStatusRequest request) async {
     final encoder = _fromManager(request.name);
     final result = await encoder.getStatus();

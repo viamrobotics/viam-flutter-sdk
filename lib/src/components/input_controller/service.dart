@@ -52,6 +52,13 @@ class InputControllerService extends InputControllerServiceBase {
   }
 
   @override
+  Future<common_pb.Get3DModelsResponse> get3DModels(ServiceCall call, common_pb.Get3DModelsRequest request) async {
+    final inputController = _fromManager(request.name);
+    final models = await inputController.get3DModels(extra: request.extra.toMap());
+    return common_pb.Get3DModelsResponse()..models.addAll(models);
+  }
+
+  @override
   Future<common_pb.DoCommandResponse> doCommand(ServiceCall call, common_pb.DoCommandRequest request) async {
     final inputController = _fromManager(request.name);
     final result = await inputController.doCommand(request.command.toMap());

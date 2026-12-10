@@ -36,6 +36,13 @@ class PoseTrackerService extends PoseTrackerServiceBase {
   }
 
   @override
+  Future<common_pb.Get3DModelsResponse> get3DModels(ServiceCall call, common_pb.Get3DModelsRequest request) async {
+    final poseTracker = _fromManager(request.name);
+    final models = await poseTracker.get3DModels(extra: request.extra.toMap());
+    return common_pb.Get3DModelsResponse()..models.addAll(models);
+  }
+
+  @override
   Future<common_pb.DoCommandResponse> doCommand(ServiceCall call, common_pb.DoCommandRequest request) async {
     final poseTracker = _fromManager(request.name);
     final result = await poseTracker.doCommand(request.command.toMap());

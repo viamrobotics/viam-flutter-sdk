@@ -58,6 +58,14 @@ class FakeServo extends Servo {
     this.extra = extra;
     return geometries;
   }
+
+  Map<String, Mesh> models = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return models;
+  }
 }
 
 void main() {
@@ -116,6 +124,11 @@ void main() {
     test('getGeometries', () async {
       final result = await servo.getGeometries();
       expect(result, servo.geometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await servo.get3DModels();
+      expect(result, servo.models);
     });
   });
 
@@ -207,6 +220,12 @@ void main() {
         final response = await client.getGeometries(GetGeometriesRequest()..name = name);
         expect(response.geometries, servo.geometries);
       });
+
+      test('get3DModels', () async {
+        final client = ServoServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, servo.models);
+      });
     });
     group('Servo Client Tests', () {
       test('move should move the servo to new given position', () async {
@@ -251,6 +270,12 @@ void main() {
         final client = ServoClient(servo.name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, servo.geometries);
+      });
+
+      test('get3DModels', () async {
+        final client = ServoClient(servo.name, channel);
+        final models = await client.get3DModels();
+        expect(models, servo.models);
       });
     });
   });

@@ -119,6 +119,15 @@ class MotorClient extends Motor with RPCDebugLoggerMixin implements ResourceRPCC
   }
 
   @override
+  Future<Map<String, common_pb.Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    final request = common_pb.Get3DModelsRequest()
+      ..name = name
+      ..extra = extra?.toStruct() ?? Struct();
+    final response = await client.get3DModels(request, options: callOptions);
+    return response.models;
+  }
+
+  @override
   Future<Map<String, dynamic>> doCommand(Map<String, dynamic> command) async {
     final request = common_pb.DoCommandRequest()
       ..name = name

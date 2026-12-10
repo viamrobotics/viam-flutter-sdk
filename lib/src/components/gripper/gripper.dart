@@ -119,6 +119,15 @@ abstract class Gripper extends Resource {
   /// For more information, see [Gripper component](https://docs.viam.com/reference/apis/components/gripper/#getgeometries).
   Future<List<Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [Gripper]
+  ///
+  /// ```
+  /// final models = await myGripper.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [Gripper component](https://docs.viam.com/reference/apis/components/gripper/#get3dmodels).
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [ResourceName] for the [Gripper] with the given [name]
   ///
   /// ```

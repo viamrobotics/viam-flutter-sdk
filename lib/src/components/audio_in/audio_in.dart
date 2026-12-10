@@ -29,6 +29,13 @@ abstract class AudioIn extends Resource {
   /// ```
   Future<List<Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [AudioIn]
+  ///
+  /// ```
+  /// final models = await myAudioIn.get3DModels();
+  /// ```
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [ResourceName] for this [AudioIn] with the given [name]
   static ResourceName getResourceName(String name) {
     return AudioIn.subtype.getResourceName(name);

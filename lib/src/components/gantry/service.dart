@@ -78,6 +78,13 @@ class GantryService extends GantryServiceBase {
   }
 
   @override
+  Future<Get3DModelsResponse> get3DModels(ServiceCall call, Get3DModelsRequest request) async {
+    final gantry = _fromManager(request.name);
+    final models = await gantry.get3DModels(extra: request.extra.toMap());
+    return Get3DModelsResponse()..models.addAll(models);
+  }
+
+  @override
   Future<GetKinematicsResponse> getKinematics(ServiceCall call, GetKinematicsRequest request) async {
     final gantry = _fromManager(request.name);
     final response = await gantry.getKinematics(

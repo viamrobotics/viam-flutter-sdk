@@ -2,7 +2,7 @@ import 'package:fixnum/fixnum.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:grpc/grpc.dart';
 import 'package:viam_sdk/src/components/base/service.dart';
-import 'package:viam_sdk/src/gen/common/v1/common.pb.dart' show Geometry, GetGeometriesRequest, GetStatusRequest;
+import 'package:viam_sdk/src/gen/common/v1/common.pb.dart' show Geometry, Get3DModelsRequest, GetGeometriesRequest, GetStatusRequest, Mesh;
 import 'package:viam_sdk/src/gen/component/base/v1/base.pbgrpc.dart';
 import 'package:viam_sdk/src/resource/manager.dart';
 import 'package:viam_sdk/src/utils.dart';
@@ -108,6 +108,14 @@ class FakeBase extends Base {
     this.extra = extra;
     return geometries;
   }
+
+  Map<String, Mesh> models = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return models;
+  }
 }
 
 void main() {
@@ -205,6 +213,11 @@ void main() {
     test('getGeometries', () async {
       final result = await base.getGeometries();
       expect(result, base.geometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await base.get3DModels();
+      expect(result, base.models);
     });
 
     test('extra', () async {
@@ -377,6 +390,12 @@ void main() {
         expect(response.geometries, base.geometries);
       });
 
+      test('get3DModels', () async {
+        final client = BaseServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, base.models);
+      });
+
       test('extra', () async {
         expect(base.extra, null);
 
@@ -491,6 +510,12 @@ void main() {
         final client = BaseClient(name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, base.geometries);
+      });
+
+      test('get3DModels', () async {
+        final client = BaseClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, base.models);
       });
 
       test('extra', () async {

@@ -98,6 +98,14 @@ class FakeGripper extends Gripper {
     return geometries;
   }
 
+  Map<String, Mesh> models = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return models;
+  }
+
   @override
   Future<void> setPercentOpen(double percentOpen, {Map<String, dynamic>? extra}) async {
     percentOpenValue = percentOpen;
@@ -179,6 +187,11 @@ void main() {
     test('getGeometries', () async {
       final result = await gripper.getGeometries();
       expect(result, gripper.geometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await gripper.get3DModels();
+      expect(result, gripper.models);
     });
 
     test('extra', () async {
@@ -353,6 +366,12 @@ void main() {
         expect(response.geometries, gripper.geometries);
       });
 
+      test('get3DModels', () async {
+        final client = GripperServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, gripper.models);
+      });
+
       test('setPercentOpen', () async {
         final client = GripperServiceClient(channel);
         await client.setPercentOpen(
@@ -473,6 +492,12 @@ void main() {
         final client = GripperClient(name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, gripper.geometries);
+      });
+
+      test('get3DModels', () async {
+        final client = GripperClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, gripper.models);
       });
 
       test('setPercentOpen', () async {

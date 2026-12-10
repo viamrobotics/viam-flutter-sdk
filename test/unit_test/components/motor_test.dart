@@ -1,7 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:grpc/grpc.dart';
 import 'package:viam_sdk/src/components/motor/service.dart';
-import 'package:viam_sdk/src/gen/common/v1/common.pb.dart' show Geometry, GetGeometriesRequest, GetStatusRequest;
+import 'package:viam_sdk/src/gen/common/v1/common.pb.dart'
+    show Geometry, Get3DModelsRequest, GetGeometriesRequest, GetStatusRequest, Mesh;
 import 'package:viam_sdk/src/gen/component/motor/v1/motor.pbgrpc.dart';
 import 'package:viam_sdk/src/resource/manager.dart';
 import 'package:viam_sdk/src/utils.dart';
@@ -104,6 +105,14 @@ class FakeMotor extends Motor {
   Future<List<Geometry>> getGeometries({Map<String, dynamic>? extra}) async {
     this.extra = extra;
     return geometries;
+  }
+
+  Map<String, Mesh> models = {'model1': Mesh()..contentType = 'ply'};
+
+  @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    this.extra = extra;
+    return models;
   }
 }
 
@@ -209,6 +218,11 @@ void main() {
     test('getGeometries', () async {
       final result = await motor.getGeometries();
       expect(result, motor.geometries);
+    });
+
+    test('get3DModels', () async {
+      final result = await motor.get3DModels();
+      expect(result, motor.models);
     });
 
     test('extra', () async {
@@ -400,6 +414,12 @@ void main() {
         expect(response.geometries, motor.geometries);
       });
 
+      test('get3DModels', () async {
+        final client = MotorServiceClient(channel);
+        final response = await client.get3DModels(Get3DModelsRequest()..name = name);
+        expect(response.models, motor.models);
+      });
+
       test('extra', () async {
         expect(motor.extra, null);
 
@@ -521,6 +541,12 @@ void main() {
         final client = MotorClient(name, channel);
         final geometries = await client.getGeometries();
         expect(geometries, motor.geometries);
+      });
+
+      test('get3DModels', () async {
+        final client = MotorClient(name, channel);
+        final models = await client.get3DModels();
+        expect(models, motor.models);
       });
 
       test('extra', () async {

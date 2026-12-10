@@ -150,6 +150,15 @@ abstract class Motor extends Resource {
   /// For more information, see [Motor component](https://docs.viam.com/reference/apis/components/motor/#getgeometries).
   Future<List<common_pb.Geometry>> getGeometries({Map<String, dynamic>? extra});
 
+  /// Get the [Map] of 3D models associated with the [Motor]
+  ///
+  /// ```
+  /// final models = await myMotor.get3DModels();
+  /// ```
+  ///
+  /// For more information, see [Motor component](https://docs.viam.com/reference/apis/components/motor/#get3dmodels).
+  Future<Map<String, common_pb.Mesh>> get3DModels({Map<String, dynamic>? extra});
+
   /// Get the [common_pb.ResourceName] for this [Motor] with the given [name].
   ///
   /// ```

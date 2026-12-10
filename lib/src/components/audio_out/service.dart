@@ -81,6 +81,13 @@ class AudioOutService extends AudioOutServiceBase {
   }
 
   @override
+  Future<Get3DModelsResponse> get3DModels(ServiceCall call, Get3DModelsRequest request) async {
+    final audioOut = _fromManager(request.name);
+    final models = await audioOut.get3DModels(extra: request.extra.toMap());
+    return Get3DModelsResponse()..models.addAll(models);
+  }
+
+  @override
   Future<GetStatusResponse> getStatus(ServiceCall call, GetStatusRequest request) async {
     final audioOut = _fromManager(request.name);
     final result = await audioOut.getStatus();
