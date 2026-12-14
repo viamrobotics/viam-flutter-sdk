@@ -78,6 +78,10 @@ class BoardServiceClient extends $grpc.Client {
       '/viam.component.board.v1.BoardService/GetGeometries',
       ($9.GetGeometriesRequest value) => value.writeToBuffer(),
       ($core.List<$core.int> value) => $9.GetGeometriesResponse.fromBuffer(value));
+  static final _$get3DModels = $grpc.ClientMethod<$9.Get3DModelsRequest, $9.Get3DModelsResponse>(
+      '/viam.component.board.v1.BoardService/Get3DModels',
+      ($9.Get3DModelsRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $9.Get3DModelsResponse.fromBuffer(value));
 
   BoardServiceClient($grpc.ClientChannel channel,
       {$grpc.CallOptions? options,
@@ -139,6 +143,10 @@ class BoardServiceClient extends $grpc.Client {
 
   $grpc.ResponseFuture<$9.GetGeometriesResponse> getGeometries($9.GetGeometriesRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getGeometries, request, options: options);
+  }
+
+  $grpc.ResponseFuture<$9.Get3DModelsResponse> get3DModels($9.Get3DModelsRequest request, {$grpc.CallOptions? options}) {
+    return $createUnaryCall(_$get3DModels, request, options: options);
   }
 }
 
@@ -245,6 +253,13 @@ abstract class BoardServiceBase extends $grpc.Service {
         false,
         ($core.List<$core.int> value) => $9.GetGeometriesRequest.fromBuffer(value),
         ($9.GetGeometriesResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$9.Get3DModelsRequest, $9.Get3DModelsResponse>(
+        'Get3DModels',
+        get3DModels_Pre,
+        false,
+        false,
+        ($core.List<$core.int> value) => $9.Get3DModelsRequest.fromBuffer(value),
+        ($9.Get3DModelsResponse value) => value.writeToBuffer()));
   }
 
   $async.Future<$22.SetGPIOResponse> setGPIO_Pre($grpc.ServiceCall call, $async.Future<$22.SetGPIORequest> request) async {
@@ -303,6 +318,10 @@ abstract class BoardServiceBase extends $grpc.Service {
     return getGeometries(call, await request);
   }
 
+  $async.Future<$9.Get3DModelsResponse> get3DModels_Pre($grpc.ServiceCall call, $async.Future<$9.Get3DModelsRequest> request) async {
+    return get3DModels(call, await request);
+  }
+
   $async.Future<$22.SetGPIOResponse> setGPIO($grpc.ServiceCall call, $22.SetGPIORequest request);
   $async.Future<$22.GetGPIOResponse> getGPIO($grpc.ServiceCall call, $22.GetGPIORequest request);
   $async.Future<$22.PWMResponse> pWM($grpc.ServiceCall call, $22.PWMRequest request);
@@ -317,4 +336,5 @@ abstract class BoardServiceBase extends $grpc.Service {
   $async.Stream<$22.StreamTicksResponse> streamTicks($grpc.ServiceCall call, $22.StreamTicksRequest request);
   $async.Future<$22.SetPowerModeResponse> setPowerMode($grpc.ServiceCall call, $22.SetPowerModeRequest request);
   $async.Future<$9.GetGeometriesResponse> getGeometries($grpc.ServiceCall call, $9.GetGeometriesRequest request);
+  $async.Future<$9.Get3DModelsResponse> get3DModels($grpc.ServiceCall call, $9.Get3DModelsRequest request);
 }

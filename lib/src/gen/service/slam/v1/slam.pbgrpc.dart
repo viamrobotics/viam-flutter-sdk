@@ -16,28 +16,28 @@ import 'package:grpc/service_api.dart' as $grpc;
 import 'package:protobuf/protobuf.dart' as $pb;
 
 import '../../../common/v1/common.pb.dart' as $9;
-import 'slam.pb.dart' as $44;
+import 'slam.pb.dart' as $45;
 
 export 'slam.pb.dart';
 
 @$pb.GrpcServiceName('viam.service.slam.v1.SLAMService')
 class SLAMServiceClient extends $grpc.Client {
-  static final _$getPosition = $grpc.ClientMethod<$44.GetPositionRequest, $44.GetPositionResponse>(
+  static final _$getPosition = $grpc.ClientMethod<$45.GetPositionRequest, $45.GetPositionResponse>(
       '/viam.service.slam.v1.SLAMService/GetPosition',
-      ($44.GetPositionRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $44.GetPositionResponse.fromBuffer(value));
-  static final _$getPointCloudMap = $grpc.ClientMethod<$44.GetPointCloudMapRequest, $44.GetPointCloudMapResponse>(
+      ($45.GetPositionRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $45.GetPositionResponse.fromBuffer(value));
+  static final _$getPointCloudMap = $grpc.ClientMethod<$45.GetPointCloudMapRequest, $45.GetPointCloudMapResponse>(
       '/viam.service.slam.v1.SLAMService/GetPointCloudMap',
-      ($44.GetPointCloudMapRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $44.GetPointCloudMapResponse.fromBuffer(value));
-  static final _$getInternalState = $grpc.ClientMethod<$44.GetInternalStateRequest, $44.GetInternalStateResponse>(
+      ($45.GetPointCloudMapRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $45.GetPointCloudMapResponse.fromBuffer(value));
+  static final _$getInternalState = $grpc.ClientMethod<$45.GetInternalStateRequest, $45.GetInternalStateResponse>(
       '/viam.service.slam.v1.SLAMService/GetInternalState',
-      ($44.GetInternalStateRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $44.GetInternalStateResponse.fromBuffer(value));
-  static final _$getProperties = $grpc.ClientMethod<$44.GetPropertiesRequest, $44.GetPropertiesResponse>(
+      ($45.GetInternalStateRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $45.GetInternalStateResponse.fromBuffer(value));
+  static final _$getProperties = $grpc.ClientMethod<$45.GetPropertiesRequest, $45.GetPropertiesResponse>(
       '/viam.service.slam.v1.SLAMService/GetProperties',
-      ($44.GetPropertiesRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $44.GetPropertiesResponse.fromBuffer(value));
+      ($45.GetPropertiesRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $45.GetPropertiesResponse.fromBuffer(value));
   static final _$doCommand = $grpc.ClientMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
       '/viam.service.slam.v1.SLAMService/DoCommand',
       ($9.DoCommandRequest value) => value.writeToBuffer(),
@@ -53,19 +53,19 @@ class SLAMServiceClient extends $grpc.Client {
       : super(channel, options: options,
         interceptors: interceptors);
 
-  $grpc.ResponseFuture<$44.GetPositionResponse> getPosition($44.GetPositionRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$45.GetPositionResponse> getPosition($45.GetPositionRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getPosition, request, options: options);
   }
 
-  $grpc.ResponseStream<$44.GetPointCloudMapResponse> getPointCloudMap($44.GetPointCloudMapRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseStream<$45.GetPointCloudMapResponse> getPointCloudMap($45.GetPointCloudMapRequest request, {$grpc.CallOptions? options}) {
     return $createStreamingCall(_$getPointCloudMap, $async.Stream.fromIterable([request]), options: options);
   }
 
-  $grpc.ResponseStream<$44.GetInternalStateResponse> getInternalState($44.GetInternalStateRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseStream<$45.GetInternalStateResponse> getInternalState($45.GetInternalStateRequest request, {$grpc.CallOptions? options}) {
     return $createStreamingCall(_$getInternalState, $async.Stream.fromIterable([request]), options: options);
   }
 
-  $grpc.ResponseFuture<$44.GetPropertiesResponse> getProperties($44.GetPropertiesRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$45.GetPropertiesResponse> getProperties($45.GetPropertiesRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getProperties, request, options: options);
   }
 
@@ -83,34 +83,34 @@ abstract class SLAMServiceBase extends $grpc.Service {
   $core.String get $name => 'viam.service.slam.v1.SLAMService';
 
   SLAMServiceBase() {
-    $addMethod($grpc.ServiceMethod<$44.GetPositionRequest, $44.GetPositionResponse>(
+    $addMethod($grpc.ServiceMethod<$45.GetPositionRequest, $45.GetPositionResponse>(
         'GetPosition',
         getPosition_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $44.GetPositionRequest.fromBuffer(value),
-        ($44.GetPositionResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$44.GetPointCloudMapRequest, $44.GetPointCloudMapResponse>(
+        ($core.List<$core.int> value) => $45.GetPositionRequest.fromBuffer(value),
+        ($45.GetPositionResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$45.GetPointCloudMapRequest, $45.GetPointCloudMapResponse>(
         'GetPointCloudMap',
         getPointCloudMap_Pre,
         false,
         true,
-        ($core.List<$core.int> value) => $44.GetPointCloudMapRequest.fromBuffer(value),
-        ($44.GetPointCloudMapResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$44.GetInternalStateRequest, $44.GetInternalStateResponse>(
+        ($core.List<$core.int> value) => $45.GetPointCloudMapRequest.fromBuffer(value),
+        ($45.GetPointCloudMapResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$45.GetInternalStateRequest, $45.GetInternalStateResponse>(
         'GetInternalState',
         getInternalState_Pre,
         false,
         true,
-        ($core.List<$core.int> value) => $44.GetInternalStateRequest.fromBuffer(value),
-        ($44.GetInternalStateResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$44.GetPropertiesRequest, $44.GetPropertiesResponse>(
+        ($core.List<$core.int> value) => $45.GetInternalStateRequest.fromBuffer(value),
+        ($45.GetInternalStateResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$45.GetPropertiesRequest, $45.GetPropertiesResponse>(
         'GetProperties',
         getProperties_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $44.GetPropertiesRequest.fromBuffer(value),
-        ($44.GetPropertiesResponse value) => value.writeToBuffer()));
+        ($core.List<$core.int> value) => $45.GetPropertiesRequest.fromBuffer(value),
+        ($45.GetPropertiesResponse value) => value.writeToBuffer()));
     $addMethod($grpc.ServiceMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
         'DoCommand',
         doCommand_Pre,
@@ -127,19 +127,19 @@ abstract class SLAMServiceBase extends $grpc.Service {
         ($9.GetStatusResponse value) => value.writeToBuffer()));
   }
 
-  $async.Future<$44.GetPositionResponse> getPosition_Pre($grpc.ServiceCall call, $async.Future<$44.GetPositionRequest> request) async {
+  $async.Future<$45.GetPositionResponse> getPosition_Pre($grpc.ServiceCall call, $async.Future<$45.GetPositionRequest> request) async {
     return getPosition(call, await request);
   }
 
-  $async.Stream<$44.GetPointCloudMapResponse> getPointCloudMap_Pre($grpc.ServiceCall call, $async.Future<$44.GetPointCloudMapRequest> request) async* {
+  $async.Stream<$45.GetPointCloudMapResponse> getPointCloudMap_Pre($grpc.ServiceCall call, $async.Future<$45.GetPointCloudMapRequest> request) async* {
     yield* getPointCloudMap(call, await request);
   }
 
-  $async.Stream<$44.GetInternalStateResponse> getInternalState_Pre($grpc.ServiceCall call, $async.Future<$44.GetInternalStateRequest> request) async* {
+  $async.Stream<$45.GetInternalStateResponse> getInternalState_Pre($grpc.ServiceCall call, $async.Future<$45.GetInternalStateRequest> request) async* {
     yield* getInternalState(call, await request);
   }
 
-  $async.Future<$44.GetPropertiesResponse> getProperties_Pre($grpc.ServiceCall call, $async.Future<$44.GetPropertiesRequest> request) async {
+  $async.Future<$45.GetPropertiesResponse> getProperties_Pre($grpc.ServiceCall call, $async.Future<$45.GetPropertiesRequest> request) async {
     return getProperties(call, await request);
   }
 
@@ -151,10 +151,10 @@ abstract class SLAMServiceBase extends $grpc.Service {
     return getStatus(call, await request);
   }
 
-  $async.Future<$44.GetPositionResponse> getPosition($grpc.ServiceCall call, $44.GetPositionRequest request);
-  $async.Stream<$44.GetPointCloudMapResponse> getPointCloudMap($grpc.ServiceCall call, $44.GetPointCloudMapRequest request);
-  $async.Stream<$44.GetInternalStateResponse> getInternalState($grpc.ServiceCall call, $44.GetInternalStateRequest request);
-  $async.Future<$44.GetPropertiesResponse> getProperties($grpc.ServiceCall call, $44.GetPropertiesRequest request);
+  $async.Future<$45.GetPositionResponse> getPosition($grpc.ServiceCall call, $45.GetPositionRequest request);
+  $async.Stream<$45.GetPointCloudMapResponse> getPointCloudMap($grpc.ServiceCall call, $45.GetPointCloudMapRequest request);
+  $async.Stream<$45.GetInternalStateResponse> getInternalState($grpc.ServiceCall call, $45.GetInternalStateRequest request);
+  $async.Future<$45.GetPropertiesResponse> getProperties($grpc.ServiceCall call, $45.GetPropertiesRequest request);
   $async.Future<$9.DoCommandResponse> doCommand($grpc.ServiceCall call, $9.DoCommandRequest request);
   $async.Future<$9.GetStatusResponse> getStatus($grpc.ServiceCall call, $9.GetStatusRequest request);
 }

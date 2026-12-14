@@ -16,44 +16,44 @@ import 'package:grpc/service_api.dart' as $grpc;
 import 'package:protobuf/protobuf.dart' as $pb;
 
 import '../../../common/v1/common.pb.dart' as $9;
-import 'motion.pb.dart' as $40;
+import 'motion.pb.dart' as $41;
 
 export 'motion.pb.dart';
 
 @$pb.GrpcServiceName('viam.service.motion.v1.MotionService')
 class MotionServiceClient extends $grpc.Client {
-  static final _$move = $grpc.ClientMethod<$40.MoveRequest, $40.MoveResponse>(
+  static final _$move = $grpc.ClientMethod<$41.MoveRequest, $41.MoveResponse>(
       '/viam.service.motion.v1.MotionService/Move',
-      ($40.MoveRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $40.MoveResponse.fromBuffer(value));
-  static final _$moveOnMap = $grpc.ClientMethod<$40.MoveOnMapRequest, $40.MoveOnMapResponse>(
+      ($41.MoveRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $41.MoveResponse.fromBuffer(value));
+  static final _$moveOnMap = $grpc.ClientMethod<$41.MoveOnMapRequest, $41.MoveOnMapResponse>(
       '/viam.service.motion.v1.MotionService/MoveOnMap',
-      ($40.MoveOnMapRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $40.MoveOnMapResponse.fromBuffer(value));
-  static final _$moveOnGlobe = $grpc.ClientMethod<$40.MoveOnGlobeRequest, $40.MoveOnGlobeResponse>(
+      ($41.MoveOnMapRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $41.MoveOnMapResponse.fromBuffer(value));
+  static final _$moveOnGlobe = $grpc.ClientMethod<$41.MoveOnGlobeRequest, $41.MoveOnGlobeResponse>(
       '/viam.service.motion.v1.MotionService/MoveOnGlobe',
-      ($40.MoveOnGlobeRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $40.MoveOnGlobeResponse.fromBuffer(value));
-  static final _$getPose = $grpc.ClientMethod<$40.GetPoseRequest, $40.GetPoseResponse>(
+      ($41.MoveOnGlobeRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $41.MoveOnGlobeResponse.fromBuffer(value));
+  static final _$getPose = $grpc.ClientMethod<$41.GetPoseRequest, $41.GetPoseResponse>(
       '/viam.service.motion.v1.MotionService/GetPose',
-      ($40.GetPoseRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $40.GetPoseResponse.fromBuffer(value));
-  static final _$stopPlan = $grpc.ClientMethod<$40.StopPlanRequest, $40.StopPlanResponse>(
+      ($41.GetPoseRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $41.GetPoseResponse.fromBuffer(value));
+  static final _$stopPlan = $grpc.ClientMethod<$41.StopPlanRequest, $41.StopPlanResponse>(
       '/viam.service.motion.v1.MotionService/StopPlan',
-      ($40.StopPlanRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $40.StopPlanResponse.fromBuffer(value));
-  static final _$listPlanStatuses = $grpc.ClientMethod<$40.ListPlanStatusesRequest, $40.ListPlanStatusesResponse>(
+      ($41.StopPlanRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $41.StopPlanResponse.fromBuffer(value));
+  static final _$listPlanStatuses = $grpc.ClientMethod<$41.ListPlanStatusesRequest, $41.ListPlanStatusesResponse>(
       '/viam.service.motion.v1.MotionService/ListPlanStatuses',
-      ($40.ListPlanStatusesRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $40.ListPlanStatusesResponse.fromBuffer(value));
-  static final _$getPlan = $grpc.ClientMethod<$40.GetPlanRequest, $40.GetPlanResponse>(
+      ($41.ListPlanStatusesRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $41.ListPlanStatusesResponse.fromBuffer(value));
+  static final _$getPlan = $grpc.ClientMethod<$41.GetPlanRequest, $41.GetPlanResponse>(
       '/viam.service.motion.v1.MotionService/GetPlan',
-      ($40.GetPlanRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $40.GetPlanResponse.fromBuffer(value));
-  static final _$tempStreamArmJointPositions = $grpc.ClientMethod<$40.TempStreamArmJointPositionsRequest, $40.TempStreamArmJointPositionsResponse>(
+      ($41.GetPlanRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $41.GetPlanResponse.fromBuffer(value));
+  static final _$tempStreamArmJointPositions = $grpc.ClientMethod<$41.TempStreamArmJointPositionsRequest, $41.TempStreamArmJointPositionsResponse>(
       '/viam.service.motion.v1.MotionService/TempStreamArmJointPositions',
-      ($40.TempStreamArmJointPositionsRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $40.TempStreamArmJointPositionsResponse.fromBuffer(value));
+      ($41.TempStreamArmJointPositionsRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $41.TempStreamArmJointPositionsResponse.fromBuffer(value));
   static final _$doCommand = $grpc.ClientMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
       '/viam.service.motion.v1.MotionService/DoCommand',
       ($9.DoCommandRequest value) => value.writeToBuffer(),
@@ -69,35 +69,35 @@ class MotionServiceClient extends $grpc.Client {
       : super(channel, options: options,
         interceptors: interceptors);
 
-  $grpc.ResponseFuture<$40.MoveResponse> move($40.MoveRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$41.MoveResponse> move($41.MoveRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$move, request, options: options);
   }
 
-  $grpc.ResponseFuture<$40.MoveOnMapResponse> moveOnMap($40.MoveOnMapRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$41.MoveOnMapResponse> moveOnMap($41.MoveOnMapRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$moveOnMap, request, options: options);
   }
 
-  $grpc.ResponseFuture<$40.MoveOnGlobeResponse> moveOnGlobe($40.MoveOnGlobeRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$41.MoveOnGlobeResponse> moveOnGlobe($41.MoveOnGlobeRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$moveOnGlobe, request, options: options);
   }
 
-  $grpc.ResponseFuture<$40.GetPoseResponse> getPose($40.GetPoseRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$41.GetPoseResponse> getPose($41.GetPoseRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getPose, request, options: options);
   }
 
-  $grpc.ResponseFuture<$40.StopPlanResponse> stopPlan($40.StopPlanRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$41.StopPlanResponse> stopPlan($41.StopPlanRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$stopPlan, request, options: options);
   }
 
-  $grpc.ResponseFuture<$40.ListPlanStatusesResponse> listPlanStatuses($40.ListPlanStatusesRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$41.ListPlanStatusesResponse> listPlanStatuses($41.ListPlanStatusesRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$listPlanStatuses, request, options: options);
   }
 
-  $grpc.ResponseFuture<$40.GetPlanResponse> getPlan($40.GetPlanRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$41.GetPlanResponse> getPlan($41.GetPlanRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getPlan, request, options: options);
   }
 
-  $grpc.ResponseStream<$40.TempStreamArmJointPositionsResponse> tempStreamArmJointPositions($async.Stream<$40.TempStreamArmJointPositionsRequest> request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseStream<$41.TempStreamArmJointPositionsResponse> tempStreamArmJointPositions($async.Stream<$41.TempStreamArmJointPositionsRequest> request, {$grpc.CallOptions? options}) {
     return $createStreamingCall(_$tempStreamArmJointPositions, request, options: options);
   }
 
@@ -115,62 +115,62 @@ abstract class MotionServiceBase extends $grpc.Service {
   $core.String get $name => 'viam.service.motion.v1.MotionService';
 
   MotionServiceBase() {
-    $addMethod($grpc.ServiceMethod<$40.MoveRequest, $40.MoveResponse>(
+    $addMethod($grpc.ServiceMethod<$41.MoveRequest, $41.MoveResponse>(
         'Move',
         move_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $40.MoveRequest.fromBuffer(value),
-        ($40.MoveResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$40.MoveOnMapRequest, $40.MoveOnMapResponse>(
+        ($core.List<$core.int> value) => $41.MoveRequest.fromBuffer(value),
+        ($41.MoveResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$41.MoveOnMapRequest, $41.MoveOnMapResponse>(
         'MoveOnMap',
         moveOnMap_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $40.MoveOnMapRequest.fromBuffer(value),
-        ($40.MoveOnMapResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$40.MoveOnGlobeRequest, $40.MoveOnGlobeResponse>(
+        ($core.List<$core.int> value) => $41.MoveOnMapRequest.fromBuffer(value),
+        ($41.MoveOnMapResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$41.MoveOnGlobeRequest, $41.MoveOnGlobeResponse>(
         'MoveOnGlobe',
         moveOnGlobe_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $40.MoveOnGlobeRequest.fromBuffer(value),
-        ($40.MoveOnGlobeResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$40.GetPoseRequest, $40.GetPoseResponse>(
+        ($core.List<$core.int> value) => $41.MoveOnGlobeRequest.fromBuffer(value),
+        ($41.MoveOnGlobeResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$41.GetPoseRequest, $41.GetPoseResponse>(
         'GetPose',
         getPose_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $40.GetPoseRequest.fromBuffer(value),
-        ($40.GetPoseResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$40.StopPlanRequest, $40.StopPlanResponse>(
+        ($core.List<$core.int> value) => $41.GetPoseRequest.fromBuffer(value),
+        ($41.GetPoseResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$41.StopPlanRequest, $41.StopPlanResponse>(
         'StopPlan',
         stopPlan_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $40.StopPlanRequest.fromBuffer(value),
-        ($40.StopPlanResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$40.ListPlanStatusesRequest, $40.ListPlanStatusesResponse>(
+        ($core.List<$core.int> value) => $41.StopPlanRequest.fromBuffer(value),
+        ($41.StopPlanResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$41.ListPlanStatusesRequest, $41.ListPlanStatusesResponse>(
         'ListPlanStatuses',
         listPlanStatuses_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $40.ListPlanStatusesRequest.fromBuffer(value),
-        ($40.ListPlanStatusesResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$40.GetPlanRequest, $40.GetPlanResponse>(
+        ($core.List<$core.int> value) => $41.ListPlanStatusesRequest.fromBuffer(value),
+        ($41.ListPlanStatusesResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$41.GetPlanRequest, $41.GetPlanResponse>(
         'GetPlan',
         getPlan_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $40.GetPlanRequest.fromBuffer(value),
-        ($40.GetPlanResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$40.TempStreamArmJointPositionsRequest, $40.TempStreamArmJointPositionsResponse>(
+        ($core.List<$core.int> value) => $41.GetPlanRequest.fromBuffer(value),
+        ($41.GetPlanResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$41.TempStreamArmJointPositionsRequest, $41.TempStreamArmJointPositionsResponse>(
         'TempStreamArmJointPositions',
         tempStreamArmJointPositions,
         true,
         true,
-        ($core.List<$core.int> value) => $40.TempStreamArmJointPositionsRequest.fromBuffer(value),
-        ($40.TempStreamArmJointPositionsResponse value) => value.writeToBuffer()));
+        ($core.List<$core.int> value) => $41.TempStreamArmJointPositionsRequest.fromBuffer(value),
+        ($41.TempStreamArmJointPositionsResponse value) => value.writeToBuffer()));
     $addMethod($grpc.ServiceMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
         'DoCommand',
         doCommand_Pre,
@@ -187,31 +187,31 @@ abstract class MotionServiceBase extends $grpc.Service {
         ($9.GetStatusResponse value) => value.writeToBuffer()));
   }
 
-  $async.Future<$40.MoveResponse> move_Pre($grpc.ServiceCall call, $async.Future<$40.MoveRequest> request) async {
+  $async.Future<$41.MoveResponse> move_Pre($grpc.ServiceCall call, $async.Future<$41.MoveRequest> request) async {
     return move(call, await request);
   }
 
-  $async.Future<$40.MoveOnMapResponse> moveOnMap_Pre($grpc.ServiceCall call, $async.Future<$40.MoveOnMapRequest> request) async {
+  $async.Future<$41.MoveOnMapResponse> moveOnMap_Pre($grpc.ServiceCall call, $async.Future<$41.MoveOnMapRequest> request) async {
     return moveOnMap(call, await request);
   }
 
-  $async.Future<$40.MoveOnGlobeResponse> moveOnGlobe_Pre($grpc.ServiceCall call, $async.Future<$40.MoveOnGlobeRequest> request) async {
+  $async.Future<$41.MoveOnGlobeResponse> moveOnGlobe_Pre($grpc.ServiceCall call, $async.Future<$41.MoveOnGlobeRequest> request) async {
     return moveOnGlobe(call, await request);
   }
 
-  $async.Future<$40.GetPoseResponse> getPose_Pre($grpc.ServiceCall call, $async.Future<$40.GetPoseRequest> request) async {
+  $async.Future<$41.GetPoseResponse> getPose_Pre($grpc.ServiceCall call, $async.Future<$41.GetPoseRequest> request) async {
     return getPose(call, await request);
   }
 
-  $async.Future<$40.StopPlanResponse> stopPlan_Pre($grpc.ServiceCall call, $async.Future<$40.StopPlanRequest> request) async {
+  $async.Future<$41.StopPlanResponse> stopPlan_Pre($grpc.ServiceCall call, $async.Future<$41.StopPlanRequest> request) async {
     return stopPlan(call, await request);
   }
 
-  $async.Future<$40.ListPlanStatusesResponse> listPlanStatuses_Pre($grpc.ServiceCall call, $async.Future<$40.ListPlanStatusesRequest> request) async {
+  $async.Future<$41.ListPlanStatusesResponse> listPlanStatuses_Pre($grpc.ServiceCall call, $async.Future<$41.ListPlanStatusesRequest> request) async {
     return listPlanStatuses(call, await request);
   }
 
-  $async.Future<$40.GetPlanResponse> getPlan_Pre($grpc.ServiceCall call, $async.Future<$40.GetPlanRequest> request) async {
+  $async.Future<$41.GetPlanResponse> getPlan_Pre($grpc.ServiceCall call, $async.Future<$41.GetPlanRequest> request) async {
     return getPlan(call, await request);
   }
 
@@ -223,14 +223,14 @@ abstract class MotionServiceBase extends $grpc.Service {
     return getStatus(call, await request);
   }
 
-  $async.Future<$40.MoveResponse> move($grpc.ServiceCall call, $40.MoveRequest request);
-  $async.Future<$40.MoveOnMapResponse> moveOnMap($grpc.ServiceCall call, $40.MoveOnMapRequest request);
-  $async.Future<$40.MoveOnGlobeResponse> moveOnGlobe($grpc.ServiceCall call, $40.MoveOnGlobeRequest request);
-  $async.Future<$40.GetPoseResponse> getPose($grpc.ServiceCall call, $40.GetPoseRequest request);
-  $async.Future<$40.StopPlanResponse> stopPlan($grpc.ServiceCall call, $40.StopPlanRequest request);
-  $async.Future<$40.ListPlanStatusesResponse> listPlanStatuses($grpc.ServiceCall call, $40.ListPlanStatusesRequest request);
-  $async.Future<$40.GetPlanResponse> getPlan($grpc.ServiceCall call, $40.GetPlanRequest request);
-  $async.Stream<$40.TempStreamArmJointPositionsResponse> tempStreamArmJointPositions($grpc.ServiceCall call, $async.Stream<$40.TempStreamArmJointPositionsRequest> request);
+  $async.Future<$41.MoveResponse> move($grpc.ServiceCall call, $41.MoveRequest request);
+  $async.Future<$41.MoveOnMapResponse> moveOnMap($grpc.ServiceCall call, $41.MoveOnMapRequest request);
+  $async.Future<$41.MoveOnGlobeResponse> moveOnGlobe($grpc.ServiceCall call, $41.MoveOnGlobeRequest request);
+  $async.Future<$41.GetPoseResponse> getPose($grpc.ServiceCall call, $41.GetPoseRequest request);
+  $async.Future<$41.StopPlanResponse> stopPlan($grpc.ServiceCall call, $41.StopPlanRequest request);
+  $async.Future<$41.ListPlanStatusesResponse> listPlanStatuses($grpc.ServiceCall call, $41.ListPlanStatusesRequest request);
+  $async.Future<$41.GetPlanResponse> getPlan($grpc.ServiceCall call, $41.GetPlanRequest request);
+  $async.Stream<$41.TempStreamArmJointPositionsResponse> tempStreamArmJointPositions($grpc.ServiceCall call, $async.Stream<$41.TempStreamArmJointPositionsRequest> request);
   $async.Future<$9.DoCommandResponse> doCommand($grpc.ServiceCall call, $9.DoCommandRequest request);
   $async.Future<$9.GetStatusResponse> getStatus($grpc.ServiceCall call, $9.GetStatusRequest request);
 }
