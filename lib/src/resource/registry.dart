@@ -55,6 +55,8 @@ class Registry {
     registerSubtype(ResourceRegistration(GenericServiceClient.subtype, (name, channel) => GenericServiceClient(name, channel)));
     registerSubtype(ResourceRegistration(MotionClient.subtype, (name, channel) => MotionClient(name, channel)));
     registerSubtype(ResourceRegistration(NavigationClient.subtype, (name, channel) => NavigationClient(name, channel)));
+    registerSubtype(ResourceRegistration(StateMachineClient.subtype, (name, channel) => StateMachineClient(name, channel)));
+    registerSubtype(ResourceRegistration(TaskClient.subtype, (name, channel) => TaskClient(name, channel)));
     registerSubtype(ResourceRegistration(VisionClient.subtype, (name, channel) => VisionClient(name, channel)));
   }
 
