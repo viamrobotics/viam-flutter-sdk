@@ -299,6 +299,7 @@ const ServiceConfig$json = {
     {'1': 'api', '3': 9, '4': 1, '5': 9, '10': 'api'},
     {'1': 'service_configs', '3': 10, '4': 3, '5': 11, '6': '.viam.app.v1.ResourceLevelServiceConfig', '8': {}, '10': 'serviceConfigs'},
     {'1': 'log_configuration', '3': 11, '4': 1, '5': 11, '6': '.viam.app.v1.LogConfiguration', '10': 'logConfiguration'},
+    {'1': 'frame', '3': 12, '4': 1, '5': 11, '6': '.viam.app.v1.Frame', '10': 'frame'},
   ],
 };
 
@@ -311,7 +312,7 @@ final $typed_data.Uint8List serviceConfigDescriptor = $convert.base64Decode(
     'Y2VfY29uZmlncxgKIAMoCzInLnZpYW0uYXBwLnYxLlJlc291cmNlTGV2ZWxTZXJ2aWNlQ29uZm'
     'lnQhqahJ4DFWpzb246InNlcnZpY2VfY29uZmlnIlIOc2VydmljZUNvbmZpZ3MSSgoRbG9nX2Nv'
     'bmZpZ3VyYXRpb24YCyABKAsyHS52aWFtLmFwcC52MS5Mb2dDb25maWd1cmF0aW9uUhBsb2dDb2'
-    '5maWd1cmF0aW9u');
+    '5maWd1cmF0aW9uEigKBWZyYW1lGAwgASgLMhIudmlhbS5hcHAudjEuRnJhbWVSBWZyYW1l');
 
 @$core.Deprecated('Use networkConfigDescriptor instead')
 const NetworkConfig$json = {
@@ -628,6 +629,7 @@ const RemoteConfig$json = {
     {'1': 'service_configs', '3': 9, '4': 3, '5': 11, '6': '.viam.app.v1.ResourceLevelServiceConfig', '8': {}, '10': 'serviceConfigs'},
     {'1': 'secret', '3': 10, '4': 1, '5': 9, '10': 'secret'},
     {'1': 'prefix', '3': 11, '4': 1, '5': 9, '10': 'prefix'},
+    {'1': 'forward_caller', '3': 12, '4': 1, '5': 8, '10': 'forwardCaller'},
   ],
 };
 
@@ -642,7 +644,8 @@ final $typed_data.Uint8List remoteConfigDescriptor = $convert.base64Decode(
     'b3RvYnVmLkR1cmF0aW9uUhFyZWNvbm5lY3RJbnRlcnZhbBJsCg9zZXJ2aWNlX2NvbmZpZ3MYCS'
     'ADKAsyJy52aWFtLmFwcC52MS5SZXNvdXJjZUxldmVsU2VydmljZUNvbmZpZ0IamoSeAxVqc29u'
     'OiJzZXJ2aWNlX2NvbmZpZyJSDnNlcnZpY2VDb25maWdzEhYKBnNlY3JldBgKIAEoCVIGc2Vjcm'
-    'V0EhYKBnByZWZpeBgLIAEoCVIGcHJlZml4');
+    'V0EhYKBnByZWZpeBgLIAEoCVIGcHJlZml4EiUKDmZvcndhcmRfY2FsbGVyGAwgASgIUg1mb3J3'
+    'YXJkQ2FsbGVy');
 
 @$core.Deprecated('Use remoteAuthDescriptor instead')
 const RemoteAuth$json = {
