@@ -32,6 +32,15 @@ class AudioOutClient extends AudioOut implements ResourceRPCClient {
   }
 
   @override
+  Future<Map<String, Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    final request = Get3DModelsRequest()
+      ..name = name
+      ..extra = extra?.toStruct() ?? Struct();
+    final response = await client.get3DModels(request);
+    return response.models;
+  }
+
+  @override
   Future<PlayResponse> play({required Uint8List audioData, required AudioInfo audioInfo, Map<String, dynamic>? extra}) async {
     final request = PlayRequest()
       ..name = name

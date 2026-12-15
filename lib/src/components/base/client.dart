@@ -32,6 +32,15 @@ class BaseClient extends Base with RPCDebugLoggerMixin implements ResourceRPCCli
   }
 
   @override
+  Future<Map<String, common_pb.Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    final request = common_pb.Get3DModelsRequest()
+      ..name = name
+      ..extra = extra?.toStruct() ?? Struct();
+    final response = await client.get3DModels(request, options: callOptions);
+    return response.models;
+  }
+
+  @override
   Future<bool> isMoving() async {
     final request = IsMovingRequest()..name = name;
     final response = await client.isMoving(request, options: callOptions);

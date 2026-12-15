@@ -68,6 +68,15 @@ class InputControllerClient extends InputController with RPCDebugLoggerMixin imp
   }
 
   @override
+  Future<Map<String, common_pb.Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    final request = common_pb.Get3DModelsRequest()
+      ..name = name
+      ..extra = extra?.toStruct() ?? Struct();
+    final response = await client.get3DModels(request, options: callOptions);
+    return response.models;
+  }
+
+  @override
   Future<void> registerControlCallback(
     String control,
     List<String> triggers,

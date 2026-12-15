@@ -66,4 +66,11 @@ class AudioInService extends AudioInServiceBase {
     final geometries = await audioIn.getGeometries(extra: request.extra.toMap());
     return GetGeometriesResponse()..geometries.addAll(geometries);
   }
+
+  @override
+  Future<Get3DModelsResponse> get3DModels(ServiceCall call, Get3DModelsRequest request) async {
+    final audioIn = _fromManager(request.name);
+    final models = await audioIn.get3DModels(extra: request.extra.toMap());
+    return Get3DModelsResponse()..models.addAll(models);
+  }
 }

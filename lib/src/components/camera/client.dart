@@ -32,6 +32,15 @@ class CameraClient extends Camera with RPCDebugLoggerMixin implements ResourceRP
   }
 
   @override
+  Future<Map<String, proto.Mesh>> get3DModels({Map<String, dynamic>? extra}) async {
+    final request = proto.Get3DModelsRequest()
+      ..name = name
+      ..extra = extra?.toStruct() ?? Struct();
+    final response = await client.get3DModels(request, options: callOptions);
+    return response.models;
+  }
+
+  @override
   Future<ViamImage> pointCloud({Map<String, dynamic>? extra}) async {
     final request = GetPointCloudRequest()
       ..name = name
