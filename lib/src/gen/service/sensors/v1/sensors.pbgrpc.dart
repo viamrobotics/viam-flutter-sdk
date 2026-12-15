@@ -16,20 +16,20 @@ import 'package:grpc/service_api.dart' as $grpc;
 import 'package:protobuf/protobuf.dart' as $pb;
 
 import '../../../common/v1/common.pb.dart' as $9;
-import 'sensors.pb.dart' as $42;
+import 'sensors.pb.dart' as $43;
 
 export 'sensors.pb.dart';
 
 @$pb.GrpcServiceName('viam.service.sensors.v1.SensorsService')
 class SensorsServiceClient extends $grpc.Client {
-  static final _$getSensors = $grpc.ClientMethod<$42.GetSensorsRequest, $42.GetSensorsResponse>(
+  static final _$getSensors = $grpc.ClientMethod<$43.GetSensorsRequest, $43.GetSensorsResponse>(
       '/viam.service.sensors.v1.SensorsService/GetSensors',
-      ($42.GetSensorsRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $42.GetSensorsResponse.fromBuffer(value));
-  static final _$getReadings = $grpc.ClientMethod<$42.GetReadingsRequest, $42.GetReadingsResponse>(
+      ($43.GetSensorsRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $43.GetSensorsResponse.fromBuffer(value));
+  static final _$getReadings = $grpc.ClientMethod<$43.GetReadingsRequest, $43.GetReadingsResponse>(
       '/viam.service.sensors.v1.SensorsService/GetReadings',
-      ($42.GetReadingsRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $42.GetReadingsResponse.fromBuffer(value));
+      ($43.GetReadingsRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $43.GetReadingsResponse.fromBuffer(value));
   static final _$doCommand = $grpc.ClientMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
       '/viam.service.sensors.v1.SensorsService/DoCommand',
       ($9.DoCommandRequest value) => value.writeToBuffer(),
@@ -45,11 +45,11 @@ class SensorsServiceClient extends $grpc.Client {
       : super(channel, options: options,
         interceptors: interceptors);
 
-  $grpc.ResponseFuture<$42.GetSensorsResponse> getSensors($42.GetSensorsRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$43.GetSensorsResponse> getSensors($43.GetSensorsRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getSensors, request, options: options);
   }
 
-  $grpc.ResponseFuture<$42.GetReadingsResponse> getReadings($42.GetReadingsRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$43.GetReadingsResponse> getReadings($43.GetReadingsRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getReadings, request, options: options);
   }
 
@@ -67,20 +67,20 @@ abstract class SensorsServiceBase extends $grpc.Service {
   $core.String get $name => 'viam.service.sensors.v1.SensorsService';
 
   SensorsServiceBase() {
-    $addMethod($grpc.ServiceMethod<$42.GetSensorsRequest, $42.GetSensorsResponse>(
+    $addMethod($grpc.ServiceMethod<$43.GetSensorsRequest, $43.GetSensorsResponse>(
         'GetSensors',
         getSensors_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $42.GetSensorsRequest.fromBuffer(value),
-        ($42.GetSensorsResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$42.GetReadingsRequest, $42.GetReadingsResponse>(
+        ($core.List<$core.int> value) => $43.GetSensorsRequest.fromBuffer(value),
+        ($43.GetSensorsResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$43.GetReadingsRequest, $43.GetReadingsResponse>(
         'GetReadings',
         getReadings_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $42.GetReadingsRequest.fromBuffer(value),
-        ($42.GetReadingsResponse value) => value.writeToBuffer()));
+        ($core.List<$core.int> value) => $43.GetReadingsRequest.fromBuffer(value),
+        ($43.GetReadingsResponse value) => value.writeToBuffer()));
     $addMethod($grpc.ServiceMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
         'DoCommand',
         doCommand_Pre,
@@ -97,11 +97,11 @@ abstract class SensorsServiceBase extends $grpc.Service {
         ($9.GetStatusResponse value) => value.writeToBuffer()));
   }
 
-  $async.Future<$42.GetSensorsResponse> getSensors_Pre($grpc.ServiceCall call, $async.Future<$42.GetSensorsRequest> request) async {
+  $async.Future<$43.GetSensorsResponse> getSensors_Pre($grpc.ServiceCall call, $async.Future<$43.GetSensorsRequest> request) async {
     return getSensors(call, await request);
   }
 
-  $async.Future<$42.GetReadingsResponse> getReadings_Pre($grpc.ServiceCall call, $async.Future<$42.GetReadingsRequest> request) async {
+  $async.Future<$43.GetReadingsResponse> getReadings_Pre($grpc.ServiceCall call, $async.Future<$43.GetReadingsRequest> request) async {
     return getReadings(call, await request);
   }
 
@@ -113,8 +113,8 @@ abstract class SensorsServiceBase extends $grpc.Service {
     return getStatus(call, await request);
   }
 
-  $async.Future<$42.GetSensorsResponse> getSensors($grpc.ServiceCall call, $42.GetSensorsRequest request);
-  $async.Future<$42.GetReadingsResponse> getReadings($grpc.ServiceCall call, $42.GetReadingsRequest request);
+  $async.Future<$43.GetSensorsResponse> getSensors($grpc.ServiceCall call, $43.GetSensorsRequest request);
+  $async.Future<$43.GetReadingsResponse> getReadings($grpc.ServiceCall call, $43.GetReadingsRequest request);
   $async.Future<$9.DoCommandResponse> doCommand($grpc.ServiceCall call, $9.DoCommandRequest request);
   $async.Future<$9.GetStatusResponse> getStatus($grpc.ServiceCall call, $9.GetStatusRequest request);
 }
