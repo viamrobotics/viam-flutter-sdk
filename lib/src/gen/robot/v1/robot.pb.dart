@@ -3395,6 +3395,7 @@ class ModuleStatus extends $pb.GeneratedMessage {
     $54.Timestamp? lastUpdated,
     $core.String? error,
     $core.int? consecutiveFailures,
+    $core.String? version,
   }) {
     final $result = create();
     if (moduleName != null) {
@@ -3412,6 +3413,9 @@ class ModuleStatus extends $pb.GeneratedMessage {
     if (consecutiveFailures != null) {
       $result.consecutiveFailures = consecutiveFailures;
     }
+    if (version != null) {
+      $result.version = version;
+    }
     return $result;
   }
   ModuleStatus._() : super();
@@ -3424,6 +3428,7 @@ class ModuleStatus extends $pb.GeneratedMessage {
     ..aOM<$54.Timestamp>(3, _omitFieldNames ? '' : 'lastUpdated', subBuilder: $54.Timestamp.create)
     ..aOS(4, _omitFieldNames ? '' : 'error')
     ..a<$core.int>(5, _omitFieldNames ? '' : 'consecutiveFailures', $pb.PbFieldType.OU3)
+    ..aOS(6, _omitFieldNames ? '' : 'version')
     ..hasRequiredFields = false
   ;
 
@@ -3501,6 +3506,16 @@ class ModuleStatus extends $pb.GeneratedMessage {
   $core.bool hasConsecutiveFailures() => $_has(4);
   @$pb.TagNumber(5)
   void clearConsecutiveFailures() => clearField(5);
+
+  /// package version the running process started from. Set only while READY.
+  @$pb.TagNumber(6)
+  $core.String get version => $_getSZ(5);
+  @$pb.TagNumber(6)
+  set version($core.String v) { $_setString(5, v); }
+  @$pb.TagNumber(6)
+  $core.bool hasVersion() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearVersion() => clearField(6);
 }
 
 class PackageStatus extends $pb.GeneratedMessage {
