@@ -135,4 +135,9 @@ class BoardService extends BoardServiceBase {
     final result = await board.getStatus();
     return common.GetStatusResponse()..result = result.toStruct();
   }
+
+  @override
+  Future<common.Get3DModelsResponse> get3DModels(ServiceCall call, common.Get3DModelsRequest request) {
+    throw GrpcError.unimplemented('get3DModels is not implemented');
+  }
 }

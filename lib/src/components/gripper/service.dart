@@ -123,4 +123,9 @@ class GripperService extends GripperServiceBase {
     final gripper = _fromManager(request.name);
     return gripper.properties(extra: request.extra.toMap());
   }
+
+  @override
+  Future<Get3DModelsResponse> get3DModels(ServiceCall call, Get3DModelsRequest request) {
+    throw GrpcError.unimplemented('get3DModels is not implemented');
+  }
 }

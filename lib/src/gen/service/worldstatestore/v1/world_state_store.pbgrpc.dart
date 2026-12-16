@@ -16,24 +16,24 @@ import 'package:grpc/service_api.dart' as $grpc;
 import 'package:protobuf/protobuf.dart' as $pb;
 
 import '../../../common/v1/common.pb.dart' as $9;
-import 'world_state_store.pb.dart' as $47;
+import 'world_state_store.pb.dart' as $50;
 
 export 'world_state_store.pb.dart';
 
 @$pb.GrpcServiceName('viam.service.worldstatestore.v1.WorldStateStoreService')
 class WorldStateStoreServiceClient extends $grpc.Client {
-  static final _$listUUIDs = $grpc.ClientMethod<$47.ListUUIDsRequest, $47.ListUUIDsResponse>(
+  static final _$listUUIDs = $grpc.ClientMethod<$50.ListUUIDsRequest, $50.ListUUIDsResponse>(
       '/viam.service.worldstatestore.v1.WorldStateStoreService/ListUUIDs',
-      ($47.ListUUIDsRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $47.ListUUIDsResponse.fromBuffer(value));
-  static final _$getTransform = $grpc.ClientMethod<$47.GetTransformRequest, $47.GetTransformResponse>(
+      ($50.ListUUIDsRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $50.ListUUIDsResponse.fromBuffer(value));
+  static final _$getTransform = $grpc.ClientMethod<$50.GetTransformRequest, $50.GetTransformResponse>(
       '/viam.service.worldstatestore.v1.WorldStateStoreService/GetTransform',
-      ($47.GetTransformRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $47.GetTransformResponse.fromBuffer(value));
-  static final _$streamTransformChanges = $grpc.ClientMethod<$47.StreamTransformChangesRequest, $47.StreamTransformChangesResponse>(
+      ($50.GetTransformRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $50.GetTransformResponse.fromBuffer(value));
+  static final _$streamTransformChanges = $grpc.ClientMethod<$50.StreamTransformChangesRequest, $50.StreamTransformChangesResponse>(
       '/viam.service.worldstatestore.v1.WorldStateStoreService/StreamTransformChanges',
-      ($47.StreamTransformChangesRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $47.StreamTransformChangesResponse.fromBuffer(value));
+      ($50.StreamTransformChangesRequest value) => value.writeToBuffer(),
+      ($core.List<$core.int> value) => $50.StreamTransformChangesResponse.fromBuffer(value));
   static final _$doCommand = $grpc.ClientMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
       '/viam.service.worldstatestore.v1.WorldStateStoreService/DoCommand',
       ($9.DoCommandRequest value) => value.writeToBuffer(),
@@ -49,15 +49,15 @@ class WorldStateStoreServiceClient extends $grpc.Client {
       : super(channel, options: options,
         interceptors: interceptors);
 
-  $grpc.ResponseFuture<$47.ListUUIDsResponse> listUUIDs($47.ListUUIDsRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$50.ListUUIDsResponse> listUUIDs($50.ListUUIDsRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$listUUIDs, request, options: options);
   }
 
-  $grpc.ResponseFuture<$47.GetTransformResponse> getTransform($47.GetTransformRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$50.GetTransformResponse> getTransform($50.GetTransformRequest request, {$grpc.CallOptions? options}) {
     return $createUnaryCall(_$getTransform, request, options: options);
   }
 
-  $grpc.ResponseStream<$47.StreamTransformChangesResponse> streamTransformChanges($47.StreamTransformChangesRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseStream<$50.StreamTransformChangesResponse> streamTransformChanges($50.StreamTransformChangesRequest request, {$grpc.CallOptions? options}) {
     return $createStreamingCall(_$streamTransformChanges, $async.Stream.fromIterable([request]), options: options);
   }
 
@@ -75,27 +75,27 @@ abstract class WorldStateStoreServiceBase extends $grpc.Service {
   $core.String get $name => 'viam.service.worldstatestore.v1.WorldStateStoreService';
 
   WorldStateStoreServiceBase() {
-    $addMethod($grpc.ServiceMethod<$47.ListUUIDsRequest, $47.ListUUIDsResponse>(
+    $addMethod($grpc.ServiceMethod<$50.ListUUIDsRequest, $50.ListUUIDsResponse>(
         'ListUUIDs',
         listUUIDs_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $47.ListUUIDsRequest.fromBuffer(value),
-        ($47.ListUUIDsResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$47.GetTransformRequest, $47.GetTransformResponse>(
+        ($core.List<$core.int> value) => $50.ListUUIDsRequest.fromBuffer(value),
+        ($50.ListUUIDsResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$50.GetTransformRequest, $50.GetTransformResponse>(
         'GetTransform',
         getTransform_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $47.GetTransformRequest.fromBuffer(value),
-        ($47.GetTransformResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$47.StreamTransformChangesRequest, $47.StreamTransformChangesResponse>(
+        ($core.List<$core.int> value) => $50.GetTransformRequest.fromBuffer(value),
+        ($50.GetTransformResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$50.StreamTransformChangesRequest, $50.StreamTransformChangesResponse>(
         'StreamTransformChanges',
         streamTransformChanges_Pre,
         false,
         true,
-        ($core.List<$core.int> value) => $47.StreamTransformChangesRequest.fromBuffer(value),
-        ($47.StreamTransformChangesResponse value) => value.writeToBuffer()));
+        ($core.List<$core.int> value) => $50.StreamTransformChangesRequest.fromBuffer(value),
+        ($50.StreamTransformChangesResponse value) => value.writeToBuffer()));
     $addMethod($grpc.ServiceMethod<$9.DoCommandRequest, $9.DoCommandResponse>(
         'DoCommand',
         doCommand_Pre,
@@ -112,15 +112,15 @@ abstract class WorldStateStoreServiceBase extends $grpc.Service {
         ($9.GetStatusResponse value) => value.writeToBuffer()));
   }
 
-  $async.Future<$47.ListUUIDsResponse> listUUIDs_Pre($grpc.ServiceCall call, $async.Future<$47.ListUUIDsRequest> request) async {
+  $async.Future<$50.ListUUIDsResponse> listUUIDs_Pre($grpc.ServiceCall call, $async.Future<$50.ListUUIDsRequest> request) async {
     return listUUIDs(call, await request);
   }
 
-  $async.Future<$47.GetTransformResponse> getTransform_Pre($grpc.ServiceCall call, $async.Future<$47.GetTransformRequest> request) async {
+  $async.Future<$50.GetTransformResponse> getTransform_Pre($grpc.ServiceCall call, $async.Future<$50.GetTransformRequest> request) async {
     return getTransform(call, await request);
   }
 
-  $async.Stream<$47.StreamTransformChangesResponse> streamTransformChanges_Pre($grpc.ServiceCall call, $async.Future<$47.StreamTransformChangesRequest> request) async* {
+  $async.Stream<$50.StreamTransformChangesResponse> streamTransformChanges_Pre($grpc.ServiceCall call, $async.Future<$50.StreamTransformChangesRequest> request) async* {
     yield* streamTransformChanges(call, await request);
   }
 
@@ -132,9 +132,9 @@ abstract class WorldStateStoreServiceBase extends $grpc.Service {
     return getStatus(call, await request);
   }
 
-  $async.Future<$47.ListUUIDsResponse> listUUIDs($grpc.ServiceCall call, $47.ListUUIDsRequest request);
-  $async.Future<$47.GetTransformResponse> getTransform($grpc.ServiceCall call, $47.GetTransformRequest request);
-  $async.Stream<$47.StreamTransformChangesResponse> streamTransformChanges($grpc.ServiceCall call, $47.StreamTransformChangesRequest request);
+  $async.Future<$50.ListUUIDsResponse> listUUIDs($grpc.ServiceCall call, $50.ListUUIDsRequest request);
+  $async.Future<$50.GetTransformResponse> getTransform($grpc.ServiceCall call, $50.GetTransformRequest request);
+  $async.Stream<$50.StreamTransformChangesResponse> streamTransformChanges($grpc.ServiceCall call, $50.StreamTransformChangesRequest request);
   $async.Future<$9.DoCommandResponse> doCommand($grpc.ServiceCall call, $9.DoCommandRequest request);
   $async.Future<$9.GetStatusResponse> getStatus($grpc.ServiceCall call, $9.GetStatusRequest request);
 }

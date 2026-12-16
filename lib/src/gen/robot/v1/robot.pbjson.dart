@@ -910,6 +910,7 @@ const ModuleStatus$json = {
     {'1': 'last_updated', '3': 3, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'lastUpdated'},
     {'1': 'error', '3': 4, '4': 1, '5': 9, '10': 'error'},
     {'1': 'consecutive_failures', '3': 5, '4': 1, '5': 13, '10': 'consecutiveFailures'},
+    {'1': 'version', '3': 6, '4': 1, '5': 9, '10': 'version'},
   ],
   '4': [ModuleStatus_State$json],
 };
@@ -933,9 +934,10 @@ final $typed_data.Uint8List moduleStatusDescriptor = $convert.base64Decode(
     'UYAiABKA4yIS52aWFtLnJvYm90LnYxLk1vZHVsZVN0YXR1cy5TdGF0ZVIFc3RhdGUSPQoMbGFz'
     'dF91cGRhdGVkGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcFILbGFzdFVwZGF0ZW'
     'QSFAoFZXJyb3IYBCABKAlSBWVycm9yEjEKFGNvbnNlY3V0aXZlX2ZhaWx1cmVzGAUgASgNUhNj'
-    'b25zZWN1dGl2ZUZhaWx1cmVzIn4KBVN0YXRlEhUKEVNUQVRFX1VOU1BFQ0lGSUVEEAASEQoNU1'
-    'RBVEVfUEVORElORxABEhIKDlNUQVRFX1NUQVJUSU5HEAISDwoLU1RBVEVfUkVBRFkQAxITCg9T'
-    'VEFURV9VTkhFQUxUSFkQBBIRCg1TVEFURV9DTE9TSU5HEAU=');
+    'b25zZWN1dGl2ZUZhaWx1cmVzEhgKB3ZlcnNpb24YBiABKAlSB3ZlcnNpb24ifgoFU3RhdGUSFQ'
+    'oRU1RBVEVfVU5TUEVDSUZJRUQQABIRCg1TVEFURV9QRU5ESU5HEAESEgoOU1RBVEVfU1RBUlRJ'
+    'TkcQAhIPCgtTVEFURV9SRUFEWRADEhMKD1NUQVRFX1VOSEVBTFRIWRAEEhEKDVNUQVRFX0NMT1'
+    'NJTkcQBQ==');
 
 @$core.Deprecated('Use packageStatusDescriptor instead')
 const PackageStatus$json = {
