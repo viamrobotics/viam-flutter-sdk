@@ -7,6 +7,8 @@ import 'package:viam_sdk/src/resource/manager.dart';
 import 'package:viam_sdk/src/utils.dart';
 import 'package:viam_sdk/viam_sdk.dart';
 
+import '../../test_utils.dart';
+
 class FakeServo extends Servo {
   int angle = 0;
   bool isStopped = true;
@@ -128,28 +130,26 @@ void main() {
     const testPosition = 42;
 
     setUp(() async {
-      final port = 50000 + (name.hashCode % 10000);
       servo = FakeServo(name);
       final manager = ResourceManager();
       manager.register(Servo.getResourceName(name), servo);
 
       service = ServoService(manager);
 
-      channel = ClientChannel(
-        'localhost',
-        port: port,
-        options: ChannelOptions(
-          credentials: const ChannelCredentials.insecure(),
-          codecRegistry: CodecRegistry(codecs: const [GzipCodec(), IdentityCodec()]),
-        ),
-      );
-
       server = Server.create(
         services: [service],
         interceptors: const <Interceptor>[],
         codecRegistry: CodecRegistry(codecs: const [GzipCodec(), IdentityCodec()]),
       );
-      await server.serve(port: port);
+      await serveServerAtUnusedPort(server);
+      channel = ClientChannel(
+        'localhost',
+        port: server.port!,
+        options: ChannelOptions(
+          credentials: const ChannelCredentials.insecure(),
+          codecRegistry: CodecRegistry(codecs: const [GzipCodec(), IdentityCodec()]),
+        ),
+      );
     });
 
     tearDown(() async {

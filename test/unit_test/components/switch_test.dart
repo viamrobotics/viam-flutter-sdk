@@ -7,6 +7,8 @@ import 'package:viam_sdk/src/resource/manager.dart';
 import 'package:viam_sdk/src/utils.dart';
 import 'package:viam_sdk/viam_sdk.dart';
 
+import '../../test_utils.dart';
+
 class FakeSwitch extends Switch {
   int position = 0;
   int numberOfPositions = 4;
@@ -103,28 +105,26 @@ void main() {
     const testPosition = 2;
 
     setUp(() async {
-      final port = 50000 + (name.hashCode % 10000);
       nswitch = FakeSwitch(name);
       final manager = ResourceManager();
       manager.register(Switch.getResourceName(name), nswitch);
 
       service = SwitchService(manager);
 
-      channel = ClientChannel(
-        'localhost',
-        port: port,
-        options: ChannelOptions(
-          credentials: const ChannelCredentials.insecure(),
-          codecRegistry: CodecRegistry(codecs: const [GzipCodec(), IdentityCodec()]),
-        ),
-      );
-
       server = Server.create(
         services: [service],
         interceptors: const <Interceptor>[],
         codecRegistry: CodecRegistry(codecs: const [GzipCodec(), IdentityCodec()]),
       );
-      await server.serve(port: port);
+      await serveServerAtUnusedPort(server);
+      channel = ClientChannel(
+        'localhost',
+        port: server.port!,
+        options: ChannelOptions(
+          credentials: const ChannelCredentials.insecure(),
+          codecRegistry: CodecRegistry(codecs: const [GzipCodec(), IdentityCodec()]),
+        ),
+      );
     });
 
     tearDown(() async {
