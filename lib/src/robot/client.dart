@@ -30,6 +30,14 @@ class RobotClientOptions {
   /// The frequency (in seconds) at which to check if the robot is still connected. 0 (zero) signifies no connection checks
   int checkConnectionInterval = 10;
 
+  /// How long (in seconds) each connection check waits for a response before it counts as failed.
+  /// The robot is considered disconnected after three consecutive failed checks.
+  ///
+  /// Raise this for slow links, where a large response in flight can delay the check's reply and
+  /// cause a healthy connection to be torn down. A higher value also means a real disconnect takes
+  /// longer to detect.
+  int checkConnectionTimeout = 1;
+
   /// The frequency (in seconds) at which to attempt to reconnect a disconnected robot. 0 (zero) signifies no reconnection attempts
   int attemptReconnectInterval = 1;
 
@@ -190,7 +198,10 @@ class RobotClient {
     // Failure to grab resources could be for spurious, non-networking reasons. Try three times just to be safe.
     for (int i = 0; i < 3; i++) {
       try {
-        await _client.resourceNames(rpb.ResourceNamesRequest(), options: CallOptions(timeout: const Duration(seconds: 1)));
+        await _client.resourceNames(
+          rpb.ResourceNamesRequest(),
+          options: CallOptions(timeout: Duration(seconds: _options.checkConnectionTimeout)),
+        );
         _connected = true;
         break;
       } catch (e) {
