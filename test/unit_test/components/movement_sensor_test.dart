@@ -7,6 +7,8 @@ import 'package:viam_sdk/src/resource/manager.dart';
 import 'package:viam_sdk/src/utils.dart';
 import 'package:viam_sdk/viam_sdk.dart';
 
+import '../../test_utils.dart';
+
 class FakeMovementSensor extends MovementSensor {
   Map<String, dynamic>? extra;
   Map<String, dynamic> sensorReadings = {
@@ -185,18 +187,17 @@ void main() {
     late Server server;
 
     setUp(() async {
-      final port = 50000 + (name.hashCode % 10000);
       movementSensor = FakeMovementSensor(name);
       final ResourceManager manager = ResourceManager();
       manager.register(MovementSensor.getResourceName(name), movementSensor);
       service = MovementSensorService(manager);
+      server = Server.create(services: [service]);
+      await serveServerAtUnusedPort(server);
       channel = ClientChannel(
         'localhost',
-        port: port,
+        port: server.port!,
         options: const ChannelOptions(credentials: ChannelCredentials.insecure()),
       );
-      server = Server.create(services: [service]);
-      await server.serve(port: port);
     });
 
     tearDown(() async {

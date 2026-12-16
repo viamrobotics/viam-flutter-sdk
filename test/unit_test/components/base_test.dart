@@ -8,6 +8,8 @@ import 'package:viam_sdk/src/resource/manager.dart';
 import 'package:viam_sdk/src/utils.dart';
 import 'package:viam_sdk/viam_sdk.dart';
 
+import '../../test_utils.dart';
+
 class FakeBase extends Base {
   int position = 0;
   double angle = 0;
@@ -222,18 +224,17 @@ void main() {
     const String name = 'base';
 
     setUp(() async {
-      final port = 50000 + (name.hashCode % 10000);
       base = FakeBase(name);
       final manager = ResourceManager();
       manager.register(Base.getResourceName(name), base);
       service = BaseService(manager);
+      server = Server.create(services: [service]);
+      await serveServerAtUnusedPort(server);
       channel = ClientChannel(
         'localhost',
-        port: port,
+        port: server.port!,
         options: const ChannelOptions(credentials: ChannelCredentials.insecure()),
       );
-      server = Server.create(services: [service]);
-      await server.serve(port: port);
     });
 
     tearDown(() async {

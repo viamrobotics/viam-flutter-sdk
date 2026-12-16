@@ -9,6 +9,8 @@ import 'package:viam_sdk/src/resource/manager.dart';
 import 'package:viam_sdk/src/utils.dart';
 import 'package:viam_sdk/viam_sdk.dart';
 
+import '../../test_utils.dart';
+
 class FakeAudioOut extends AudioOut {
   Uint8List? audioData;
   AudioInfo? audioInfo;
@@ -173,18 +175,17 @@ void main() {
     late Server server;
 
     setUp(() async {
-      final port = 50000 + (name.hashCode % 10000);
       audioOut = FakeAudioOut(name);
       final ResourceManager manager = ResourceManager();
       manager.register(AudioOut.getResourceName(name), audioOut);
       service = AudioOutService(manager);
+      server = Server.create(services: [service]);
+      await serveServerAtUnusedPort(server);
       channel = ClientChannel(
         'localhost',
-        port: port,
+        port: server.port!,
         options: const ChannelOptions(credentials: ChannelCredentials.insecure()),
       );
-      server = Server.create(services: [service]);
-      await server.serve(port: port);
     });
 
     tearDown(() async {

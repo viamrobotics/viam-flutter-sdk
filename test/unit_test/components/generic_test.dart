@@ -7,6 +7,8 @@ import 'package:viam_sdk/src/resource/manager.dart';
 import 'package:viam_sdk/src/utils.dart';
 import 'package:viam_sdk/viam_sdk.dart';
 
+import '../../test_utils.dart';
+
 class FakeGeneric extends Generic {
   Map<String, dynamic> statusResult = {'status': 'ok'};
 
@@ -67,18 +69,17 @@ void main() {
     late Server server;
 
     setUp(() async {
-      final port = 50000 + (name.hashCode % 10000);
       generic = FakeGeneric(name);
       final ResourceManager manager = ResourceManager();
       manager.register(Generic.getResourceName(name), generic);
       service = GenericService(manager);
+      server = Server.create(services: [service]);
+      await serveServerAtUnusedPort(server);
       channel = ClientChannel(
         'localhost',
-        port: port,
+        port: server.port!,
         options: const ChannelOptions(credentials: ChannelCredentials.insecure()),
       );
-      server = Server.create(services: [service]);
-      await server.serve(port: port);
     });
 
     tearDown(() async {

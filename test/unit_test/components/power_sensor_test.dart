@@ -11,6 +11,8 @@ import 'package:viam_sdk/src/gen/component/powersensor/v1/powersensor.pbgrpc.dar
 import 'package:viam_sdk/src/resource/manager.dart';
 import 'package:viam_sdk/src/utils.dart';
 
+import '../../test_utils.dart';
+
 class FakePowerSensor extends PowerSensor {
   bool isAc = false;
   double volts = 0;
@@ -147,18 +149,17 @@ void main() {
     late Server server;
 
     setUp(() async {
-      final port = 50000 + (name.hashCode % 10000);
       powerSensor = FakePowerSensor(name);
       final ResourceManager manager = ResourceManager();
       manager.register(PowerSensor.getResourceName(name), powerSensor);
       service = PowerSensorService(manager);
+      server = Server.create(services: [service]);
+      await serveServerAtUnusedPort(server);
       channel = ClientChannel(
         'localhost',
-        port: port,
+        port: server.port!,
         options: const ChannelOptions(credentials: ChannelCredentials.insecure()),
       );
-      server = Server.create(services: [service]);
-      await server.serve(port: port);
     });
 
     tearDown(() async {
