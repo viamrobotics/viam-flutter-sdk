@@ -93,4 +93,9 @@ class BaseService extends BaseServiceBase {
     final result = await base.getStatus();
     return common_pb.GetStatusResponse()..result = result.toStruct();
   }
+
+  @override
+  Future<common_pb.Get3DModelsResponse> get3DModels(ServiceCall call, common_pb.Get3DModelsRequest request) {
+    throw GrpcError.unimplemented('get3DModels is not implemented');
+  }
 }

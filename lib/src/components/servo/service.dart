@@ -69,4 +69,9 @@ class ServoService extends ServoServiceBase {
     final result = await servo.getStatus();
     return GetStatusResponse()..result = result.toStruct();
   }
+
+  @override
+  Future<Get3DModelsResponse> get3DModels(ServiceCall call, Get3DModelsRequest request) {
+    throw GrpcError.unimplemented('get3DModels is not implemented');
+  }
 }
