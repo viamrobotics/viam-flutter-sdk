@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="viam_protos.service.state_machine library API docs, for the Dart programming language.">
+  <title>viam_protos.service.state_machine library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+  
+</head>
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+<div id="overlay-under-drawer"></div>
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">viam_sdk</a></li>
+    <li class="self-crumb">protos/service/state_machine.dart</li>
+  </ol>
+  <div class="self-name">viam_protos.service.state_machine</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <button class="toggle" id="theme-button" title="Toggle between light and dark mode" aria-label="Light and dark mode toggle">
+    <span id="dark-theme-button" class="material-symbols-outlined" aria-hidden="true">
+      dark_mode
+    </span>
+    <span id="light-theme-button" class="material-symbols-outlined" aria-hidden="true">
+      light_mode
+    </span>
+  </button>
+</header>
+<main>
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar=""
+    data-below-sidebar="viam_protos.service.state_machine&#47;viam_protos.service.state_machine-library-sidebar.html">
+  
+    <div>
+      
+
+      <h1>
+        <span class="kind-library">protos/service/state_machine</span>
+        library 
+ 
+    <span class="category protobuf-definitions cp-5 linked" title="This is part of the Protobuf Definitions topic."><a href="../topics/Protobuf Definitions-topic.html">Protobuf&nbsp;Definitions</a></span>
+
+      </h1>
+    </div>
+
+    
+<section class="desc markdown">
+  <p>The proto definitions for state_machine</p>
+</section>
+
+
+    <section class="summary offset-anchor" id="classes">
+      <h2>Classes</h2>
+      <dl>
+          <dt id="GetDefinitionRequest">
+  <span class="name "><a href="../viam_protos.service.state_machine/GetDefinitionRequest-class.html">GetDefinitionRequest</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="GetDefinitionResponse">
+  <span class="name "><a href="../viam_protos.service.state_machine/GetDefinitionResponse-class.html">GetDefinitionResponse</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="GetHistoryRequest">
+  <span class="name "><a href="../viam_protos.service.state_machine/GetHistoryRequest-class.html">GetHistoryRequest</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="GetHistoryResponse">
+  <span class="name "><a href="../viam_protos.service.state_machine/GetHistoryResponse-class.html">GetHistoryResponse</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="GetStateRequest">
+  <span class="name "><a href="../viam_protos.service.state_machine/GetStateRequest-class.html">GetStateRequest</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="GetStateResponse">
+  <span class="name "><a href="../viam_protos.service.state_machine/GetStateResponse-class.html">GetStateResponse</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="JobHistory">
+  <span class="name "><a href="../viam_protos.service.state_machine/JobHistory-class.html">JobHistory</a></span> 
+
+</dt>
+<dd>
+  JobHistory is every retained transition of one job, oldest first. A job
+starts when the machine enters its initial state from the outside: at
+startup and on Reset.
+</dd>
+
+          <dt id="ResetRequest">
+  <span class="name "><a href="../viam_protos.service.state_machine/ResetRequest-class.html">ResetRequest</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="ResetResponse">
+  <span class="name "><a href="../viam_protos.service.state_machine/ResetResponse-class.html">ResetResponse</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="SendEventRequest">
+  <span class="name "><a href="../viam_protos.service.state_machine/SendEventRequest-class.html">SendEventRequest</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="SendEventResponse">
+  <span class="name "><a href="../viam_protos.service.state_machine/SendEventResponse-class.html">SendEventResponse</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="StateDefinition">
+  <span class="name "><a href="../viam_protos.service.state_machine/StateDefinition-class.html">StateDefinition</a></span> 
+
+</dt>
+<dd>
+  StateDefinition is one state of the machine as configured.
+</dd>
+
+          <dt id="StateMachineServiceBase">
+  <span class="name "><a href="../viam_protos.service.state_machine/StateMachineServiceBase-class.html">StateMachineServiceBase</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="StateMachineServiceClient">
+  <span class="name "><a href="../viam_protos.service.state_machine/StateMachineServiceClient-class.html">StateMachineServiceClient</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="Status">
+  <span class="name "><a href="../viam_protos.service.state_machine/Status-class.html">Status</a></span> 
+
+</dt>
+<dd>
+  Status is whether the machine is driving its graph.
+</dd>
+
+          <dt id="StopRequest">
+  <span class="name "><a href="../viam_protos.service.state_machine/StopRequest-class.html">StopRequest</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="StopResponse">
+  <span class="name "><a href="../viam_protos.service.state_machine/StopResponse-class.html">StopResponse</a></span> 
+
+</dt>
+<dd>
+  
+</dd>
+
+          <dt id="Transition">
+  <span class="name "><a href="../viam_protos.service.state_machine/Transition-class.html">Transition</a></span> 
+
+</dt>
+<dd>
+  Transition is one recorded change of active state.
+</dd>
+
+          <dt id="TransitionSource">
+  <span class="name "><a href="../viam_protos.service.state_machine/TransitionSource-class.html">TransitionSource</a></span> 
+
+</dt>
+<dd>
+  TransitionSource is what kind of thing caused a transition.
+</dd>
+
+          <dt id="TransitionTarget">
+  <span class="name "><a href="../viam_protos.service.state_machine/TransitionTarget-class.html">TransitionTarget</a></span> 
+
+</dt>
+<dd>
+  TransitionTarget is where a transition goes, resolved by the server so
+clients need not know how target names are scoped.
+</dd>
+
+          <dt id="TransitionTargetKind">
+  <span class="name "><a href="../viam_protos.service.state_machine/TransitionTargetKind-class.html">TransitionTargetKind</a></span> 
+
+</dt>
+<dd>
+  TransitionTargetKind is what a transition's target refers to.
+</dd>
+
+      </dl>
+    </section>
+
+
+
+
+
+    <section class="summary offset-anchor" id="constants">
+      <h2>Constants</h2>
+      <dl class="properties">
+          <dt id="GetDefinitionRequest$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/GetDefinitionRequest$json-constant.html">GetDefinitionRequest$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="GetDefinitionResponse$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/GetDefinitionResponse$json-constant.html">GetDefinitionResponse$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="GetDefinitionResponse_OnEntry$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/GetDefinitionResponse_OnEntry$json-constant.html">GetDefinitionResponse_OnEntry$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="GetHistoryRequest$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/GetHistoryRequest$json-constant.html">GetHistoryRequest$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="GetHistoryResponse$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/GetHistoryResponse$json-constant.html">GetHistoryResponse$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="GetStateRequest$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/GetStateRequest$json-constant.html">GetStateRequest$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="GetStateResponse$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/GetStateResponse$json-constant.html">GetStateResponse$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="JobHistory$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/JobHistory$json-constant.html">JobHistory$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="ResetRequest$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/ResetRequest$json-constant.html">ResetRequest$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="ResetResponse$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/ResetResponse$json-constant.html">ResetResponse$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="SendEventRequest$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/SendEventRequest$json-constant.html">SendEventRequest$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="SendEventResponse$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/SendEventResponse$json-constant.html">SendEventResponse$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="StateDefinition$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/StateDefinition$json-constant.html">StateDefinition$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="StateDefinition_OnEntry$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/StateDefinition_OnEntry$json-constant.html">StateDefinition_OnEntry$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="Status$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/Status$json-constant.html">Status$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="StopRequest$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/StopRequest$json-constant.html">StopRequest$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="StopResponse$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/StopResponse$json-constant.html">StopResponse$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="Transition$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/Transition$json-constant.html">Transition$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="TransitionSource$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/TransitionSource$json-constant.html">TransitionSource$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="TransitionTarget$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/TransitionTarget$json-constant.html">TransitionTarget$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+          <dt id="TransitionTargetKind$json" class="constant">
+    <span class="name deprecated"><a class="deprecated" href="../viam_protos.service.state_machine/TransitionTargetKind$json-constant.html">TransitionTargetKind$json</a></span>
+  <span class="signature">&#8594; const <a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Object-class.html">Object</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  
+  
+
+</dd>
+
+      </dl>
+    </section>
+
+    <section class="summary offset-anchor" id="properties">
+      <h2>Properties</h2>
+      <dl class="properties">
+          <dt id="getDefinitionRequestDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/getDefinitionRequestDescriptor.html">getDefinitionRequestDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>GetDefinitionRequest</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="getDefinitionResponseDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/getDefinitionResponseDescriptor.html">getDefinitionResponseDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>GetDefinitionResponse</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="getHistoryRequestDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/getHistoryRequestDescriptor.html">getHistoryRequestDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>GetHistoryRequest</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="getHistoryResponseDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/getHistoryResponseDescriptor.html">getHistoryResponseDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>GetHistoryResponse</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="getStateRequestDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/getStateRequestDescriptor.html">getStateRequestDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>GetStateRequest</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="getStateResponseDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/getStateResponseDescriptor.html">getStateResponseDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>GetStateResponse</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="jobHistoryDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/jobHistoryDescriptor.html">jobHistoryDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>JobHistory</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="resetRequestDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/resetRequestDescriptor.html">resetRequestDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>ResetRequest</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="resetResponseDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/resetResponseDescriptor.html">resetResponseDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>ResetResponse</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="sendEventRequestDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/sendEventRequestDescriptor.html">sendEventRequestDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>SendEventRequest</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="sendEventResponseDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/sendEventResponseDescriptor.html">sendEventResponseDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>SendEventResponse</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="stateDefinitionDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/stateDefinitionDescriptor.html">stateDefinitionDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>StateDefinition</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="statusDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/statusDescriptor.html">statusDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>Status</code>. Decode as a <code>google.protobuf.EnumDescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="stopRequestDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/stopRequestDescriptor.html">stopRequestDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>StopRequest</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="stopResponseDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/stopResponseDescriptor.html">stopResponseDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>StopResponse</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="transitionDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/transitionDescriptor.html">transitionDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>Transition</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="transitionSourceDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/transitionSourceDescriptor.html">transitionSourceDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>TransitionSource</code>. Decode as a <code>google.protobuf.EnumDescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="transitionTargetDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/transitionTargetDescriptor.html">transitionTargetDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>TransitionTarget</code>. Decode as a <code>google.protobuf.DescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+          <dt id="transitionTargetKindDescriptor" class="property">
+  <span class="name"><a href="../viam_protos.service.state_machine/transitionTargetKindDescriptor.html">transitionTargetKindDescriptor</a></span>
+  <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>
+  
+
+</dt>
+<dd>
+  Descriptor for <code>TransitionTargetKind</code>. Decode as a <code>google.protobuf.EnumDescriptorProto</code>.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+      </dl>
+    </section>
+
+
+
+  </div> <!-- /.main-content -->
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">viam_sdk</a></li>
+    <li class="self-crumb">protos/service/state_machine.dart</li>
+</ol>
+
+    <h5><span class="package-name">viam_sdk</span> <span class="package-kind">package</span></h5>
+    <ol>
+      <li class="section-title">Topics</li>
+        <li><a href="../topics/Components-topic.html">Components</a></li>
+        <li><a href="../topics/Services-topic.html">Services</a></li>
+        <li><a href="../topics/App-topic.html">App</a></li>
+        <li><a href="../topics/Common-topic.html">Common</a></li>
+        <li><a href="../topics/Viam SDK-topic.html">Viam&nbsp;SDK</a></li>
+        <li><a href="../topics/Protobuf Definitions-topic.html">Protobuf&nbsp;Definitions</a></li>
+      <li class="section-title">Libraries</li>
+      <li><a href="../widgets/">widgets</a></li>
+      <li><a href="../widgets_camera_stream/">widgets/camera_stream</a></li>
+      <li><a href="../widgets_multi_camera_stream/">widgets/multi_camera_stream</a></li>
+      <li class="section-subtitle">Common</li>
+        <li class="section-subitem"><a href="../viam_protos.common.common/">protos/common/common</a></li>
+      <li class="section-subtitle">Viam SDK</li>
+        <li class="section-subitem"><a href="../viam_sdk/">viam_sdk</a></li>
+      <li class="section-subtitle">Protobuf Definitions</li>
+        <li class="section-subitem"><a href="../viam_protos.app.agent/">protos/app/agent</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.app/">protos/app/app</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.assistant/">protos/app/assistant</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.billing/">protos/app/billing</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.build/">protos/app/build</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.cloud_slam/">protos/app/cloud_slam</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.data/">protos/app/data</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.data_pipelines/">protos/app/data_pipelines</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.data_sync/">protos/app/data_sync</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.dataset/">protos/app/dataset</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.end_user/">protos/app/end_user</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.ml_inference/">protos/app/ml_inference</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.ml_training/">protos/app/ml_training</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.packages/">protos/app/packages</a></li>
+        <li class="section-subitem"><a href="../viam_protos.app.robot/">protos/app/robot</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.arm/">protos/component/arm</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.audioin/">protos/component/audioin</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.audioout/">protos/component/audioout</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.base/">protos/component/base</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.board/">protos/component/board</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.button/">protos/component/button</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.camera/">protos/component/camera</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.encoder/">protos/component/encoder</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.gantry/">protos/component/gantry</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.generic/">protos/component/generic</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.gripper/">protos/component/gripper</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.input_controller/">protos/component/input_controller</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.motor/">protos/component/motor</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.movementsensor/">protos/component/movementsensor</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.pose_tracker/">protos/component/pose_tracker</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.powersensor/">protos/component/powersensor</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.sensor/">protos/component/sensor</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.servo/">protos/component/servo</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.nswitch/">protos/component/switch</a></li>
+        <li class="section-subitem"><a href="../viam_protos.component.testecho/">protos/component/testecho</a></li>
+        <li class="section-subitem"><a href="../viam_protos.module.module/">protos/module/module</a></li>
+        <li class="section-subitem"><a href="../viam_protos.provisioning.provisioning/">protos/provisioning/provisioning</a></li>
+        <li class="section-subitem"><a href="../viam_protos.robot.robot/">protos/robot/robot</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.data_manager/">protos/service/data_manager</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.discovery/">protos/service/discovery</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.generic/">protos/service/generic</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.mlmodel/">protos/service/mlmodel</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.motion/">protos/service/motion</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.navigation/">protos/service/navigation</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.sensors/">protos/service/sensors</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.shell/">protos/service/shell</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.slam/">protos/service/slam</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.state_machine/">protos/service/state_machine</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.task/">protos/service/task</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.video/">protos/service/video</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.vision/">protos/service/vision</a></li>
+        <li class="section-subitem"><a href="../viam_protos.service.world_state_store/">protos/service/world_state_store</a></li>
+</ol>
+
+  </div>
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+    <h5>viam_protos.service.state_machine library</h5>
+  </div><!--/sidebar-offcanvas-right-->
+</main>
+<footer>
+  <span class="no-break">
+    viam_sdk
+      0.25.1
+  </span>
+  
+</footer>
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+</body>
+</html>
+
