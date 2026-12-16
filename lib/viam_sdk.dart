@@ -67,6 +67,7 @@ export 'src/robot/client.dart';
 export 'src/rpc/dial.dart';
 
 /// Services
+export 'src/services/chat_model.dart';
 export 'src/services/data_manager.dart';
 export 'src/services/discovery.dart';
 export 'src/services/generic.dart';
