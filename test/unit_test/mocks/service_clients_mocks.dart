@@ -14,6 +14,8 @@ import 'package:viam_sdk/src/gen/service/discovery/v1/discovery.pbgrpc.dart';
 import 'package:viam_sdk/src/gen/service/generic/v1/generic.pbgrpc.dart';
 import 'package:viam_sdk/src/gen/service/motion/v1/motion.pbgrpc.dart';
 import 'package:viam_sdk/src/gen/service/navigation/v1/navigation.pbgrpc.dart';
+import 'package:viam_sdk/src/gen/service/statemachine/v1/state_machine.pbgrpc.dart';
+import 'package:viam_sdk/src/gen/service/task/v1/task.pbgrpc.dart';
 import 'package:viam_sdk/src/gen/service/video/v1/video.pbgrpc.dart';
 import 'package:viam_sdk/src/gen/service/vision/v1/vision.pbgrpc.dart';
 
@@ -35,5 +37,7 @@ import 'package:viam_sdk/src/gen/service/vision/v1/vision.pbgrpc.dart';
   MockSpec<GenericServiceClient>(as: Symbol('MockGenericServiceClient')),
   MockSpec<VideoServiceClient>(),
   MockSpec<ChatModelServiceClient>(),
+  MockSpec<StateMachineServiceClient>(),
+  MockSpec<TaskServiceClient>(),
 ])
 void main() {}
