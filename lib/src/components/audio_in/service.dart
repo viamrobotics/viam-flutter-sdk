@@ -66,4 +66,9 @@ class AudioInService extends AudioInServiceBase {
     final geometries = await audioIn.getGeometries(extra: request.extra.toMap());
     return GetGeometriesResponse()..geometries.addAll(geometries);
   }
+
+  @override
+  Future<Get3DModelsResponse> get3DModels(ServiceCall call, Get3DModelsRequest request) {
+    throw GrpcError.unimplemented('get3DModels is not implemented');
+  }
 }

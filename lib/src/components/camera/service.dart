@@ -81,4 +81,9 @@ class CameraService extends CameraServiceBase {
     final result = await camera.getStatus();
     return proto.GetStatusResponse()..result = result.toStruct();
   }
+
+  @override
+  Future<proto.Get3DModelsResponse> get3DModels(ServiceCall call, proto.Get3DModelsRequest request) {
+    throw GrpcError.unimplemented('get3DModels is not implemented');
+  }
 }
