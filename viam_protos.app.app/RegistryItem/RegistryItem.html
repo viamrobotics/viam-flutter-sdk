@@ -73,6 +73,7 @@
 <li><span class="parameter" id="param-deprecatedStatus"><span class="type-annotation"><a href="../../viam_protos.app.app/DeprecatedStatus-class.html">DeprecatedStatus</a>?</span> <span class="parameter-name">deprecatedStatus</span>, </span></li>
 <li><span class="parameter" id="param-mlTrainingMetadata"><span class="type-annotation"><a href="../../viam_protos.app.app/MLTrainingMetadata-class.html">MLTrainingMetadata</a>?</span> <span class="parameter-name">mlTrainingMetadata</span>, </span></li>
 <li><span class="parameter" id="param-billing"><span class="type-annotation"><a href="../../viam_protos.app.app/RegistryItemBilling-class.html">RegistryItemBilling</a>?</span> <span class="parameter-name">billing</span>, </span></li>
+<li><span class="parameter" id="param-fileMetadata"><span class="type-annotation"><a href="../../viam_protos.app.app/FileMetadata-class.html">FileMetadata</a>?</span> <span class="parameter-name">fileMetadata</span>, </span></li>
 </ol>})
     </section>
     
@@ -96,11 +97,12 @@
   MLModelMetadata? mlModelMetadata,
   $fixnum.Int64? totalExternalRobotUsage,
   $fixnum.Int64? totalExternalOrganizationUsage,
-  $51.Timestamp? createdAt,
-  $51.Timestamp? updatedAt,
+  $54.Timestamp? createdAt,
+  $54.Timestamp? updatedAt,
   DeprecatedStatus? deprecatedStatus,
   MLTrainingMetadata? mlTrainingMetadata,
   RegistryItemBilling? billing,
+  FileMetadata? fileMetadata,
 }) {
   final $result = create();
   if (itemId != null) {
@@ -159,6 +161,9 @@
   }
   if (billing != null) {
     $result.billing = billing;
+  }
+  if (fileMetadata != null) {
+    $result.fileMetadata = fileMetadata;
   }
   return $result;
 }</code></pre>

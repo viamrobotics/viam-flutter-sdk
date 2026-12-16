@@ -65,6 +65,7 @@
 <li><span class="parameter" id="param-serviceConfigs"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/Iterable-class.html">Iterable</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="../../viam_protos.app.robot/ResourceLevelServiceConfig-class.html">ResourceLevelServiceConfig</a></span>&gt;</span>?</span> <span class="parameter-name">serviceConfigs</span>, </span></li>
 <li><span class="parameter" id="param-secret"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a>?</span> <span class="parameter-name">secret</span>, </span></li>
 <li><span class="parameter" id="param-prefix"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a>?</span> <span class="parameter-name">prefix</span>, </span></li>
+<li><span class="parameter" id="param-forwardCaller"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/bool-class.html">bool</a>?</span> <span class="parameter-name">forwardCaller</span>, </span></li>
 </ol>})
     </section>
     
@@ -80,11 +81,12 @@
   RemoteAuth? auth,
   $core.String? managedBy,
   $core.bool? insecure,
-  $49.Duration? connectionCheckInterval,
-  $49.Duration? reconnectInterval,
+  $52.Duration? connectionCheckInterval,
+  $52.Duration? reconnectInterval,
   $core.Iterable&lt;ResourceLevelServiceConfig&gt;? serviceConfigs,
   $core.String? secret,
   $core.String? prefix,
+  $core.bool? forwardCaller,
 }) {
   final $result = create();
   if (name != null) {
@@ -119,6 +121,9 @@
   }
   if (prefix != null) {
     $result.prefix = prefix;
+  }
+  if (forwardCaller != null) {
+    $result.forwardCaller = forwardCaller;
   }
   return $result;
 }</code></pre>

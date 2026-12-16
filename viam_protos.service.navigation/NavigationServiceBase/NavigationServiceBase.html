@@ -63,216 +63,216 @@
 <section class="summary source-code" id="source">
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">NavigationServiceBase() {
-  $addMethod($grpc.ServiceMethod&lt;$41.AddLocationRequest, $41.AddLocationResponse&gt;(
+  $addMethod($grpc.ServiceMethod&lt;$42.AddLocationRequest, $42.AddLocationResponse&gt;(
       &#39;AddLocation&#39;,
       addLocation_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.AddLocationRequest.fromBuffer(value),
-      ($41.AddLocationResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.GetLocationRequest, $41.GetLocationResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.AddLocationRequest.fromBuffer(value),
+      ($42.AddLocationResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.GetLocationRequest, $42.GetLocationResponse&gt;(
       &#39;GetLocation&#39;,
       getLocation_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.GetLocationRequest.fromBuffer(value),
-      ($41.GetLocationResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.ListLocationsRequest, $41.ListLocationsResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.GetLocationRequest.fromBuffer(value),
+      ($42.GetLocationResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.ListLocationsRequest, $42.ListLocationsResponse&gt;(
       &#39;ListLocations&#39;,
       listLocations_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.ListLocationsRequest.fromBuffer(value),
-      ($41.ListLocationsResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.UpdateLocationRequest, $41.UpdateLocationResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.ListLocationsRequest.fromBuffer(value),
+      ($42.ListLocationsResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.UpdateLocationRequest, $42.UpdateLocationResponse&gt;(
       &#39;UpdateLocation&#39;,
       updateLocation_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.UpdateLocationRequest.fromBuffer(value),
-      ($41.UpdateLocationResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.DeleteLocationRequest, $41.DeleteLocationResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.UpdateLocationRequest.fromBuffer(value),
+      ($42.UpdateLocationResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.DeleteLocationRequest, $42.DeleteLocationResponse&gt;(
       &#39;DeleteLocation&#39;,
       deleteLocation_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.DeleteLocationRequest.fromBuffer(value),
-      ($41.DeleteLocationResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.AddRouteRequest, $41.AddRouteResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.DeleteLocationRequest.fromBuffer(value),
+      ($42.DeleteLocationResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.AddRouteRequest, $42.AddRouteResponse&gt;(
       &#39;AddRoute&#39;,
       addRoute_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.AddRouteRequest.fromBuffer(value),
-      ($41.AddRouteResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.GetRouteRequest, $41.GetRouteResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.AddRouteRequest.fromBuffer(value),
+      ($42.AddRouteResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.GetRouteRequest, $42.GetRouteResponse&gt;(
       &#39;GetRoute&#39;,
       getRoute_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.GetRouteRequest.fromBuffer(value),
-      ($41.GetRouteResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.ListRoutesRequest, $41.ListRoutesResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.GetRouteRequest.fromBuffer(value),
+      ($42.GetRouteResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.ListRoutesRequest, $42.ListRoutesResponse&gt;(
       &#39;ListRoutes&#39;,
       listRoutes_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.ListRoutesRequest.fromBuffer(value),
-      ($41.ListRoutesResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.UpdateRouteRequest, $41.UpdateRouteResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.ListRoutesRequest.fromBuffer(value),
+      ($42.ListRoutesResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.UpdateRouteRequest, $42.UpdateRouteResponse&gt;(
       &#39;UpdateRoute&#39;,
       updateRoute_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.UpdateRouteRequest.fromBuffer(value),
-      ($41.UpdateRouteResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.DeleteRouteRequest, $41.DeleteRouteResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.UpdateRouteRequest.fromBuffer(value),
+      ($42.UpdateRouteResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.DeleteRouteRequest, $42.DeleteRouteResponse&gt;(
       &#39;DeleteRoute&#39;,
       deleteRoute_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.DeleteRouteRequest.fromBuffer(value),
-      ($41.DeleteRouteResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.AddZoneRequest, $41.AddZoneResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.DeleteRouteRequest.fromBuffer(value),
+      ($42.DeleteRouteResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.AddZoneRequest, $42.AddZoneResponse&gt;(
       &#39;AddZone&#39;,
       addZone_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.AddZoneRequest.fromBuffer(value),
-      ($41.AddZoneResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.GetZoneRequest, $41.GetZoneResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.AddZoneRequest.fromBuffer(value),
+      ($42.AddZoneResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.GetZoneRequest, $42.GetZoneResponse&gt;(
       &#39;GetZone&#39;,
       getZone_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.GetZoneRequest.fromBuffer(value),
-      ($41.GetZoneResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.ListZonesRequest, $41.ListZonesResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.GetZoneRequest.fromBuffer(value),
+      ($42.GetZoneResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.ListZonesRequest, $42.ListZonesResponse&gt;(
       &#39;ListZones&#39;,
       listZones_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.ListZonesRequest.fromBuffer(value),
-      ($41.ListZonesResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.UpdateZoneRequest, $41.UpdateZoneResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.ListZonesRequest.fromBuffer(value),
+      ($42.ListZonesResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.UpdateZoneRequest, $42.UpdateZoneResponse&gt;(
       &#39;UpdateZone&#39;,
       updateZone_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.UpdateZoneRequest.fromBuffer(value),
-      ($41.UpdateZoneResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.DeleteZoneRequest, $41.DeleteZoneResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.UpdateZoneRequest.fromBuffer(value),
+      ($42.UpdateZoneResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.DeleteZoneRequest, $42.DeleteZoneResponse&gt;(
       &#39;DeleteZone&#39;,
       deleteZone_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.DeleteZoneRequest.fromBuffer(value),
-      ($41.DeleteZoneResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.NavigateToLocationRequest, $41.NavigateToLocationResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.DeleteZoneRequest.fromBuffer(value),
+      ($42.DeleteZoneResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.NavigateToLocationRequest, $42.NavigateToLocationResponse&gt;(
       &#39;NavigateToLocation&#39;,
       navigateToLocation_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.NavigateToLocationRequest.fromBuffer(value),
-      ($41.NavigateToLocationResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.NavigateToPointRequest, $41.NavigateToPointResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.NavigateToLocationRequest.fromBuffer(value),
+      ($42.NavigateToLocationResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.NavigateToPointRequest, $42.NavigateToPointResponse&gt;(
       &#39;NavigateToPoint&#39;,
       navigateToPoint_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.NavigateToPointRequest.fromBuffer(value),
-      ($41.NavigateToPointResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.NavigateRouteRequest, $41.NavigateRouteResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.NavigateToPointRequest.fromBuffer(value),
+      ($42.NavigateToPointResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.NavigateRouteRequest, $42.NavigateRouteResponse&gt;(
       &#39;NavigateRoute&#39;,
       navigateRoute_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.NavigateRouteRequest.fromBuffer(value),
-      ($41.NavigateRouteResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.PlanToPointRequest, $41.PlanToPointResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.NavigateRouteRequest.fromBuffer(value),
+      ($42.NavigateRouteResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.PlanToPointRequest, $42.PlanToPointResponse&gt;(
       &#39;PlanToPoint&#39;,
       planToPoint_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.PlanToPointRequest.fromBuffer(value),
-      ($41.PlanToPointResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.PlanToLocationRequest, $41.PlanToLocationResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.PlanToPointRequest.fromBuffer(value),
+      ($42.PlanToPointResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.PlanToLocationRequest, $42.PlanToLocationResponse&gt;(
       &#39;PlanToLocation&#39;,
       planToLocation_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.PlanToLocationRequest.fromBuffer(value),
-      ($41.PlanToLocationResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.ExecutePlanRequest, $41.ExecutePlanResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.PlanToLocationRequest.fromBuffer(value),
+      ($42.PlanToLocationResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.ExecutePlanRequest, $42.ExecutePlanResponse&gt;(
       &#39;ExecutePlan&#39;,
       executePlan_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.ExecutePlanRequest.fromBuffer(value),
-      ($41.ExecutePlanResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.GoToLocationRequest, $41.GoToLocationResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.ExecutePlanRequest.fromBuffer(value),
+      ($42.ExecutePlanResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.GoToLocationRequest, $42.GoToLocationResponse&gt;(
       &#39;GoToLocation&#39;,
       goToLocation_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.GoToLocationRequest.fromBuffer(value),
-      ($41.GoToLocationResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.GoToPointRequest, $41.GoToPointResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.GoToLocationRequest.fromBuffer(value),
+      ($42.GoToLocationResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.GoToPointRequest, $42.GoToPointResponse&gt;(
       &#39;GoToPoint&#39;,
       goToPoint_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.GoToPointRequest.fromBuffer(value),
-      ($41.GoToPointResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.SuspendRequest, $41.SuspendResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.GoToPointRequest.fromBuffer(value),
+      ($42.GoToPointResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.SuspendRequest, $42.SuspendResponse&gt;(
       &#39;Suspend&#39;,
       suspend_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.SuspendRequest.fromBuffer(value),
-      ($41.SuspendResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.ResumeRequest, $41.ResumeResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.SuspendRequest.fromBuffer(value),
+      ($42.SuspendResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.ResumeRequest, $42.ResumeResponse&gt;(
       &#39;Resume&#39;,
       resume_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.ResumeRequest.fromBuffer(value),
-      ($41.ResumeResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.CancelRequest, $41.CancelResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.ResumeRequest.fromBuffer(value),
+      ($42.ResumeResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.CancelRequest, $42.CancelResponse&gt;(
       &#39;Cancel&#39;,
       cancel_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.CancelRequest.fromBuffer(value),
-      ($41.CancelResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.GetPositionRequest, $41.GetPositionResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.CancelRequest.fromBuffer(value),
+      ($42.CancelResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.GetPositionRequest, $42.GetPositionResponse&gt;(
       &#39;GetPosition&#39;,
       getPosition_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.GetPositionRequest.fromBuffer(value),
-      ($41.GetPositionResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.GetNavigationStatusRequest, $41.GetNavigationStatusResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.GetPositionRequest.fromBuffer(value),
+      ($42.GetPositionResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.GetNavigationStatusRequest, $42.GetNavigationStatusResponse&gt;(
       &#39;GetNavigationStatus&#39;,
       getNavigationStatus_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.GetNavigationStatusRequest.fromBuffer(value),
-      ($41.GetNavigationStatusResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.GetPropertiesRequest, $41.GetPropertiesResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.GetNavigationStatusRequest.fromBuffer(value),
+      ($42.GetNavigationStatusResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.GetPropertiesRequest, $42.GetPropertiesResponse&gt;(
       &#39;GetProperties&#39;,
       getProperties_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.GetPropertiesRequest.fromBuffer(value),
-      ($41.GetPropertiesResponse value) =&gt; value.writeToBuffer()));
-  $addMethod($grpc.ServiceMethod&lt;$41.GetCostmapRequest, $41.GetCostmapResponse&gt;(
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.GetPropertiesRequest.fromBuffer(value),
+      ($42.GetPropertiesResponse value) =&gt; value.writeToBuffer()));
+  $addMethod($grpc.ServiceMethod&lt;$42.GetCostmapRequest, $42.GetCostmapResponse&gt;(
       &#39;GetCostmap&#39;,
       getCostmap_Pre,
       false,
       false,
-      ($core.List&lt;$core.int&gt; value) =&gt; $41.GetCostmapRequest.fromBuffer(value),
-      ($41.GetCostmapResponse value) =&gt; value.writeToBuffer()));
+      ($core.List&lt;$core.int&gt; value) =&gt; $42.GetCostmapRequest.fromBuffer(value),
+      ($42.GetCostmapResponse value) =&gt; value.writeToBuffer()));
   $addMethod($grpc.ServiceMethod&lt;$9.DoCommandRequest, $9.DoCommandResponse&gt;(
       &#39;DoCommand&#39;,
       doCommand_Pre,

@@ -63,6 +63,7 @@
 <li><span class="parameter" id="param-api"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a>?</span> <span class="parameter-name">api</span>, </span></li>
 <li><span class="parameter" id="param-serviceConfigs"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/Iterable-class.html">Iterable</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="../../viam_protos.app.robot/ResourceLevelServiceConfig-class.html">ResourceLevelServiceConfig</a></span>&gt;</span>?</span> <span class="parameter-name">serviceConfigs</span>, </span></li>
 <li><span class="parameter" id="param-logConfiguration"><span class="type-annotation"><a href="../../viam_protos.app.robot/LogConfiguration-class.html">LogConfiguration</a>?</span> <span class="parameter-name">logConfiguration</span>, </span></li>
+<li><span class="parameter" id="param-frame"><span class="type-annotation"><a href="../../viam_protos.app.robot/Frame-class.html">Frame</a>?</span> <span class="parameter-name">frame</span>, </span></li>
 </ol>})
     </section>
     
@@ -75,12 +76,13 @@
   $core.String? name,
   $core.String? namespace,
   $core.String? type,
-  $50.Struct? attributes,
+  $53.Struct? attributes,
   $core.Iterable&lt;$core.String&gt;? dependsOn,
   $core.String? model,
   $core.String? api,
   $core.Iterable&lt;ResourceLevelServiceConfig&gt;? serviceConfigs,
   LogConfiguration? logConfiguration,
+  Frame? frame,
 }) {
   final $result = create();
   if (name != null) {
@@ -109,6 +111,9 @@
   }
   if (logConfiguration != null) {
     $result.logConfiguration = logConfiguration;
+  }
+  if (frame != null) {
+    $result.frame = frame;
   }
   return $result;
 }</code></pre>

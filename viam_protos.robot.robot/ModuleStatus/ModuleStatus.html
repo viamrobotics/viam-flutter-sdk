@@ -59,6 +59,7 @@
 <li><span class="parameter" id="param-lastUpdated"><span class="type-annotation">Timestamp?</span> <span class="parameter-name">lastUpdated</span>, </span></li>
 <li><span class="parameter" id="param-error"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a>?</span> <span class="parameter-name">error</span>, </span></li>
 <li><span class="parameter" id="param-consecutiveFailures"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a>?</span> <span class="parameter-name">consecutiveFailures</span>, </span></li>
+<li><span class="parameter" id="param-version"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a>?</span> <span class="parameter-name">version</span>, </span></li>
 </ol>})
     </section>
     
@@ -70,9 +71,10 @@
   <pre class="language-dart"><code class="language-dart">factory ModuleStatus({
   $core.String? moduleName,
   ModuleStatus_State? state,
-  $51.Timestamp? lastUpdated,
+  $54.Timestamp? lastUpdated,
   $core.String? error,
   $core.int? consecutiveFailures,
+  $core.String? version,
 }) {
   final $result = create();
   if (moduleName != null) {
@@ -89,6 +91,9 @@
   }
   if (consecutiveFailures != null) {
     $result.consecutiveFailures = consecutiveFailures;
+  }
+  if (version != null) {
+    $result.version = version;
   }
   return $result;
 }</code></pre>
