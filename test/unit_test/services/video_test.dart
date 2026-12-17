@@ -3,6 +3,7 @@ import 'package:mockito/mockito.dart';
 import 'package:viam_sdk/protos/common/common.dart';
 import 'package:viam_sdk/protos/service/video.dart';
 import 'package:viam_sdk/src/gen/service/video/v1/video.pbgrpc.dart';
+import 'package:viam_sdk/src/resource/registry.dart';
 import 'package:viam_sdk/src/services/video.dart';
 import 'package:viam_sdk/src/utils.dart';
 
@@ -121,5 +122,9 @@ void main() {
       expect(resourceName.type, equals('service'));
       expect(resourceName.subtype, equals('video'));
     });
+  });
+
+  test('registered in the registry', () {
+    expect(Registry.instance.subtypes.containsKey(VideoClient.subtype), isTrue);
   });
 }
