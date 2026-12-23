@@ -951,6 +951,7 @@ const PackageStatus$json = {
     {'1': 'version', '3': 6, '4': 1, '5': 9, '10': 'version'},
     {'1': 'bytes_downloaded', '3': 7, '4': 1, '5': 4, '10': 'bytesDownloaded'},
     {'1': 'total_bytes', '3': 8, '4': 1, '5': 4, '10': 'totalBytes'},
+    {'1': 'consecutive_failures', '3': 9, '4': 1, '5': 13, '10': 'consecutiveFailures'},
   ],
   '4': [PackageStatus_State$json],
 };
@@ -976,9 +977,10 @@ final $typed_data.Uint8List packageStatusDescriptor = $convert.base64Decode(
     'Jyb3ISPQoMbGFzdF91cGRhdGVkGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcFIL'
     'bGFzdFVwZGF0ZWQSGAoHdmVyc2lvbhgGIAEoCVIHdmVyc2lvbhIpChBieXRlc19kb3dubG9hZG'
     'VkGAcgASgEUg9ieXRlc0Rvd25sb2FkZWQSHwoLdG90YWxfYnl0ZXMYCCABKARSCnRvdGFsQnl0'
-    'ZXMigAEKBVN0YXRlEhUKEVNUQVRFX1VOU1BFQ0lGSUVEEAASFQoRU1RBVEVfRE9XTkxPQURJTk'
-    'cQARIRCg1TVEFURV9MT0FESU5HEAISEwoPU1RBVEVfRklSU1RfUlVOEAMSDwoLU1RBVEVfUkVB'
-    'RFkQBBIQCgxTVEFURV9GQUlMRUQQBQ==');
+    'ZXMSMQoUY29uc2VjdXRpdmVfZmFpbHVyZXMYCSABKA1SE2NvbnNlY3V0aXZlRmFpbHVyZXMigA'
+    'EKBVN0YXRlEhUKEVNUQVRFX1VOU1BFQ0lGSUVEEAASFQoRU1RBVEVfRE9XTkxPQURJTkcQARIR'
+    'Cg1TVEFURV9MT0FESU5HEAISEwoPU1RBVEVfRklSU1RfUlVOEAMSDwoLU1RBVEVfUkVBRFkQBB'
+    'IQCgxTVEFURV9GQUlMRUQQBQ==');
 
 @$core.Deprecated('Use configStatusDescriptor instead')
 const ConfigStatus$json = {
