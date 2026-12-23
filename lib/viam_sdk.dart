@@ -75,6 +75,7 @@ export 'src/services/motion.dart';
 export 'src/services/navigation.dart';
 export 'src/services/state_machine.dart';
 export 'src/services/task.dart';
+export 'src/services/video.dart';
 export 'src/services/vision.dart';
 
 /// Misc
