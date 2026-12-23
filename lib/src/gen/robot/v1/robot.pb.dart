@@ -3528,6 +3528,7 @@ class PackageStatus extends $pb.GeneratedMessage {
     $core.String? version,
     $fixnum.Int64? bytesDownloaded,
     $fixnum.Int64? totalBytes,
+    $core.int? consecutiveFailures,
   }) {
     final $result = create();
     if (name != null) {
@@ -3554,6 +3555,9 @@ class PackageStatus extends $pb.GeneratedMessage {
     if (totalBytes != null) {
       $result.totalBytes = totalBytes;
     }
+    if (consecutiveFailures != null) {
+      $result.consecutiveFailures = consecutiveFailures;
+    }
     return $result;
   }
   PackageStatus._() : super();
@@ -3569,6 +3573,7 @@ class PackageStatus extends $pb.GeneratedMessage {
     ..aOS(6, _omitFieldNames ? '' : 'version')
     ..a<$fixnum.Int64>(7, _omitFieldNames ? '' : 'bytesDownloaded', $pb.PbFieldType.OU6, defaultOrMaker: $fixnum.Int64.ZERO)
     ..a<$fixnum.Int64>(8, _omitFieldNames ? '' : 'totalBytes', $pb.PbFieldType.OU6, defaultOrMaker: $fixnum.Int64.ZERO)
+    ..a<$core.int>(9, _omitFieldNames ? '' : 'consecutiveFailures', $pb.PbFieldType.OU3)
     ..hasRequiredFields = false
   ;
 
@@ -3623,7 +3628,8 @@ class PackageStatus extends $pb.GeneratedMessage {
   @$pb.TagNumber(3)
   void clearState() => clearField(3);
 
-  /// human-readable error detail when state == STATE_FAILED
+  /// human-readable error detail from the most recent failure. Kept through retries of
+  /// the same version, and cleared once the package reaches STATE_READY.
   @$pb.TagNumber(4)
   $core.String get error => $_getSZ(3);
   @$pb.TagNumber(4)
@@ -3675,6 +3681,17 @@ class PackageStatus extends $pb.GeneratedMessage {
   $core.bool hasTotalBytes() => $_has(7);
   @$pb.TagNumber(8)
   void clearTotalBytes() => clearField(8);
+
+  /// number of consecutive failed first runs for this version. Reset when the package
+  /// reaches STATE_READY or its version changes.
+  @$pb.TagNumber(9)
+  $core.int get consecutiveFailures => $_getIZ(8);
+  @$pb.TagNumber(9)
+  set consecutiveFailures($core.int v) { $_setUnsignedInt32(8, v); }
+  @$pb.TagNumber(9)
+  $core.bool hasConsecutiveFailures() => $_has(8);
+  @$pb.TagNumber(9)
+  void clearConsecutiveFailures() => clearField(9);
 }
 
 class ConfigStatus extends $pb.GeneratedMessage {
