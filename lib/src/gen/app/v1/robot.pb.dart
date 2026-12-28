@@ -3427,6 +3427,7 @@ class AgentInfo extends $pb.GeneratedMessage {
     $core.Iterable<ModuleVersionInfo>? moduleVersions,
     $52.Duration? viamServerUptime,
     $core.bool? reconfigureBlocked,
+    $core.Iterable<$core.String>? systemUsers,
   }) {
     final $result = create();
     if (host != null) {
@@ -3459,6 +3460,9 @@ class AgentInfo extends $pb.GeneratedMessage {
     if (reconfigureBlocked != null) {
       $result.reconfigureBlocked = reconfigureBlocked;
     }
+    if (systemUsers != null) {
+      $result.systemUsers.addAll(systemUsers);
+    }
     return $result;
   }
   AgentInfo._() : super();
@@ -3476,6 +3480,7 @@ class AgentInfo extends $pb.GeneratedMessage {
     ..pc<ModuleVersionInfo>(8, _omitFieldNames ? '' : 'moduleVersions', $pb.PbFieldType.PM, subBuilder: ModuleVersionInfo.create)
     ..aOM<$52.Duration>(9, _omitFieldNames ? '' : 'viamServerUptime', subBuilder: $52.Duration.create)
     ..aOB(10, _omitFieldNames ? '' : 'reconfigureBlocked')
+    ..pPS(11, _omitFieldNames ? '' : 'systemUsers')
     ..hasRequiredFields = false
   ;
 
@@ -3582,6 +3587,10 @@ class AgentInfo extends $pb.GeneratedMessage {
   $core.bool hasReconfigureBlocked() => $_has(9);
   @$pb.TagNumber(10)
   void clearReconfigureBlocked() => clearField(10);
+
+  /// System users on the machine that modules can be configured to run as.
+  @$pb.TagNumber(11)
+  $core.List<$core.String> get systemUsers => $_getList(10);
 }
 
 class ModuleVersionInfo extends $pb.GeneratedMessage {
@@ -4214,6 +4223,8 @@ class ModuleConfig extends $pb.GeneratedMessage {
     AppValidationStatus? status,
     $52.Duration? firstRunTimeout,
     $core.bool? tcpMode,
+    $core.String? runAsUser,
+    ModuleCloudAccess? cloudAccess,
   }) {
     final $result = create();
     if (name != null) {
@@ -4243,6 +4254,12 @@ class ModuleConfig extends $pb.GeneratedMessage {
     if (tcpMode != null) {
       $result.tcpMode = tcpMode;
     }
+    if (runAsUser != null) {
+      $result.runAsUser = runAsUser;
+    }
+    if (cloudAccess != null) {
+      $result.cloudAccess = cloudAccess;
+    }
     return $result;
   }
   ModuleConfig._() : super();
@@ -4259,6 +4276,8 @@ class ModuleConfig extends $pb.GeneratedMessage {
     ..aOM<AppValidationStatus>(7, _omitFieldNames ? '' : 'status', subBuilder: AppValidationStatus.create)
     ..aOM<$52.Duration>(8, _omitFieldNames ? '' : 'firstRunTimeout', subBuilder: $52.Duration.create)
     ..aOB(9, _omitFieldNames ? '' : 'tcpMode')
+    ..aOS(10, _omitFieldNames ? '' : 'runAsUser')
+    ..aOM<ModuleCloudAccess>(11, _omitFieldNames ? '' : 'cloudAccess', subBuilder: ModuleCloudAccess.create)
     ..hasRequiredFields = false
   ;
 
@@ -4369,6 +4388,94 @@ class ModuleConfig extends $pb.GeneratedMessage {
   $core.bool hasTcpMode() => $_has(8);
   @$pb.TagNumber(9)
   void clearTcpMode() => clearField(9);
+
+  /// system user the module process runs as; empty means the same user as viam-server
+  @$pb.TagNumber(10)
+  $core.String get runAsUser => $_getSZ(9);
+  @$pb.TagNumber(10)
+  set runAsUser($core.String v) { $_setString(9, v); }
+  @$pb.TagNumber(10)
+  $core.bool hasRunAsUser() => $_has(9);
+  @$pb.TagNumber(10)
+  void clearRunAsUser() => clearField(10);
+
+  /// which cloud API key, if any, viam-server puts in the module's environment (VIAM_API_KEY, VIAM_API_KEY_ID)
+  @$pb.TagNumber(11)
+  ModuleCloudAccess get cloudAccess => $_getN(10);
+  @$pb.TagNumber(11)
+  set cloudAccess(ModuleCloudAccess v) { setField(11, v); }
+  @$pb.TagNumber(11)
+  $core.bool hasCloudAccess() => $_has(10);
+  @$pb.TagNumber(11)
+  void clearCloudAccess() => clearField(11);
+  @$pb.TagNumber(11)
+  ModuleCloudAccess ensureCloudAccess() => $_ensure(10);
+}
+
+/// ModuleCloudAccess selects the cloud credentials a module receives.
+class ModuleCloudAccess extends $pb.GeneratedMessage {
+  factory ModuleCloudAccess({
+    ModuleCloudAccessMode? mode,
+    $core.String? apiKeyId,
+  }) {
+    final $result = create();
+    if (mode != null) {
+      $result.mode = mode;
+    }
+    if (apiKeyId != null) {
+      $result.apiKeyId = apiKeyId;
+    }
+    return $result;
+  }
+  ModuleCloudAccess._() : super();
+  factory ModuleCloudAccess.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
+  factory ModuleCloudAccess.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ModuleCloudAccess', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.app.v1'), createEmptyInstance: create)
+    ..e<ModuleCloudAccessMode>(1, _omitFieldNames ? '' : 'mode', $pb.PbFieldType.OE, defaultOrMaker: ModuleCloudAccessMode.MODULE_CLOUD_ACCESS_MODE_UNSPECIFIED, valueOf: ModuleCloudAccessMode.valueOf, enumValues: ModuleCloudAccessMode.values)
+    ..aOS(2, _omitFieldNames ? '' : 'apiKeyId')
+    ..hasRequiredFields = false
+  ;
+
+  @$core.Deprecated(
+  'Using this can add significant overhead to your binary. '
+  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
+  'Will be removed in next major version')
+  ModuleCloudAccess clone() => ModuleCloudAccess()..mergeFromMessage(this);
+  @$core.Deprecated(
+  'Using this can add significant overhead to your binary. '
+  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
+  'Will be removed in next major version')
+  ModuleCloudAccess copyWith(void Function(ModuleCloudAccess) updates) => super.copyWith((message) => updates(message as ModuleCloudAccess)) as ModuleCloudAccess;
+
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  static ModuleCloudAccess create() => ModuleCloudAccess._();
+  ModuleCloudAccess createEmptyInstance() => create();
+  static $pb.PbList<ModuleCloudAccess> createRepeated() => $pb.PbList<ModuleCloudAccess>();
+  @$core.pragma('dart2js:noInline')
+  static ModuleCloudAccess getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ModuleCloudAccess>(create);
+  static ModuleCloudAccess? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  ModuleCloudAccessMode get mode => $_getN(0);
+  @$pb.TagNumber(1)
+  set mode(ModuleCloudAccessMode v) { setField(1, v); }
+  @$pb.TagNumber(1)
+  $core.bool hasMode() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearMode() => clearField(1);
+
+  /// reserved for choosing a specific API key; must be empty until a mode uses it
+  @$pb.TagNumber(2)
+  $core.String get apiKeyId => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set apiKeyId($core.String v) { $_setString(1, v); }
+  @$pb.TagNumber(2)
+  $core.bool hasApiKeyId() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearApiKeyId() => clearField(2);
 }
 
 /// PackageConfig is the configration for deployed Packages.

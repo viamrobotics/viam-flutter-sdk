@@ -34,5 +34,22 @@ class CredentialsType extends $pb.ProtobufEnum {
   const CredentialsType._($core.int v, $core.String n) : super(v, n);
 }
 
+class ModuleCloudAccessMode extends $pb.ProtobufEnum {
+  static const ModuleCloudAccessMode MODULE_CLOUD_ACCESS_MODE_UNSPECIFIED = ModuleCloudAccessMode._(0, _omitEnumNames ? '' : 'MODULE_CLOUD_ACCESS_MODE_UNSPECIFIED');
+  static const ModuleCloudAccessMode MODULE_CLOUD_ACCESS_MODE_MACHINE = ModuleCloudAccessMode._(1, _omitEnumNames ? '' : 'MODULE_CLOUD_ACCESS_MODE_MACHINE');
+  static const ModuleCloudAccessMode MODULE_CLOUD_ACCESS_MODE_NONE = ModuleCloudAccessMode._(2, _omitEnumNames ? '' : 'MODULE_CLOUD_ACCESS_MODE_NONE');
+
+  static const $core.List<ModuleCloudAccessMode> values = <ModuleCloudAccessMode> [
+    MODULE_CLOUD_ACCESS_MODE_UNSPECIFIED,
+    MODULE_CLOUD_ACCESS_MODE_MACHINE,
+    MODULE_CLOUD_ACCESS_MODE_NONE,
+  ];
+
+  static final $core.Map<$core.int, ModuleCloudAccessMode> _byValue = $pb.ProtobufEnum.initByValue(values);
+  static ModuleCloudAccessMode? valueOf($core.int value) => _byValue[value];
+
+  const ModuleCloudAccessMode._($core.int v, $core.String n) : super(v, n);
+}
+
 
 const _omitEnumNames = $core.bool.fromEnvironment('protobuf.omit_enum_names');
