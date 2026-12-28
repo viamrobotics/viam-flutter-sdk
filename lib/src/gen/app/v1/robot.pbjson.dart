@@ -32,6 +32,22 @@ final $typed_data.Uint8List credentialsTypeDescriptor = $convert.base64Decode(
     'AhIhCh1DUkVERU5USUFMU19UWVBFX1JPQk9UX1NFQ1JFVBADEioKJkNSRURFTlRJQUxTX1RZUE'
     'VfUk9CT1RfTE9DQVRJT05fU0VDUkVUEAQ=');
 
+@$core.Deprecated('Use moduleCloudAccessModeDescriptor instead')
+const ModuleCloudAccessMode$json = {
+  '1': 'ModuleCloudAccessMode',
+  '2': [
+    {'1': 'MODULE_CLOUD_ACCESS_MODE_UNSPECIFIED', '2': 0},
+    {'1': 'MODULE_CLOUD_ACCESS_MODE_MACHINE', '2': 1},
+    {'1': 'MODULE_CLOUD_ACCESS_MODE_NONE', '2': 2},
+  ],
+};
+
+/// Descriptor for `ModuleCloudAccessMode`. Decode as a `google.protobuf.EnumDescriptorProto`.
+final $typed_data.Uint8List moduleCloudAccessModeDescriptor = $convert.base64Decode(
+    'ChVNb2R1bGVDbG91ZEFjY2Vzc01vZGUSKAokTU9EVUxFX0NMT1VEX0FDQ0VTU19NT0RFX1VOU1'
+    'BFQ0lGSUVEEAASJAogTU9EVUxFX0NMT1VEX0FDQ0VTU19NT0RFX01BQ0hJTkUQARIhCh1NT0RV'
+    'TEVfQ0xPVURfQUNDRVNTX01PREVfTk9ORRAC');
+
 @$core.Deprecated('Use robotConfigDescriptor instead')
 const RobotConfig$json = {
   '1': 'RobotConfig',
@@ -687,6 +703,7 @@ const AgentInfo$json = {
     {'1': 'module_versions', '3': 8, '4': 3, '5': 11, '6': '.viam.app.v1.ModuleVersionInfo', '10': 'moduleVersions'},
     {'1': 'viam_server_uptime', '3': 9, '4': 1, '5': 11, '6': '.google.protobuf.Duration', '10': 'viamServerUptime'},
     {'1': 'reconfigure_blocked', '3': 10, '4': 1, '5': 8, '10': 'reconfigureBlocked'},
+    {'1': 'system_users', '3': 11, '4': 3, '5': 9, '10': 'systemUsers'},
   ],
   '8': [
     {'1': '_platform'},
@@ -702,7 +719,7 @@ final $typed_data.Uint8List agentInfoDescriptor = $convert.base64Decode(
     'Hi52aWFtLmFwcC52MS5Nb2R1bGVWZXJzaW9uSW5mb1IObW9kdWxlVmVyc2lvbnMSRwoSdmlhbV'
     '9zZXJ2ZXJfdXB0aW1lGAkgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uUhB2aWFtU2Vy'
     'dmVyVXB0aW1lEi8KE3JlY29uZmlndXJlX2Jsb2NrZWQYCiABKAhSEnJlY29uZmlndXJlQmxvY2'
-    'tlZEILCglfcGxhdGZvcm0=');
+    'tlZBIhCgxzeXN0ZW1fdXNlcnMYCyADKAlSC3N5c3RlbVVzZXJzQgsKCV9wbGF0Zm9ybQ==');
 
 @$core.Deprecated('Use moduleVersionInfoDescriptor instead')
 const ModuleVersionInfo$json = {
@@ -849,6 +866,8 @@ const ModuleConfig$json = {
     {'1': 'status', '3': 7, '4': 1, '5': 11, '6': '.viam.app.v1.AppValidationStatus', '10': 'status'},
     {'1': 'first_run_timeout', '3': 8, '4': 1, '5': 11, '6': '.google.protobuf.Duration', '10': 'firstRunTimeout'},
     {'1': 'tcp_mode', '3': 9, '4': 1, '5': 8, '10': 'tcpMode'},
+    {'1': 'run_as_user', '3': 10, '4': 1, '5': 9, '10': 'runAsUser'},
+    {'1': 'cloud_access', '3': 11, '4': 1, '5': 11, '6': '.viam.app.v1.ModuleCloudAccess', '10': 'cloudAccess'},
   ],
   '3': [ModuleConfig_EnvEntry$json],
 };
@@ -871,8 +890,23 @@ final $typed_data.Uint8List moduleConfigDescriptor = $convert.base64Decode(
     'NvbmZpZy5FbnZFbnRyeVIDZW52EjgKBnN0YXR1cxgHIAEoCzIgLnZpYW0uYXBwLnYxLkFwcFZh'
     'bGlkYXRpb25TdGF0dXNSBnN0YXR1cxJFChFmaXJzdF9ydW5fdGltZW91dBgIIAEoCzIZLmdvb2'
     'dsZS5wcm90b2J1Zi5EdXJhdGlvblIPZmlyc3RSdW5UaW1lb3V0EhkKCHRjcF9tb2RlGAkgASgI'
-    'Ugd0Y3BNb2RlGjYKCEVudkVudHJ5EhAKA2tleRgBIAEoCVIDa2V5EhQKBXZhbHVlGAIgASgJUg'
-    'V2YWx1ZToCOAE=');
+    'Ugd0Y3BNb2RlEh4KC3J1bl9hc191c2VyGAogASgJUglydW5Bc1VzZXISQQoMY2xvdWRfYWNjZX'
+    'NzGAsgASgLMh4udmlhbS5hcHAudjEuTW9kdWxlQ2xvdWRBY2Nlc3NSC2Nsb3VkQWNjZXNzGjYK'
+    'CEVudkVudHJ5EhAKA2tleRgBIAEoCVIDa2V5EhQKBXZhbHVlGAIgASgJUgV2YWx1ZToCOAE=');
+
+@$core.Deprecated('Use moduleCloudAccessDescriptor instead')
+const ModuleCloudAccess$json = {
+  '1': 'ModuleCloudAccess',
+  '2': [
+    {'1': 'mode', '3': 1, '4': 1, '5': 14, '6': '.viam.app.v1.ModuleCloudAccessMode', '10': 'mode'},
+    {'1': 'api_key_id', '3': 2, '4': 1, '5': 9, '10': 'apiKeyId'},
+  ],
+};
+
+/// Descriptor for `ModuleCloudAccess`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List moduleCloudAccessDescriptor = $convert.base64Decode(
+    'ChFNb2R1bGVDbG91ZEFjY2VzcxI2CgRtb2RlGAEgASgOMiIudmlhbS5hcHAudjEuTW9kdWxlQ2'
+    'xvdWRBY2Nlc3NNb2RlUgRtb2RlEhwKCmFwaV9rZXlfaWQYAiABKAlSCGFwaUtleUlk');
 
 @$core.Deprecated('Use packageConfigDescriptor instead')
 const PackageConfig$json = {

@@ -7434,12 +7434,21 @@ class GetRobotAPIKeysRequest extends $pb.GeneratedMessage {
   void clearRobotId() => clearField(1);
 }
 
+enum APIKey_CreatedBy {
+  createdByUserId, 
+  createdByApiKeyId, 
+  notSet
+}
+
 class APIKey extends $pb.GeneratedMessage {
   factory APIKey({
     $core.String? id,
     $core.String? key,
     $core.String? name,
     $54.Timestamp? createdOn,
+    $core.String? createdByUserId,
+    $core.String? createdByApiKeyId,
+    $54.Timestamp? lastUsed,
   }) {
     final $result = create();
     if (id != null) {
@@ -7454,17 +7463,35 @@ class APIKey extends $pb.GeneratedMessage {
     if (createdOn != null) {
       $result.createdOn = createdOn;
     }
+    if (createdByUserId != null) {
+      $result.createdByUserId = createdByUserId;
+    }
+    if (createdByApiKeyId != null) {
+      $result.createdByApiKeyId = createdByApiKeyId;
+    }
+    if (lastUsed != null) {
+      $result.lastUsed = lastUsed;
+    }
     return $result;
   }
   APIKey._() : super();
   factory APIKey.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
   factory APIKey.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
+  static const $core.Map<$core.int, APIKey_CreatedBy> _APIKey_CreatedByByTag = {
+    5 : APIKey_CreatedBy.createdByUserId,
+    6 : APIKey_CreatedBy.createdByApiKeyId,
+    0 : APIKey_CreatedBy.notSet
+  };
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'APIKey', package: const $pb.PackageName(_omitMessageNames ? '' : 'viam.app.v1'), createEmptyInstance: create)
+    ..oo(0, [5, 6])
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'key')
     ..aOS(3, _omitFieldNames ? '' : 'name')
     ..aOM<$54.Timestamp>(4, _omitFieldNames ? '' : 'createdOn', subBuilder: $54.Timestamp.create)
+    ..aOS(5, _omitFieldNames ? '' : 'createdByUserId')
+    ..aOS(6, _omitFieldNames ? '' : 'createdByApiKeyId')
+    ..aOM<$54.Timestamp>(7, _omitFieldNames ? '' : 'lastUsed', subBuilder: $54.Timestamp.create)
     ..hasRequiredFields = false
   ;
 
@@ -7488,6 +7515,9 @@ class APIKey extends $pb.GeneratedMessage {
   @$core.pragma('dart2js:noInline')
   static APIKey getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<APIKey>(create);
   static APIKey? _defaultInstance;
+
+  APIKey_CreatedBy whichCreatedBy() => _APIKey_CreatedByByTag[$_whichOneof(0)]!;
+  void clearCreatedBy() => clearField($_whichOneof(0));
 
   @$pb.TagNumber(1)
   $core.String get id => $_getSZ(0);
@@ -7526,6 +7556,36 @@ class APIKey extends $pb.GeneratedMessage {
   void clearCreatedOn() => clearField(4);
   @$pb.TagNumber(4)
   $54.Timestamp ensureCreatedOn() => $_ensure(3);
+
+  @$pb.TagNumber(5)
+  $core.String get createdByUserId => $_getSZ(4);
+  @$pb.TagNumber(5)
+  set createdByUserId($core.String v) { $_setString(4, v); }
+  @$pb.TagNumber(5)
+  $core.bool hasCreatedByUserId() => $_has(4);
+  @$pb.TagNumber(5)
+  void clearCreatedByUserId() => clearField(5);
+
+  @$pb.TagNumber(6)
+  $core.String get createdByApiKeyId => $_getSZ(5);
+  @$pb.TagNumber(6)
+  set createdByApiKeyId($core.String v) { $_setString(5, v); }
+  @$pb.TagNumber(6)
+  $core.bool hasCreatedByApiKeyId() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearCreatedByApiKeyId() => clearField(6);
+
+  /// When the key last authenticated a request, accurate to the UTC day. Unset when no use has been recorded.
+  @$pb.TagNumber(7)
+  $54.Timestamp get lastUsed => $_getN(6);
+  @$pb.TagNumber(7)
+  set lastUsed($54.Timestamp v) { setField(7, v); }
+  @$pb.TagNumber(7)
+  $core.bool hasLastUsed() => $_has(6);
+  @$pb.TagNumber(7)
+  void clearLastUsed() => clearField(7);
+  @$pb.TagNumber(7)
+  $54.Timestamp ensureLastUsed() => $_ensure(6);
 }
 
 class GetRobotAPIKeysResponse extends $pb.GeneratedMessage {

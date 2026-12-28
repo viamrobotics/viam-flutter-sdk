@@ -2040,6 +2040,13 @@ const APIKey$json = {
     {'1': 'key', '3': 2, '4': 1, '5': 9, '10': 'key'},
     {'1': 'name', '3': 3, '4': 1, '5': 9, '10': 'name'},
     {'1': 'created_on', '3': 4, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'createdOn'},
+    {'1': 'created_by_user_id', '3': 5, '4': 1, '5': 9, '9': 0, '10': 'createdByUserId'},
+    {'1': 'created_by_api_key_id', '3': 6, '4': 1, '5': 9, '9': 0, '10': 'createdByApiKeyId'},
+    {'1': 'last_used', '3': 7, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '9': 1, '10': 'lastUsed', '17': true},
+  ],
+  '8': [
+    {'1': 'created_by'},
+    {'1': '_last_used'},
   ],
 };
 
@@ -2047,7 +2054,10 @@ const APIKey$json = {
 final $typed_data.Uint8List aPIKeyDescriptor = $convert.base64Decode(
     'CgZBUElLZXkSDgoCaWQYASABKAlSAmlkEhAKA2tleRgCIAEoCVIDa2V5EhIKBG5hbWUYAyABKA'
     'lSBG5hbWUSOQoKY3JlYXRlZF9vbhgEIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBS'
-    'CWNyZWF0ZWRPbg==');
+    'CWNyZWF0ZWRPbhItChJjcmVhdGVkX2J5X3VzZXJfaWQYBSABKAlIAFIPY3JlYXRlZEJ5VXNlck'
+    'lkEjIKFWNyZWF0ZWRfYnlfYXBpX2tleV9pZBgGIAEoCUgAUhFjcmVhdGVkQnlBcGlLZXlJZBI8'
+    'CglsYXN0X3VzZWQYByABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wSAFSCGxhc3RVc2'
+    'VkiAEBQgwKCmNyZWF0ZWRfYnlCDAoKX2xhc3RfdXNlZA==');
 
 @$core.Deprecated('Use getRobotAPIKeysResponseDescriptor instead')
 const GetRobotAPIKeysResponse$json = {
