@@ -1,6 +1,7 @@
 import './app/app.dart';
 import './app/billing.dart';
 import './app/data.dart';
+import './app/end_user.dart';
 import './app/provisioning.dart';
 import './app/robot.dart';
 import './gen/app/v1/app.pbgrpc.dart';
@@ -30,6 +31,9 @@ abstract class Viam {
 
   /// A client to communicate with Viam's data and data sync services
   DataClient get dataClient;
+
+  /// A client to communicate with Viam's end user service
+  EndUserClient get endUserClient;
 
   /// A client to communicate with Viam's provisioning service
   ProvisioningClient get provisioningClient;
