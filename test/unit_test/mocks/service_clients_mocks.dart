@@ -5,6 +5,7 @@ import 'package:viam_sdk/protos/app/ml_training.dart';
 import 'package:viam_sdk/src/gen/app/data/v1/data.pbgrpc.dart';
 import 'package:viam_sdk/src/gen/app/v1/app.pbgrpc.dart';
 import 'package:viam_sdk/src/gen/app/v1/billing.pbgrpc.dart';
+import 'package:viam_sdk/src/gen/app/v1/end_user.pbgrpc.dart';
 import 'package:viam_sdk/src/gen/app/v1/robot.pbgrpc.dart' as app_robot;
 import 'package:viam_sdk/src/gen/provisioning/v1/provisioning.pbgrpc.dart';
 import 'package:viam_sdk/src/gen/robot/v1/robot.pbgrpc.dart';
@@ -39,5 +40,6 @@ import 'package:viam_sdk/src/gen/service/vision/v1/vision.pbgrpc.dart';
   MockSpec<StateMachineServiceClient>(),
   MockSpec<TaskServiceClient>(),
   MockSpec<ChatModelServiceClient>(),
+  MockSpec<EndUserServiceClient>(),
 ])
 void main() {}

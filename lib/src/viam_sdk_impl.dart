@@ -6,11 +6,13 @@ import '../protos/app/billing.dart';
 import '../protos/app/data.dart';
 import '../protos/app/data_sync.dart';
 import '../protos/app/dataset.dart';
+import '../protos/app/end_user.dart';
 import '../protos/app/robot.dart';
 import '../protos/provisioning/provisioning.dart';
 import './app/app.dart';
 import './app/billing.dart';
 import './app/data.dart';
+import './app/end_user.dart';
 import './app/provisioning.dart';
 import './app/robot.dart';
 import './robot/client.dart';
@@ -25,6 +27,7 @@ class ViamImpl implements Viam {
   late AppRobotClient _appRobotClient;
   late BillingClient _billingClient;
   late DataClient _dataClient;
+  late EndUserClient _endUserClient;
   late ProvisioningClient _provisioningClient;
 
   ViamImpl._withChannel(this._clientChannelBase) {
@@ -36,6 +39,7 @@ class ViamImpl implements Viam {
       DataSyncServiceClient(_clientChannelBase),
       DatasetServiceClient(_clientChannelBase),
     );
+    _endUserClient = EndUserClient(EndUserServiceClient(_clientChannelBase));
 
     _provisioningClient = ProvisioningClient(
       ProvisioningServiceClient(
@@ -55,6 +59,7 @@ class ViamImpl implements Viam {
       DataSyncServiceClient(_clientChannelBase),
       DatasetServiceClient(_clientChannelBase),
     );
+    _endUserClient = EndUserClient(EndUserServiceClient(_clientChannelBase));
 
     _provisioningClient = ProvisioningClient(
       ProvisioningServiceClient(
@@ -97,6 +102,11 @@ class ViamImpl implements Viam {
   @override
   DataClient get dataClient {
     return _dataClient;
+  }
+
+  @override
+  EndUserClient get endUserClient {
+    return _endUserClient;
   }
 
   @override
